@@ -251,18 +251,6 @@ while {!gameOver && !_afkKickRequested} do {
 
 	};
 
-	if (!isNull commanderTeam) then {
-		if (commanderTeam == Group player) then {
-			_sideHQ = (sideJoined) Call WFBE_CO_FNC_GetSideHQ;
-			SideHQAttack = _sideHQ;
-			_actionAttached = SideHQAttack getVariable "actionAttached";
-			if (isNil "_actionAttached") then {
-				_sideHQ addAction ["<t color='#ff6a00'>HEAVY ATTACK MODE</t>","Common\Functions\Common_AttackWaveActivate.sqf", [(sideJoined) call GetSideSupply, sideJoined], 1.5, false, false, "", "(((sideJoined) Call GetSideSupply) >= 25000) && (cursorTarget distance player < 50)"];
-				_sideHQ setVariable ["actionAttached", true];
-			};
-		};
-	};
-
 	// Marty: Performance Audit record for the full client update tick.
 	if !(isNil "PerformanceAudit_Record") then {
 		if (missionNamespace getVariable ["PerformanceAuditEnabled", true]) then {
