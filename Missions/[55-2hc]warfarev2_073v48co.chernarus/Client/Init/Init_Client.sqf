@@ -491,6 +491,11 @@ if (time < 30) then {
 	_base = (sideJoined) Call WFBE_CO_FNC_GetSideHQ;
 	_buildings = (sideJoined) Call WFBE_CO_FNC_GetSideStructures;
 
+	diag_log "--- TEST ---";
+	diag_log _base;
+	diag_log _buildings;
+	diag_log "--- TEST END ---";
+
     // Spawn joining client at newest Barracks, Light Factory, Heavy Factory or Air Factory, whichever is the newest
     if (count _buildings > 0) then {
 	    for "_i" from ((count _buildings) - 1) to 0 step -1 do {
