@@ -9,7 +9,7 @@ if (count _vehicles < 1) exitWith {};
 
 _vehicle = [player,_vehicles] Call WFBE_CO_FNC_GetClosestEntity;
 
-if (_vehicle isKindOf "Air") exitWith {hint "Engineers can't repair aerial vehicles alone!"};
+if (_vehicle isKindOf "Air") exitWith {hint "Engineers can't repair aerial vehicles on their own!"};
 
 _dammages = getDammage _vehicle;
 if (_dammages <= 0) exitWith {};
