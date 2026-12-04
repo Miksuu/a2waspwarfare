@@ -123,7 +123,7 @@ _site = createVehicle [_type, _position, [], 0, "NONE"];
 _site setDir _direction;
 _site setPos _position;
 _site setVariable ["wfbe_side", _side];
-_site setVariable ["wfbe_structure_type", _rlType];
+_site setVariable ["wfbe_structure_type", _rlType, true];
 
 if(isAutoWallConstructingEnabled)then{
 _defenses = [_site, missionNamespace getVariable format ["WFBE_NEURODEF_%1_WALLS", _rlType]] call CreateDefenseTemplate;

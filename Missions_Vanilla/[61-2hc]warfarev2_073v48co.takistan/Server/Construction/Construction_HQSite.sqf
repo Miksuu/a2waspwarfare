@@ -24,7 +24,7 @@ if (!_deployed) then {
 	_site setDir _direction;
 	_site setPos _position;
 	_site setVariable ["wfbe_side", _side];
-	_site setVariable ["wfbe_structure_type", "Headquarters"];
+	_site setVariable ["wfbe_structure_type", "Headquarters", true];
 
 	_logik setVariable ['wfbe_hq_deployed', true, true];
 	_logik setVariable ["wfbe_hq", _site, true];

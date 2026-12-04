@@ -331,7 +331,7 @@ emptyQueu = [];
 		_hq setVariable ["WFBE_Taxi_Prohib", true];
 		_hq setVariable ["wfbe_side", _side];
 		_hq setVariable ["wfbe_trashable", false];
-		_hq setVariable ["wfbe_structure_type", "Headquarters"];
+		_hq setVariable ["wfbe_structure_type", "Headquarters", true];
 		_hq addEventHandler ['killed', {_this Spawn WFBE_SE_FNC_OnHQKilled}];
 		_hq addEventHandler ["hit",{_this Spawn BuildingDamaged}];
 
