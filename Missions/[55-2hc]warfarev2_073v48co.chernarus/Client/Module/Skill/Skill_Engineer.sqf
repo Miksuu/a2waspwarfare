@@ -4,10 +4,12 @@
 */
 Private ['_dammages','_skip','_vehicle','_vehicles','_z'];
 
-_vehicles = player nearEntities [["Car","Motorcycle","Tank","Ship","StaticWeapon"],5];
+_vehicles = player nearEntities [["Car","Motorcycle","Tank","Ship","Air","StaticWeapon"],5];
 if (count _vehicles < 1) exitWith {};
 
 _vehicle = [player,_vehicles] Call WFBE_CO_FNC_GetClosestEntity;
+
+if (_vehicle isKindOf "Air") exitWith {hint "Engineers can't repair aerial vehicles alone!"};
 
 _dammages = getDammage _vehicle;
 if (_dammages <= 0) exitWith {};
