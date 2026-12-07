@@ -815,7 +815,7 @@ if ((missionNamespace getVariable ["WFBE_C_MAP_ICON_BLINKING_ENABLED", 0]) == 1)
 [] spawn {
 	sleep 5;
 	playMusic "taki_intro";
-}
+};
 
 
 /* Vote System, define whether a vote is already running or not */
