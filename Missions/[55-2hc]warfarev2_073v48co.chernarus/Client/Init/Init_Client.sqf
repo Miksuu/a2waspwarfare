@@ -815,7 +815,12 @@ if ((missionNamespace getVariable ["WFBE_C_MAP_ICON_BLINKING_ENABLED", 0]) == 1)
 };
 // [] execVM "Client\Functions\Client_BlinkMapIcons.sqf";
 
-_video = ["Videos\intro720p.ogv"] call BIS_fnc_playVideo;
+// _video = ["Videos\intro720p.ogv"] call BIS_fnc_playVideo;
+
+[] spawn {
+	sleep 5;
+	playMusic "cherna_intro";
+}
 
 /* Vote System, define whether a vote is already running or not */
 waitUntil {!isNil {WFBE_Client_Logic getVariable "wfbe_votetime"}};

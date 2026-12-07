@@ -19,4 +19,13 @@ class CfgMusic
 		sound[]	= { "\Music\cherna_intro_1.ogg", db + 1, 1.0 };
 	};
 
+	class taki_intro
+	{
+		// display name
+		name	= "Takistan Intro OST";
+
+		// filename, volume, pitch
+		sound[]	= { "\Music\taki_theme_1.ogg", db + 1, 1.0 };
+	}
+
 };
