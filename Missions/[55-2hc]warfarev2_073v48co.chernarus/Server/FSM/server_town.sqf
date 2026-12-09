@@ -37,6 +37,13 @@ while {!WFBE_GameOver} do {
 	{
 
 		_location = towns select _i;
+		isNil {
+			private ["_supplyMissionPercent"];
+			_supplyMissionPercent = _location call WFBE_SE_FNC_SupplyMissionPercent;
+			if (_supplyMissionPercent != (_location getVariable ["wfbe_supply_mission_percent", 0])) then {
+				_location setVariable ["wfbe_supply_mission_percent", _supplyMissionPercent, true];
+			};
+		};
 		_startingSupplyValue = _location getVariable "startingSupplyValue";
 		_maxSupplyValue = _location getVariable "maxSupplyValue";
 

@@ -132,8 +132,6 @@ WFBE_CL_FNC_UI_Gear_UpdateTarget = Compile preprocessFileLineNumbers "Client\Fun
 WFBE_CL_FNC_UI_Gear_UpdateView = Compile preprocessFileLineNumbers "Client\Functions\Client_UI_Gear_UpdateView.sqf";
 WFBE_CL_FNC_UI_Respawn_Selector = Compile preprocessFileLineNumbers "Client\Functions\Client_UI_Respawn_Selector.sqf";
 WFBE_CL_FNC_SupplyMissionCompletedMessage = Call Compile preprocessFileLineNumbers "Client\Module\supplyMission\supplyMissionCompletedMessage.sqf";
-WFBE_CL_FNC_SupplyMissionStart = Call Compile preprocessFileLineNumbers "Client\Module\supplyMission\supplyMissionStart.sqf";
-WFBE_CL_FNC_TownSupplyStatus = Call Compile preprocessFileLineNumbers "Client\Module\supplyMission\townSupplyStatus.sqf";
 WFBE_CL_FNC_CheckCCProximity = Compile preprocessFileLineNumbers "Client\Module\supplyMission\checkCCProximity.sqf";
 // Marty: Forward Operating Base (FOB) module for Support players.
 [] Call Compile preprocessFileLineNumbers "Client\Module\FOB\FOB_Init.sqf";
@@ -297,7 +295,6 @@ WFBE_Client_IsRespawning = false;
 WFBE_Client_LastGroupJoinRequest = -5000;
 WFBE_Client_PendingRequests = [];
 WFBE_Client_PendingRequests_Accepted = [];
-WFBE_Client_SupplyMissionActive = false;
 WFBE_C_VAR_FRIENDLYCOMMANDCENTERINPROXIMITY = false;
 
 commanderTeam = objNull;
@@ -792,17 +789,6 @@ waitUntil {!(isNull player)};
 
 WFBE_C_PLAYER_OBJECT = [player, getPlayerUID player];
 publicVariableServer "WFBE_C_PLAYER_OBJECT";
-
-{
-
-	_town = _x;
-
-	missionNamespace setVariable ["WFBE_Client_PV_IsSupplyMissionActiveInTown", [player, _town]];
-			
-	publicVariableServer "WFBE_Client_PV_IsSupplyMissionActiveInTown";
-
-} forEach towns;
-
 
 /* Client Init Done - Remove the blackout */
 12452 cutText [(localize 'STR_WF_Loading')+"...","BLACK IN",1];

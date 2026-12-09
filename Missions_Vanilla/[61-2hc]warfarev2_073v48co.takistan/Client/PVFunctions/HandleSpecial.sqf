@@ -6,6 +6,7 @@ _args set [0, "**NIL**"];
 _args = _args - ["**NIL**"]; //--- Strip the action request from the arguments.
 
 switch (_request) do {
+	case "supply-mission-message": {(_args select 0) call GroupChatMessage};
 	case "town-area-changed": {
 		if (hasInterface) then {(_args select 0) call WFBE_CL_FNC_UpdateTownAreaMarker};
 	};

@@ -63,12 +63,12 @@ WFBE_SE_FNC_AssignForCommander = Compile preprocessFileLineNumbers "Server\Funct
 WFBE_CO_FNC_InitAFKkickHandler = Compile preprocessFileLineNumbers "Server\Module\afkKick\initAFKkickHandler.sqf";
 WFBE_CO_FNC_LogGameEnd = Compile preprocessFileLineNumbers "Server\Functions\Server_LogGameEnd.sqf";
 // WFBE_CO_FNC_monitorServerFPS = Compile preprocessFileLineNumbers "Server\Module\serverFPS\monitorServerFPS.sqf";
-WFBE_SE_FNC_SupplyMissionCompleted = Call Compile preprocessFileLineNumbers "Server\Module\supplyMission\supplyMissionCompleted.sqf";
-WFBE_SE_FNC_IsSupplyMissionActiveInTown = Call Compile preprocessFileLineNumbers "Server\Module\supplyMission\isSupplyMissionActiveInTown.sqf";
-WFBE_SE_FNC_SupplyMissionStarted = Call Compile preprocessFileLineNumbers "Server\Module\supplyMission\supplyMissionStarted.sqf";
+WFBE_SE_FNC_SupplyMissionCompleted = Compile preprocessFileLineNumbers "Server\Module\supplyMission\supplyMissionCompleted.sqf";
+WFBE_SE_FNC_SupplyMissionPercent = Compile preprocessFileLineNumbers "Server\Module\supplyMission\supplyMissionPercent.sqf";
+WFBE_SE_FNC_SupplyMissionStarted = Compile preprocessFileLineNumbers "Server\Module\supplyMission\supplyMissionStarted.sqf";
+"WFBE_Client_PV_SupplyMissionStarted" addPublicVariableEventHandler {(_this select 1) call WFBE_SE_FNC_SupplyMissionStarted};
 WFBE_SE_FNC_PlayerObjectsList = Call Compile preprocessFileLineNumbers "Server\Module\supplyMission\playerObjectsList.sqf";
 WFBE_SE_FNC_MASH_MARKER = Call Compile preprocessFileLineNumbers "Server\Module\MASH\MASHMarker.sqf";
-WFBE_SE_FNC_SupplyMissionTimerForTown = Compile preprocessFileLineNumbers "Server\Module\supplyMission\supplyMissionTimerForTown.sqf";
 // Marty: Forward Operating Base (FOB) requests from Support players.
 WFBE_SE_FNC_FOB_Reply = Compile preprocessFileLineNumbers "Server\Module\FOB\FOB_Reply.sqf";
 WFBE_SE_FNC_FOB_Construct = Compile preprocessFileLineNumbers "Server\Module\FOB\FOB_Construct.sqf";
@@ -85,7 +85,6 @@ WFBE_SE_FNC_CompareTeamScores = Compile preprocessFileLineNumbers "Server\Module
 WFBE_SE_FNC_CallDatabaseSendPlayerList = Compile preprocessFileLineNumbers "Server\Module\AntiStack\callDatabaseSendPlayerList.sqf";
 WFBE_SE_FNC_GetTeamScoreMonitor = Compile preprocessFileLineNumbers "Server\Module\AntiStack\getTeamScoreMonitor.sqf";
 WFBE_SE_PVEH_ClientHasConnectedAtLaunch = Call Compile preprocessFileLineNumbers "Server\Module\AntiStack\clientHasConnectedAtLaunch.sqf";
-WFBE_SE_FNC_SupplyMissionActive = Compile preprocessFileLineNumbers "Server\Module\supplyMission\supplyMissionActive.sqf";
 WFBE_SE_FNC_ChangeSideSupply = Call Compile preprocessFileLineNumbers "Server\Functions\Server_ChangeSideSupply.sqf";
 WFBE_SE_FNC_AwardScorePlayer = Compile preprocessFileLineNumbers "Server\Functions\Server_AwardScorePlayer.sqf";
 WFBE_SE_PV_RequestSupplyValue = Call Compile preprocessFileLineNumbers "Server\Functions\Server_PV_RequestSupplyValue.sqf";

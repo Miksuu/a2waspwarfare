@@ -32,8 +32,6 @@ _town setVariable ["name",_townName];
 _town setVariable ["range",_townRange];
 _town setVariable ["startingSupplyValue",_townStartSV];
 _town setVariable ["maxSupplyValue",_townMaxSV];
-_town setVariable ["lastSupplyMissionRun", 0];
-_town setVariable ["supplyMissionCoolDownEnabled", false];
 
 //--- If the town type is an array rather than a single value, pick a random template (see Server_GetTownGroupsDefender.sqf).
 if (typeName _town_type == "ARRAY") then {_town_type = _town_type select floor(random count _town_type)};
@@ -43,6 +41,8 @@ waitUntil {commonInitComplete};
 
 if (isServer) then {
 	Private ["_camps", "_defenses", "_synced"];
+	_town setVariable ["wfbe_supply_mission_empty_since", time];
+	_town setVariable ["wfbe_supply_mission_percent", 0, true];
 	//--- Get the camps and defenses, note that synchronizedObjects only work for the server.
 	_camps = [];
 	_defenses = [];

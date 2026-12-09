@@ -1,5 +1,4 @@
-// Marty: Restore pre-May 2026 town SV marker behavior; keep supply-role labels without recent visibility/cache changes.
-private["_tcarm","_units","_canCollectSupply"];
+private["_tcarm","_units","_supplyPercent","_supplyLabel"];
 
 _tcarm = missionNamespace getVariable "WFBE_C_PLAYERS_MARKER_TOWN_RANGE";
 
@@ -18,19 +17,9 @@ while {!gameOver} do {
 		_marker = Format ["WFBE_%1_CityMarker", str _town];
 
 		if (_visible) then {
-
-			_townSupplyMissionCoolDownEnabled = _town getVariable "supplyMissionCoolDownEnabled";
-
-			if (!_townSupplyMissionCoolDownEnabled) then {
-				waitUntil { !(isNil "WFBE_SK_V_Type") };
-				if (WFBE_SK_V_Type == 'SpecOps') then {
-					_marker setMarkerTextLocal Format["  SV: %1/%2  [+SUPPLY]",_town getVariable "supplyValue",_town getVariable "maxSupplyValue"];
-				} else {
-					_marker setMarkerTextLocal Format["  SV: %1/%2  [+]",_town getVariable "supplyValue",_town getVariable "maxSupplyValue"];
-				};
-			} else {
-				_marker setMarkerTextLocal Format["  SV: %1/%2",_town getVariable "supplyValue",_town getVariable "maxSupplyValue"];
-			};
+			_supplyPercent = _town getVariable ["wfbe_supply_mission_percent", 0];
+			_supplyLabel = if (!isNil "WFBE_SK_V_Type" && {WFBE_SK_V_Type == "SpecOps"}) then {"SUPPLY "} else {""};
+			_marker setMarkerTextLocal format ["  SV: %1/%2  [%3%4%5]", _town getVariable "supplyValue", _town getVariable "maxSupplyValue", _supplyLabel, _supplyPercent, "%"];
 		} else {_marker setMarkerTextLocal ""};
 
 	} forEach towns;

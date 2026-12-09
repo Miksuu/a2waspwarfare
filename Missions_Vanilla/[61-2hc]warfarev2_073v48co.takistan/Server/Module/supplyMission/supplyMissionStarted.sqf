@@ -1,72 +1,73 @@
-"WFBE_Client_PV_SupplyMissionStarted" addPublicVariableEventHandler {
-    (_this select 1) spawn {
-        private ['_associatedSupplyTruck', '_associatedSourceTown', '_sidePlayer','_iteratedObject','_friendlyCommandCenterInProximity','_playerObject','_match','_currentSupplyTruckDriverLeader','_playerIsDrivingSupplyTruck','_playerisInProximityOfSupplyTruck'];
-        _playerObject = _this select 0;
-        _associatedSupplyTruck = _this select 1;
-        _associatedSourceTown = _this select 2;
+private ["_player", "_truck", "_town", "_side", "_percent", "_upgrade", "_modifier", "_amount", "_notify"];
 
-        _associatedSourceTown setVariable ['LastSupplyMissionRun', time];
+_player = _this select 0;
+_truck = _this select 1;
+_town = _this select 2;
 
-        _friendlyCommandCenterInProximity = false;
-        _playerisInProximityOfSupplyTruck = false;
-        _playerIsDrivingSupplyTruck = false;
-        
-        _match = false;
+if (!alive _player || {!isPlayer _player} || {!alive _truck} || {!(_town in towns)}) exitWith {};
+_side = side (group _player);
+if ((_town getVariable ["sideID", -1]) != (_side call WFBE_CO_FNC_GetSideID)) exitWith {};
+if (_player distance _town >= 70 || {_player distance _truck >= 50} || {!(typeOf _truck in WFBE_C_FOB_SUPPLYTRUCK_TYPES)}) exitWith {};
 
-        ["INFORMATION", Format ["SupplyMissionStarted.sqf: Player %1 started supply mission in town %2.",(name leader group _playerObject), _associatedSourceTown]] Call WFBE_CO_FNC_LogContent;
+_notify = {
+	if (_player == player) then {
+		_this call GroupChatMessage;
+	} else {
+		[getPlayerUID _player, "HandleSpecial", ["supply-mission-message", _this]] call WFBE_CO_FNC_SendToClients;
+	};
+};
 
-        [_associatedSourceTown] spawn WFBE_SE_FNC_SupplyMissionTimerForTown;
+if (_truck getVariable ["wfbe_supply_mission_transport", false] || {_truck getVariable ["SupplyAmount", 0] > 0}) exitWith {
+	"This truck is already assigned a supply load." call _notify;
+};
 
-        while { alive _associatedSupplyTruck } do {
-            
-            sleep 3;
-			
-            {
-       			if (_x isKindOf "Base_WarfareBUAVterminal") then {
-            	    _friendlyCommandCenterInProximity = true;
-        		};
-    		} forEach (nearestObjects [(getPos _associatedSupplyTruck), [], 80]);
+_percent = _town getVariable ["wfbe_supply_mission_percent", 0];
+_upgrade = (_side call WFBE_CO_FNC_GetSideUpgrades) select WFBE_UP_SUPPLYRATE;
+_modifier = if (_upgrade >= 3) then {2} else {if (_upgrade == 2) then {1.5} else {1}};
+_amount = floor ((_town getVariable ["supplyValue", 0]) * WFBE_C_ECONOMY_SUPPLY_MISSION_MULTIPLIER * _modifier * _percent / 100);
+if (_amount <= 0) exitWith {
+	format ["%1 has no supplies ready to load (%2%3 stock).", _town getVariable "name", _percent, "%"] call _notify;
+};
 
-            if (_friendlyCommandCenterInProximity) exitWith {
-                {
-                    _iteratedPlayerUID = _x select 1;
-                    // diag_log format ["_associatedSupplyTruck: %1, leader group: %2, getPlayerUID leader group _associatedSupplyTruck: %3, _iteratedPlayerUID: %4, _playerObject: %5", _associatedSupplyTruck, leader group _associatedSupplyTruck, getPlayerUID leader group _associatedSupplyTruck, _iteratedPlayerUID, _playerObject];
-                    
-                    {
-                        _iteratedObject = _x;
-                        _leaderGroupIteratedObject = leader group _iteratedObject;
+// This handler runs without suspension, so concurrent requests cannot take the same stock.
+_town setVariable ["wfbe_supply_mission_empty_since", time];
+_town setVariable ["wfbe_supply_mission_percent", 0, true];
+_truck setVariable ["wfbe_supply_mission_transport", true];
+_truck setVariable ["SupplyFromTown", _town, true];
+_truck setVariable ["SupplyAmount", _amount, true];
+format ["You loaded S %1 from %2 (%3%4 stock).", _amount, _town getVariable "name", _percent, "%"] call _notify;
+["INFORMATION", format ["SupplyMissionStarted.sqf: %1 loaded S %2 from %3 at stock percentage %4.", name _player, _amount, _town, _percent]] call WFBE_CO_FNC_LogContent;
 
-                        if ((isPlayer _leaderGroupIteratedObject) && (getPlayerUID (_leaderGroupIteratedObject) == _iteratedPlayerUID)) then {
-                            _playerisInProximityOfSupplyTruck = true;
-                            _playerObject = _leaderGroupIteratedObject;
-                            // diag_log format ["_playerIsInProximityOfSupplyTruck, _iteratedObject: %1, _leaderGroupIteratedObject: %2", _iteratedObject, _leaderGroupIteratedObject];
-                        };
-                    } forEach (nearestObjects [(getPos _associatedSupplyTruck), [], 8]);
+[_player, _truck] spawn {
+	private ["_collector", "_truck", "_recipient", "_position", "_terminals", "_nearby", "_driverUID", "_uid", "_leader"];
 
+	_collector = _this select 0;
+	_truck = _this select 1;
 
-                    _playerIsDrivingSupplyTruck = ((getPlayerUID (leader group _associatedSupplyTruck)) == _iteratedPlayerUID);
+	while {alive _truck && {_truck getVariable ["SupplyAmount", 0] > 0}} do {
+		sleep 3;
+		if (!alive _truck || {_truck getVariable ["SupplyAmount", 0] <= 0}) exitWith {};
 
-                    if (_playerIsDrivingSupplyTruck && (isNull _playerObject)) then {
-                        _iteratedObjectDriver = _x select 0;
-                        if (!(isNull _iteratedObjectDriver)) then {
-                            _playerObject = _iteratedObjectDriver;
-                        };
-                        // diag_log format ["_playerObject (_iteratedObjectDriver): %1", _playerObject];
-                    };
-                    
-                } forEach (WFBE_SE_PLAYERLIST);
+		_position = getPos _truck;
+		_terminals = nearestObjects [_position, ["Base_WarfareBUAVterminal"], 80];
+		if (count _terminals > 0) exitWith {
+			_recipient = _collector;
+			_nearby = nearestObjects [_position, [], 8];
+			_driverUID = getPlayerUID (leader group _truck);
+			{
+				_uid = _x select 1;
+				{
+					_leader = leader group _x;
+					if (isPlayer _leader && {getPlayerUID _leader == _uid}) then {_recipient = _leader};
+				} forEach _nearby;
+				if (isNull _recipient && {_driverUID == _uid}) then {_recipient = _x select 0};
+			} forEach WFBE_SE_PLAYERLIST;
 
-                // diag_log format ["_playerObject/_currentSupplyTruckDriverLeader: %1", _playerObject];
+			if (!isNull _recipient) then {
+				isNil {[_recipient, _truck, side _recipient] call WFBE_SE_FNC_SupplyMissionCompleted};
+			};
+		};
+	};
 
-                _match = !(isNull _playerObject);
-
-                if (_match) then {
-				    WFBE_Server_PV_SupplyMissionCompleted = [_playerObject, _associatedSupplyTruck, side _playerObject];
-				    publicVariableServer "WFBE_Server_PV_SupplyMissionCompleted";
-                };
-            };
-
-        };
-
-    };
+	_truck setVariable ["wfbe_supply_mission_transport", false];
 };
