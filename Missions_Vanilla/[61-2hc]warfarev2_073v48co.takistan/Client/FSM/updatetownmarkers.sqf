@@ -14,14 +14,17 @@ while {!gameOver} do {
 			_activationTime = _town getVariable ["wfbe_town_activation_time", -1];
 			_revealed = _activationTime >= 0 && {_activationTime == (_town getVariable ["wfbe_last_revealed_activation", -1])};
 			if (_activationTime >= 0 && !_revealed) then {
-				_nearbyEntities = (_town nearEntities [["Man","Car","Motorcycle","Tank","Air","Ship"], 600]) unitsBelowHeight 20;
-				_revealed = ({
-					if (_x isKindOf "Man") then {
-						alive _x && {side (group _x) == WFBE_Client_SideJoined}
-					} else {
-						({alive _x && {side (group _x) == WFBE_Client_SideJoined}} count (crew _x)) > 0
-					}
-				} count _nearbyEntities) > 0;
+				_revealed = (_town getVariable "sideID") == WFBE_Client_SideID;
+				if (!_revealed) then {
+					_nearbyEntities = (_town nearEntities [["Man","Car","Motorcycle","Tank","Air","Ship"], 600]) unitsBelowHeight 20;
+					_revealed = ({
+						if (_x isKindOf "Man") then {
+							alive _x && {side (group _x) == WFBE_Client_SideJoined}
+						} else {
+							({alive _x && {side (group _x) == WFBE_Client_SideJoined}} count (crew _x)) > 0
+						}
+					} count _nearbyEntities) > 0;
+				};
 				if (_revealed) then {_town setVariable ["wfbe_last_revealed_activation", _activationTime]};
 			};
 			if (_revealed) then {
