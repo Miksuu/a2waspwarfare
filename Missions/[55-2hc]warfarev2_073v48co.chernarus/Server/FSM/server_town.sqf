@@ -212,7 +212,14 @@ while {!WFBE_GameOver} do {
 
 			if (missionNamespace getVariable Format ["WFBE_%1_PRESENT",_newSide]) then {[_newSide, "Captured", _location] Spawn SideMessage};
 
-			_location setVariable ["sideID",_newSID,true];
+			isNil {
+				private ["_captureSupplyPercent"];
+				_captureSupplyPercent = 75;
+				// Start the existing refill timer partway through its cycle.
+				_location setVariable ["wfbe_supply_mission_empty_since", time - (WFBE_CO_VAR_SupplyMissionRegenInterval * _captureSupplyPercent / 100)];
+				_location setVariable ["wfbe_supply_mission_percent", _captureSupplyPercent, true];
+				_location setVariable ["sideID",_newSID,true];
+			};
 
 			[nil, "TownCaptured", [_location, _sideID, _newSID]] Call WFBE_CO_FNC_SendToClients;
 			if ((missionNamespace getVariable "WFBE_C_CAMPS_CREATE") > 0) then {[_location, _sideID, _newSID] Spawn WFBE_SE_FNC_SetCampsToSide};
