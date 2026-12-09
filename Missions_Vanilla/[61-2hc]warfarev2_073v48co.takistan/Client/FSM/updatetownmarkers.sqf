@@ -1,5 +1,5 @@
 // Marty: Restore pre-May 2026 town SV marker behavior; keep supply-role labels without recent visibility/cache changes.
-private["_tcarm","_units","_canCollectSupply","_activeAreaMarker","_activeAreaAlpha","_nearbyEntities","_friendlyPresent","_ownerColorKey"];
+private["_tcarm","_units","_canCollectSupply","_activeAreaMarker","_activationTime","_revealed","_nearbyEntities","_ownerColorKey"];
 
 _tcarm = missionNamespace getVariable "WFBE_C_PLAYERS_MARKER_TOWN_RANGE";
 
@@ -11,29 +11,32 @@ while {!gameOver} do {
 		_town = _x;
 		_activeAreaMarker = _town getVariable "wfbe_active_area_marker";
 		if (!isNil "_activeAreaMarker") then {
-			_activeAreaAlpha = 0;
-			if (_town getVariable ["wfbe_town_active_area", false]) then {
+			_activationTime = _town getVariable ["wfbe_town_activation_time", -1];
+			_revealed = _activationTime >= 0 && {_activationTime == (_town getVariable ["wfbe_last_revealed_activation", -1])};
+			if (_activationTime >= 0 && !_revealed) then {
 				_nearbyEntities = (_town nearEntities [["Man","Car","Motorcycle","Tank","Air","Ship"], 600]) unitsBelowHeight 20;
-				_friendlyPresent = ({
+				_revealed = ({
 					if (_x isKindOf "Man") then {
 						alive _x && {side (group _x) == WFBE_Client_SideJoined}
 					} else {
 						({alive _x && {side (group _x) == WFBE_Client_SideJoined}} count (crew _x)) > 0
 					}
 				} count _nearbyEntities) > 0;
-				if (_friendlyPresent) then {
-					_ownerColorKey = switch ((_town getVariable "sideID") Call WFBE_CO_FNC_GetSideFromID) do {
-						case west: {"WFBE_C_WEST_COLOR"};
-						case east: {"WFBE_C_EAST_COLOR"};
-						case resistance: {"WFBE_C_GUER_COLOR"};
-						case civilian: {"WFBE_C_CIV_COLOR"};
-						default {"WFBE_C_UNKNOWN_COLOR"};
-					};
-					_activeAreaMarker setMarkerColorLocal (missionNamespace getVariable _ownerColorKey);
-					_activeAreaAlpha = 0.3;
-				};
+				if (_revealed) then {_town setVariable ["wfbe_last_revealed_activation", _activationTime]};
 			};
-			_activeAreaMarker setMarkerAlphaLocal _activeAreaAlpha;
+			if (_revealed) then {
+				_ownerColorKey = switch ((_town getVariable "sideID") Call WFBE_CO_FNC_GetSideFromID) do {
+					case west: {"WFBE_C_WEST_COLOR"};
+					case east: {"WFBE_C_EAST_COLOR"};
+					case resistance: {"WFBE_C_GUER_COLOR"};
+					case civilian: {"WFBE_C_CIV_COLOR"};
+					default {"WFBE_C_UNKNOWN_COLOR"};
+				};
+				_activeAreaMarker setMarkerColorLocal (missionNamespace getVariable _ownerColorKey);
+				_activeAreaMarker setMarkerAlphaLocal 0.3;
+			} else {
+				_activeAreaMarker setMarkerAlphaLocal 0;
+			};
 		};
 
 		_range = (_town getVariable "range") * _tcarm;

@@ -5,7 +5,7 @@
 scriptName "Client\Init\Init_Markers.sqf";
 
 {
-	Private ["_townColor", "_townMarker", "_townSide", "_activeAreaMarker"];
+	Private ["_townColor", "_townMarker", "_townSide", "_activeAreaMarker", "_radiusMarker"];
 
 	//--- Wait for the sideID to be initialized.
 	waitUntil {!isNil {_x getVariable "sideID"}};
@@ -24,6 +24,13 @@ scriptName "Client\Init\Init_Markers.sqf";
 	_activeAreaMarker setMarkerBrushLocal "SOLID";
 	_activeAreaMarker setMarkerSizeLocal [600, 600];
 	_x setVariable ["wfbe_active_area_marker", _activeAreaMarker];
+
+	_radiusMarker = createMarkerLocal [Format ["WFBE_%1_Radius", str _x], getPos _x];
+	_radiusMarker setMarkerShapeLocal "ELLIPSE";
+	_radiusMarker setMarkerBrushLocal "Border";
+	_radiusMarker setMarkerSizeLocal (getMarkerSize _activeAreaMarker);
+	_radiusMarker setMarkerColorLocal "ColorBlack";
+	_radiusMarker setMarkerAlphaLocal 0.45;
 
 	//--- Place a marker over the logic.
 	_townMarker = Format ["WFBE_%1_CityMarker", str _x];

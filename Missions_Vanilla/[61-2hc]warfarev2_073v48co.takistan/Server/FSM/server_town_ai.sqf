@@ -1,4 +1,4 @@
-Private["_town","_range","_range_detect","_range_detect_active","_position","_groups","_town_camps","_town_camps_count","_town_teams","_team","_airHeight","_unitsInactiveMax","_patrol_delay","_patrol_enabled","_ai_delegation_enabled","_town_defender_enabled","_town_occupation_enabled","_showActiveArea","_areaChanged"];
+Private["_town","_range","_range_detect","_range_detect_active","_position","_groups","_town_camps","_town_camps_count","_town_teams","_team","_airHeight","_unitsInactiveMax","_patrol_delay","_patrol_enabled","_ai_delegation_enabled","_town_defender_enabled","_town_occupation_enabled"];
 
 for "_j" from 0 to ((count towns) - 1) step 1 do
 {
@@ -23,7 +23,6 @@ for "_k" from 0 to ((count towns) - 1) step 1 do
 	_town = towns select _k;
 	_town setVariable ["wfbe_active", false];
 	_town setVariable ["wfbe_active_air", false];
-	_town setVariable ["wfbe_town_active_area", false];
 	_town setVariable ["wfbe_inactivity", 0];
 	_town setVariable ["wfbe_active_override", false];
 	_town setVariable ['wfbe_active_vehicles', []];
@@ -166,6 +165,7 @@ while {!WFBE_GameOver} do {
 
 						//--- Man the defenses.
 						[_town, _side, "spawn"] Call WFBE_SE_FNC_OperateTownDefensesUnits;
+						_town setVariable ["wfbe_town_activation_time", time, true];
 
 						//// end of creating
 					};
@@ -206,6 +206,7 @@ while {!WFBE_GameOver} do {
 
 					//--- Despawn the town defenses unit.
 					[_town, _side, "remove"] Call WFBE_SE_FNC_OperateTownDefensesUnits;
+					_town setVariable ["wfbe_town_activation_time", -1, true];
 					//// end of inner block
 				};
 			};
@@ -218,12 +219,6 @@ while {!WFBE_GameOver} do {
 				};
 			};
 
-		};
-
-		_showActiveArea = _sideID != WFBE_C_UNKNOWN_ID && {(_town getVariable "wfbe_active") || (_town getVariable "wfbe_active_air")};
-		_areaChanged = if (_town getVariable "wfbe_town_active_area") then {!_showActiveArea} else {_showActiveArea};
-		if (_areaChanged) then {
-			_town setVariable ["wfbe_town_active_area", _showActiveArea, true];
 		};
 
 		sleep 0.05;
