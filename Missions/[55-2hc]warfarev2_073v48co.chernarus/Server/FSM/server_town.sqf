@@ -213,16 +213,11 @@ while {!WFBE_GameOver} do {
 			if (missionNamespace getVariable Format ["WFBE_%1_PRESENT",_newSide]) then {[_newSide, "Captured", _location] Spawn SideMessage};
 
 			isNil {
-				private ["_captureSupplyPercent","_activation","_markerSides"];
+				private ["_captureSupplyPercent"];
 				_captureSupplyPercent = 75;
 				// Start the existing refill timer partway through its cycle.
 				_location setVariable ["wfbe_supply_mission_empty_since", time - (WFBE_CO_VAR_SupplyMissionRegenInterval * _captureSupplyPercent / 100)];
 				_location setVariable ["wfbe_supply_mission_percent", _captureSupplyPercent, true];
-				_activation = _location getVariable ["wfbe_town_marker_activation", [-1, []]];
-				_markerSides = _activation select 1;
-				if ((_activation select 0) >= 0 && {!(_newSID in _markerSides)}) then {
-					_location setVariable ["wfbe_town_marker_activation", [_activation select 0, _markerSides + [_newSID]], true];
-				};
 				_location setVariable ["sideID",_newSID,true];
 			};
 
