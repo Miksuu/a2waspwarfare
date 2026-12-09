@@ -69,7 +69,7 @@ switch (WFBE_SK_V_Type) do {
 			false, 
 			true, 
 			"", 
-			"(player distance (call GetClosestFriendlyLocation) < 70) && (typeOf cursorTarget in ['WarfareSupplyTruck_RU', 'WarfareSupplyTruck_USMC', 'WarfareSupplyTruck_INS', 'WarfareSupplyTruck_Gue', 'WarfareSupplyTruck_CDF', 'UralSupply_TK_EP1', 'MtvrSupply_DES_EP1'])"
+			"alive player && {vehicle player == player} && {!isNull (call WFBE_CL_FNC_FindSupplyMissionTruck)} && {private ['_town']; _town = call GetClosestFriendlyLocation; !isNull _town && {player distance _town < 70}}"
 		];
 
 		// Marty: FOB construction and supply unloading (both while aiming at a supply truck), dismantling and status.

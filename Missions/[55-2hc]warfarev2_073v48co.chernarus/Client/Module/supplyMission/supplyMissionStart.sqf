@@ -1,11 +1,10 @@
 private ["_sourceTown", "_truck"];
 
 _sourceTown = call GetClosestFriendlyLocation;
-_truck = cursorTarget;
 if (isNull _sourceTown || {player distance _sourceTown >= 70}) exitWith {};
-if (!alive _truck || {!(typeOf _truck in WFBE_C_FOB_SUPPLYTRUCK_TYPES)}) exitWith {};
-if (player distance _truck >= 50) exitWith {
-	"Your supply truck is too far away to collect the supply from this town." call GroupChatMessage;
+_truck = call WFBE_CL_FNC_FindSupplyMissionTruck;
+if (isNull _truck) exitWith {
+	"Aim at the supply truck you want to load from within 50 meters." call GroupChatMessage;
 };
 
 WFBE_Client_PV_SupplyMissionStarted = [player, _truck, _sourceTown];

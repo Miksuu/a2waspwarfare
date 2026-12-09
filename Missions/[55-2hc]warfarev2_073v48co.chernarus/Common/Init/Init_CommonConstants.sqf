@@ -197,6 +197,7 @@ with missionNamespace do {
 	WFBE_C_FOB_DESTROY_BOUNTY = 10000; //--- Paid to the enemy player who destroys a FOB.
 	WFBE_C_FOB_FACTORY_TYPES = ["Barracks","Light","Heavy"]; //--- Buy Units tabs available at a FOB.
 	WFBE_C_FOB_SUPPLYTRUCK_TYPES = ['WarfareSupplyTruck_RU', 'WarfareSupplyTruck_USMC', 'WarfareSupplyTruck_INS', 'WarfareSupplyTruck_Gue', 'WarfareSupplyTruck_CDF', 'UralSupply_TK_EP1', 'MtvrSupply_DES_EP1'];
+	WFBE_C_SUPPLY_MISSION_TRUCK_TYPES = WFBE_C_FOB_SUPPLYTRUCK_TYPES + ['V3S_Supply_TK_GUE_EP1'];
 
 //--- Supply income stagnation when no players.
 	TEAM_WEST_TICKS_NO_PLAYERS = 0;

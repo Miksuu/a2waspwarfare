@@ -8,6 +8,7 @@ WFBE_SK_V_Root = 'Client\Module\Skill\Skill_';
 
 /* Functions */
 WFBE_SK_FNC_Apply = Compile preprocessFile "Client\Module\Skill\Skill_Apply.sqf";
+WFBE_CL_FNC_FindSupplyMissionTruck = Compile preprocessFileLineNumbers "Client\Module\supplyMission\findSupplyTruck.sqf";
 
 /* Define which classname belong to which skill group */
 WFBE_SK_V_Engineers = ['USMC_SoldierS_Engineer','CDF_Soldier_Engineer','Ins_Soldier_Sapper','TK_Soldier_Engineer_EP1','Ins_Soldier_CO','US_Soldier_Engineer_EP1','US_Soldier_Officer_EP1','BAF_Soldier_SL_DDPM','MVD_Soldier_TL','USMC_Soldier_TL','TK_Soldier_Officer_EP1']; // description="Engineer (Repair, Salvage, Camps restore)";

@@ -7,7 +7,7 @@ _town = _this select 2;
 if (!alive _player || {!isPlayer _player} || {!alive _truck} || {!(_town in towns)}) exitWith {};
 _side = side (group _player);
 if ((_town getVariable ["sideID", -1]) != (_side call WFBE_CO_FNC_GetSideID)) exitWith {};
-if (_player distance _town >= 70 || {_player distance _truck >= 50} || {!(typeOf _truck in WFBE_C_FOB_SUPPLYTRUCK_TYPES)}) exitWith {};
+if (_player distance _town >= 70 || {_player distance _truck >= 50} || {!(typeOf _truck in WFBE_C_SUPPLY_MISSION_TRUCK_TYPES)}) exitWith {};
 
 _notify = {
 	if (_player == player) then {
