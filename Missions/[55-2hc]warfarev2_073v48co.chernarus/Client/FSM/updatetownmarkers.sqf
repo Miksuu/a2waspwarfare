@@ -18,7 +18,7 @@ while {!gameOver} do {
 
 		if (_visible) then {
 			_supplyPercent = _town getVariable ["wfbe_supply_mission_percent", 0];
-			_marker setMarkerTextLocal format ["  SV: %1/%2  [%3%4]", _town getVariable "supplyValue", _town getVariable "maxSupplyValue", _supplyPercent, "%"];
+			_marker setMarkerTextLocal format ["  SV: %1/%2  [%3 %4]", _town getVariable "supplyValue", _town getVariable "maxSupplyValue", _supplyPercent, "%"];
 		} else {_marker setMarkerTextLocal ""};
 
 	} forEach towns;
