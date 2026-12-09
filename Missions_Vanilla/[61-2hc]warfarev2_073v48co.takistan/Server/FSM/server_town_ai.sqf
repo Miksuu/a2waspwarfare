@@ -1,4 +1,5 @@
 Private["_town","_range","_range_detect","_range_detect_active","_position","_groups","_town_camps","_town_camps_count","_town_teams","_team","_airHeight","_unitsInactiveMax","_patrol_delay","_patrol_enabled","_ai_delegation_enabled","_town_defender_enabled","_town_occupation_enabled"];
+Private ["_markerSides","_occupants","_unitSideID"];
 
 for "_j" from 0 to ((count towns) - 1) step 1 do
 {
@@ -78,6 +79,23 @@ while {!WFBE_GameOver} do {
 					};
 
 					if(!(_town getVariable "wfbe_active")) then {
+						// Remember the sides in the scan that woke the defenses, before spawning can yield.
+						_markerSides = [_sideID];
+						{
+							_occupants = if (_x isKindOf "Man") then {[_x]} else {crew _x};
+							{
+								if (alive _x) then {
+									_unitSideID = (side group _x) call WFBE_CO_FNC_GetSideID;
+									if !(_unitSideID in _markerSides) then {_markerSides set [count _markerSides, _unitSideID]};
+								};
+							} forEach _occupants;
+						} forEach _detected;
+						_town setVariable ["wfbe_town_marker_activation", [time, _markerSides], true];
+						[nil, "HandleSpecial", ["town-area-changed", _town]] call WFBE_CO_FNC_SendToClients;
+						if (WF_Debug) then {
+							["DEBUG", Format ["server_town_ai.sqf: Town [%1] marker activated for side IDs %2, owner %3, detected enemies %4.", _town getVariable "name", _markerSides, _sideID, _enemies]] call WFBE_CO_FNC_LogContent;
+						};
+
 						_below = 1;
 						_enemies_ground = 1;
 
@@ -165,7 +183,6 @@ while {!WFBE_GameOver} do {
 
 						//--- Man the defenses.
 						[_town, _side, "spawn"] Call WFBE_SE_FNC_OperateTownDefensesUnits;
-						_town setVariable ["wfbe_town_activation_time", time, true];
 
 						//// end of creating
 					};
@@ -206,7 +223,8 @@ while {!WFBE_GameOver} do {
 
 					//--- Despawn the town defenses unit.
 					[_town, _side, "remove"] Call WFBE_SE_FNC_OperateTownDefensesUnits;
-					_town setVariable ["wfbe_town_activation_time", -1, true];
+					_town setVariable ["wfbe_town_marker_activation", [-1, []], true];
+					[nil, "HandleSpecial", ["town-area-changed", _town]] call WFBE_CO_FNC_SendToClients;
 					//// end of inner block
 				};
 			};

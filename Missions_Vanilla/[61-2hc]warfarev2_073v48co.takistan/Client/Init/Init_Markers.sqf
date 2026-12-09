@@ -24,6 +24,7 @@ scriptName "Client\Init\Init_Markers.sqf";
 	_activeAreaMarker setMarkerBrushLocal "SOLID";
 	_activeAreaMarker setMarkerSizeLocal [600, 600];
 	_x setVariable ["wfbe_active_area_marker", _activeAreaMarker];
+	_x call WFBE_CL_FNC_UpdateTownAreaMarker;
 
 	_radiusMarker = createMarkerLocal [Format ["WFBE_%1_Radius", str _x], getPos _x];
 	_radiusMarker setMarkerShapeLocal "ELLIPSE";

@@ -6,6 +6,9 @@ _args set [0, "**NIL**"];
 _args = _args - ["**NIL**"]; //--- Strip the action request from the arguments.
 
 switch (_request) do {
+	case "town-area-changed": {
+		if (hasInterface) then {(_args select 0) call WFBE_CL_FNC_UpdateTownAreaMarker};
+	};
 	case "action-perform": {_args spawn WFBE_CL_FNC_Perform_Action};
 	case "commander-vote": {_args spawn WFBE_CL_FNC_Commander_VoteEnd};
 	case "commander-vote-start": {_args spawn WFBE_CL_FNC_Commander_VoteStart};
