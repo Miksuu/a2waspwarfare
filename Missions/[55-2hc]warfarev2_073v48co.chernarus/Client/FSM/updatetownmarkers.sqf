@@ -1,4 +1,4 @@
-private["_tcarm","_units","_supplyPercent","_supplyLabel"];
+private["_tcarm","_units","_supplyPercent"];
 
 _tcarm = missionNamespace getVariable "WFBE_C_PLAYERS_MARKER_TOWN_RANGE";
 
@@ -18,8 +18,7 @@ while {!gameOver} do {
 
 		if (_visible) then {
 			_supplyPercent = _town getVariable ["wfbe_supply_mission_percent", 0];
-			_supplyLabel = if (!isNil "WFBE_SK_V_Type" && {WFBE_SK_V_Type == "SpecOps"}) then {"SUPPLY "} else {""};
-			_marker setMarkerTextLocal format ["  SV: %1/%2  [%3%4%5]", _town getVariable "supplyValue", _town getVariable "maxSupplyValue", _supplyLabel, _supplyPercent, "%"];
+			_marker setMarkerTextLocal format ["  SV: %1/%2  [%3%4]", _town getVariable "supplyValue", _town getVariable "maxSupplyValue", _supplyPercent, "%"];
 		} else {_marker setMarkerTextLocal ""};
 
 	} forEach towns;
