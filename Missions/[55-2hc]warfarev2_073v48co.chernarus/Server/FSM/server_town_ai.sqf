@@ -1,5 +1,34 @@
 Private["_town","_range","_range_detect","_range_detect_active","_position","_groups","_town_camps","_town_camps_count","_town_teams","_team","_airHeight","_unitsInactiveMax","_patrol_delay","_patrol_enabled","_ai_delegation_enabled","_town_defender_enabled","_town_occupation_enabled"];
-Private ["_markerSides","_occupants","_unitSideID"];
+Private ["_updateAreaMarker","_townActive","_markerDetected"];
+
+_updateAreaMarker = {
+	private ["_detectedEntities","_activation","_activationTime","_markerSides","_occupants","_unitSideID"];
+	_detectedEntities = _this;
+	isNil {
+		_activation = _town getVariable ["wfbe_town_marker_activation", [-1, []]];
+		_activationTime = _activation select 0;
+		_markerSides = +(_activation select 1);
+		{
+			_occupants = if (_x isKindOf "Man") then {[_x]} else {crew _x};
+			{
+				if (alive _x) then {
+					_unitSideID = (side group _x) call WFBE_CO_FNC_GetSideID;
+					if (_unitSideID >= 0 && {!(_unitSideID in _markerSides)}) then {
+						_markerSides set [count _markerSides, _unitSideID];
+					};
+				};
+			} forEach _occupants;
+		} forEach _detectedEntities;
+		if !(_sideID in _markerSides) then {_markerSides set [count _markerSides, _sideID]};
+		if (_activationTime < 0 || {count _markerSides != count (_activation select 1)}) then {
+			_town setVariable ["wfbe_town_marker_activation", [if (_activationTime < 0) then {time} else {_activationTime}, _markerSides], true];
+			[nil, "HandleSpecial", ["town-area-changed", _town]] call WFBE_CO_FNC_SendToClients;
+			if (WF_Debug) then {
+				["DEBUG", Format ["server_town_ai.sqf: Town [%1] marker visible to side IDs %2.", _town getVariable "name", _markerSides]] call WFBE_CO_FNC_LogContent;
+			};
+		};
+	};
+};
 
 for "_j" from 0 to ((count towns) - 1) step 1 do
 {
@@ -63,11 +92,19 @@ while {!WFBE_GameOver} do {
 				if (_town_occupation_enabled) then {_side_enabled = true};
 			};
 
+			_townActive = (_town getVariable "wfbe_active") || (_town getVariable "wfbe_active_air");
+			if (_side_enabled || _townActive) then {
+				_dynRange = if (_townActive) then {_range_detect_active} else {_range_detect};
+				_detected = (_town nearEntities [["Man","Car","Motorcycle","Tank","Air","Ship"],_dynRange]) unitsBelowHeight 20;
+				_markerDetected = _detected;
+				if (_townActive && {_dynRange != _range}) then {
+					_markerDetected = (_town nearEntities [["Man","Car","Motorcycle","Tank","Air","Ship"],_range]) unitsBelowHeight 20;
+				};
+				if (_townActive) then {_markerDetected call _updateAreaMarker};
+			};
+
 			if(_side_enabled) then
 			{
-				_dynRange = if (_town getVariable "wfbe_active" || _town getVariable "wfbe_active_air") then {_range_detect_active} else {_range_detect};
-				_detected = (_town nearEntities [["Man","Car","Motorcycle","Tank","Air","Ship"],_dynRange]) unitsBelowHeight 20;
-
 				_enemies = [_detected, _side] Call WFBE_CO_FNC_GetAreaEnemiesCount;
 				if(_enemies > 0)then{
 					///
@@ -79,22 +116,7 @@ while {!WFBE_GameOver} do {
 					};
 
 					if(!(_town getVariable "wfbe_active")) then {
-						// Remember the sides in the scan that woke the defenses, before spawning can yield.
-						_markerSides = [_sideID];
-						{
-							_occupants = if (_x isKindOf "Man") then {[_x]} else {crew _x};
-							{
-								if (alive _x) then {
-									_unitSideID = (side group _x) call WFBE_CO_FNC_GetSideID;
-									if !(_unitSideID in _markerSides) then {_markerSides set [count _markerSides, _unitSideID]};
-								};
-							} forEach _occupants;
-						} forEach _detected;
-						_town setVariable ["wfbe_town_marker_activation", [time, _markerSides], true];
-						[nil, "HandleSpecial", ["town-area-changed", _town]] call WFBE_CO_FNC_SendToClients;
-						if (WF_Debug) then {
-							["DEBUG", Format ["server_town_ai.sqf: Town [%1] marker activated for side IDs %2, owner %3, detected enemies %4.", _town getVariable "name", _markerSides, _sideID, _enemies]] call WFBE_CO_FNC_LogContent;
-						};
+						if (!_townActive) then {_detected call _updateAreaMarker};
 
 						_below = 1;
 						_enemies_ground = 1;
