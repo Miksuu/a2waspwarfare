@@ -82,6 +82,7 @@ WFBE_SE_FNC_CallDatabaseStoreSide = Compile preprocessFileLineNumbers "Server\Mo
 WFBE_SE_FNC_GetTeamScore = Compile preprocessFileLineNumbers "Server\Module\AntiStack\getTeamScore.sqf";
 WFBE_SE_FNC_CountPlayerScores = Compile preprocessFileLineNumbers "Server\Module\AntiStack\countPlayerScores.sqf";
 WFBE_SE_FNC_CompareTeamScores = Compile preprocessFileLineNumbers "Server\Module\AntiStack\compareTeamScores.sqf";
+WFBE_SE_FNC_EffectiveTeamScores = Compile preprocessFileLineNumbers "Server\Module\AntiStack\effectiveTeamScores.sqf";
 WFBE_SE_FNC_CallDatabaseSendPlayerList = Compile preprocessFileLineNumbers "Server\Module\AntiStack\callDatabaseSendPlayerList.sqf";
 WFBE_SE_FNC_GetTeamScoreMonitor = Compile preprocessFileLineNumbers "Server\Module\AntiStack\getTeamScoreMonitor.sqf";
 WFBE_SE_PVEH_ClientHasConnectedAtLaunch = Call Compile preprocessFileLineNumbers "Server\Module\AntiStack\clientHasConnectedAtLaunch.sqf";
@@ -632,7 +633,6 @@ if !(isNil "PerformanceAudit_Record") then {
 };
 if (_antiStackEnabled) then {
 	[] execVM "Server\Module\AntiStack\countPlayerScores.sqf";
-	[] execVM "Server\Module\AntiStack\monitorTeamToJoin.sqf";
 	[] execVM "Server\Module\AntiStack\skillDiffCompensation.sqf";
 
 	// 0 = NONE
@@ -640,6 +640,8 @@ if (_antiStackEnabled) then {
 	// 2 = TAKISTAN
 	["SET_MAP", 1] call WFBE_SE_FNC_CallDatabaseSetMap;
 };
+
+[] execVM "Server\Module\AntiStack\monitorTeamToJoin.sqf";
 
 _logMatchWinPlayerCountThreshold = 10;
 

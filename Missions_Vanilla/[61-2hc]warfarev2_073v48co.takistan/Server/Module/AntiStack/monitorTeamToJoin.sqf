@@ -1,15 +1,61 @@
-private["_side","_name","_uid","_totalSkillBLUFOR","_totalSkillOPFOR","_canJoin"];
+private ["_westSkill", "_eastSkill", "_westPlayers", "_eastPlayers", "_uid", "_side", "_now", "_previousSample", "_previousGap", "_skillMinuteGap", "_adjustment", "_scores", "_westScore", "_eastScore", "_requiredSide", "_response", "_sampleSeconds"];
 
-_side = west;
+WFBE_SE_ANTI_STACK_SNAPSHOT = [];
+_skillMinuteGap = 0;
+_previousSample = -1;
+_previousGap = 0;
+_sampleSeconds = 30;
 
-_totalSkillBLUFOR = 0;
-_totalSkillOPFOR = 0;
+// Side -1 clears a previous match; 0 permits either side, 1 means west and 2 means east.
+"A2WaspDatabase" callExtension "1001,-1,0,0,0,0";
+if ((missionNamespace getVariable ["WFBE_C_ANTISTACK_ENABLED", 1]) == 0) exitWith {};
 
-_totalSkillBLUFOR = [west] call WFBE_SE_FNC_GetTeamScoreMonitor;
-_totalSkillOPFOR = [east] call WFBE_SE_FNC_GetTeamScoreMonitor;
+while {!WFBE_GameOver} do {
+    _westSkill = [west, ""] call WFBE_SE_FNC_GetTeamScore;
+    _eastSkill = [east, ""] call WFBE_SE_FNC_GetTeamScore;
+    _now = diag_tickTime;
 
-if (_totalSkillBLUFOR > _totalSkillOPFOR) then {
-	_side = east;
-} else {
-	_side = west;
+    if (!WFBE_GameOver && (typeName _westSkill == "SCALAR") && (typeName _eastSkill == "SCALAR")) then {
+        if (_previousSample >= 0 && (_now - _previousSample) <= 75) then {
+            _skillMinuteGap = _skillMinuteGap + (_previousGap * ((_now - _previousSample) / 60));
+        };
+        _previousSample = _now;
+        _previousGap = _westSkill - _eastSkill;
+        _adjustment = _skillMinuteGap * (WFBE_C_ANTISTACK_SKILL_MINUTE_WEIGHT max 0);
+
+        _westPlayers = 0;
+        _eastPlayers = 0;
+        {
+            if (isPlayer _x) then {
+                _uid = getPlayerUID _x;
+                _side = missionNamespace getVariable format ["WFBE_JIP_USER%1_TEAM_JOINED", _uid];
+                if (isNil "_side") then {
+                    _side = missionNamespace getVariable format ["WFBE_PLAYER_%1_CONNECTED_AT_LAUNCH", _uid];
+                };
+                if !(isNil "_side") then {
+                    if (_side == west) then { _westPlayers = _westPlayers + 1; };
+                    if (_side == east) then { _eastPlayers = _eastPlayers + 1; };
+                };
+            };
+        } forEach allUnits;
+
+        _scores = [_westSkill, _eastSkill, _westPlayers, _eastPlayers, _adjustment] call WFBE_SE_FNC_EffectiveTeamScores;
+        _westScore = _scores select 0;
+        _eastScore = _scores select 1;
+        _requiredSide = 0;
+        if (_westScore < _eastScore) then { _requiredSide = 1; };
+        if (_eastScore < _westScore) then { _requiredSide = 2; };
+        WFBE_SE_ANTI_STACK_SNAPSHOT = [_now, _westSkill, _eastSkill, _requiredSide];
+        _response = "A2WaspDatabase" callExtension format ["1001,%1,%2,%3,%4,%5", _requiredSide, _skillMinuteGap, _adjustment, _westScore, _eastScore];
+        if (_response != "[1]") then {
+            ["WARNING", "AntiStack: Could not queue the join recommendation for Discord."] call WFBE_CO_FNC_LogContent;
+        };
+    } else {
+        _previousSample = -1;
+    };
+
+    if (!WFBE_GameOver) then { uiSleep _sampleSeconds; };
 };
+
+WFBE_SE_ANTI_STACK_SNAPSHOT = [];
+"A2WaspDatabase" callExtension "1001,-1,0,0,0,0";

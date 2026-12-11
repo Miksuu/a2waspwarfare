@@ -1,4 +1,4 @@
-private["_side","_name","_uid","_totalSkillBLUFOR","_totalSkillOPFOR","_canJoin","_playersOnBLUFOR","_playersOnOPFOR","_playerNumberDifferenceBLUFOR","_playerNumberDifferenceOPFOR","_player","_totalEffectiveSkillBLUFOR","_totalEffectiveSkillOPFOR"];
+private["_side","_name","_uid","_totalSkillBLUFOR","_totalSkillOPFOR","_canJoin","_playersOnBLUFOR","_playersOnOPFOR","_scores","_player","_totalEffectiveSkillBLUFOR","_totalEffectiveSkillOPFOR"];
 
 _side = _this select 0;
 _name = _this select 1;
@@ -12,8 +12,6 @@ _playersOnOPFOR = 0;
 
 _totalEffectiveSkillBLUFOR = _totalSkillBLUFOR;
 _totalEffectiveSkillOPFOR = _totalSkillOPFOR;
-
-_diffCoef = 0;
 
 _canJoin = true;
 
@@ -37,51 +35,26 @@ if (_side == west) then {
 	};
 };
 
-_playerNumberDifferenceBLUFOR = _playersOnBLUFOR - _playersOnOPFOR;
-_playerNumberDifferenceOPFOR = _playersOnOPFOR - _playersOnBLUFOR;
-
-if (_playerNumberDifferenceBLUFOR > 0 && ((_playersOnBLUFOR + _playersOnOPFOR) < 8)) then {
-	_diffCoef = _playerNumberDifferenceBLUFOR * PLAYER_NUMBER_DIFFERENCE_MODIFIER * 2;
-	_totalEffectiveSkillBLUFOR = _totalSkillBLUFOR * (1 + _diffCoef);
-} else {
-	if (_playerNumberDifferenceBLUFOR > 0 && ((_playersOnBLUFOR + _playersOnOPFOR) < 12)) then {
-		_diffCoef = _playerNumberDifferenceBLUFOR * PLAYER_NUMBER_DIFFERENCE_MODIFIER;
-		_totalEffectiveSkillBLUFOR = _totalSkillBLUFOR * (1 + _diffCoef);
-	} else {
-		_diffCoef = 0;
-		_totalEffectiveSkillBLUFOR = _totalSkillBLUFOR;
-	};
-};
-
-if (_playerNumberDifferenceOPFOR > 0 && ((_playersOnBLUFOR + _playersOnOPFOR) < 8)) then {
-	_diffCoef = _playerNumberDifferenceOPFOR * PLAYER_NUMBER_DIFFERENCE_MODIFIER * 2;
-	_totalEffectiveSkillOPFOR = _totalSkillOPFOR * (1 + _diffCoef);
-} else {
-	if (_playerNumberDifferenceOPFOR > 0 && ((_playersOnBLUFOR + _playersOnOPFOR) < 12)) then {
-		_diffCoef = _playerNumberDifferenceOPFOR * PLAYER_NUMBER_DIFFERENCE_MODIFIER;
-		_totalEffectiveSkillOPFOR = _totalSkillOPFOR * (1 + _diffCoef);
-	} else {
-		_diffCoef = 0;
-		_totalEffectiveSkillOPFOR = _totalSkillOPFOR;
-	};
-};
+_scores = [_totalSkillBLUFOR, _totalSkillOPFOR, _playersOnBLUFOR, _playersOnOPFOR, 0] call WFBE_SE_FNC_EffectiveTeamScores;
+_totalEffectiveSkillBLUFOR = _scores select 0;
+_totalEffectiveSkillOPFOR = _scores select 1;
 
 if (_side == west) then {
 	if (_totalEffectiveSkillBLUFOR > _totalEffectiveSkillOPFOR) then {
 		_canJoin = false;
-		["INFORMATION", Format["CompareTeamScores.sqf: BLUFOR total skills: sum [%1], effective [%2]. OPFOR total skills: sum [%3], effective [%4]. Coef: %5. Player (name: %6) (UID: %7) side: %8. Player can join: [%9]", _totalSkillBLUFOR, _totalEffectiveSkillBLUFOR, _totalSkillOPFOR, _totalEffectiveSkillOPFOR, _diffCoef, _name, _uid, _side, _canJoin]] Call WFBE_CO_FNC_LogContent;
+		["INFORMATION", Format["CompareTeamScores.sqf: BLUFOR total skills: sum [%1], effective [%2]. OPFOR total skills: sum [%3], effective [%4]. Player (name: %5) (UID: %6) side: %7. Player can join: [%8]", _totalSkillBLUFOR, _totalEffectiveSkillBLUFOR, _totalSkillOPFOR, _totalEffectiveSkillOPFOR, _name, _uid, _side, _canJoin]] Call WFBE_CO_FNC_LogContent;
 		[leader group _player, "LocalizeMessage", ['Teamstack',_name,_uid,_side]] Call WFBE_CO_FNC_SendToClient;
 	};
 } else {
 	if (_side == east) then {
 		if (_totalEffectiveSkillOPFOR > _totalEffectiveSkillBLUFOR) then {
 			_canJoin = false;
-			["INFORMATION", Format["CompareTeamScores.sqf: BLUFOR total skills: sum [%1], effective [%2]. OPFOR total skills: sum [%3], effective [%4]. Coef: %5. Player (name: %6) (UID: %7) side: %8. Player can join: [%9]", _totalSkillBLUFOR, _totalEffectiveSkillBLUFOR, _totalSkillOPFOR, _totalEffectiveSkillOPFOR, _diffCoef, _name, _uid, _side, _canJoin]] Call WFBE_CO_FNC_LogContent;
+			["INFORMATION", Format["CompareTeamScores.sqf: BLUFOR total skills: sum [%1], effective [%2]. OPFOR total skills: sum [%3], effective [%4]. Player (name: %5) (UID: %6) side: %7. Player can join: [%8]", _totalSkillBLUFOR, _totalEffectiveSkillBLUFOR, _totalSkillOPFOR, _totalEffectiveSkillOPFOR, _name, _uid, _side, _canJoin]] Call WFBE_CO_FNC_LogContent;
 			[leader group _player, "LocalizeMessage", ['Teamstack',_name,_uid,_side]] Call WFBE_CO_FNC_SendToClient;
 		};
 	};
 };
 
-["INFORMATION", Format["CompareTeamScores.sqf: BLUFOR total skills: sum [%1], effective [%2]. OPFOR total skills: sum [%3], effective [%4]. Coef: %5. Player (name: %6) (UID: %7) side: %8. Player can join: [%9]", _totalSkillBLUFOR, _totalEffectiveSkillBLUFOR, _totalSkillOPFOR, _totalEffectiveSkillOPFOR, _diffCoef, _name, _uid, _side, _canJoin]] Call WFBE_CO_FNC_LogContent;
+["INFORMATION", Format["CompareTeamScores.sqf: BLUFOR total skills: sum [%1], effective [%2]. OPFOR total skills: sum [%3], effective [%4]. Player (name: %5) (UID: %6) side: %7. Player can join: [%8]", _totalSkillBLUFOR, _totalEffectiveSkillBLUFOR, _totalSkillOPFOR, _totalEffectiveSkillOPFOR, _name, _uid, _side, _canJoin]] Call WFBE_CO_FNC_LogContent;
 
 _canJoin

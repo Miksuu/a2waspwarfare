@@ -1,4 +1,4 @@
-private ["_canJoin","_name","_player","_side","_uid","_skillBLUFOR","_skillOPFOR","_hasConnectedAtLaunchToSide","_teamJoinedConfirmed"];
+private ["_canJoin","_name","_player","_side","_uid","_skillBLUFOR","_skillOPFOR","_hasConnectedAtLaunchToSide","_teamJoinedConfirmed","_snapshot","_requiredSide"];
 
 _player = _this select 0;
 _side = _this select 1;
@@ -55,10 +55,25 @@ if ( !(isNil "_teamJoinedConfirmed")) then { //--- Retrieve JIP Information if t
 
 			["INFORMATION", Format["RequestJoin.sqf: Player [%1] (UID: [%2]) hasn't joined either side in this match. Checking team skills...", _name, _uid]] Call WFBE_CO_FNC_LogContent;
 
-			_skillBLUFOR = [west, _uid] Call WFBE_SE_FNC_GetTeamScore;
-			_skillOPFOR = [east, _uid] Call WFBE_SE_FNC_GetTeamScore;
-
-			_canJoin = [_side, _name, _uid, _player, _skillBLUFOR, _skillOPFOR] call WFBE_SE_FNC_CompareTeamScores;
+			_snapshot = missionNamespace getVariable ["WFBE_SE_ANTI_STACK_SNAPSHOT", []];
+			if (count _snapshot == 4 && {diag_tickTime - (_snapshot select 0) <= 75}) then {
+				_skillBLUFOR = _snapshot select 1;
+				_skillOPFOR = _snapshot select 2;
+				_requiredSide = _snapshot select 3;
+				_canJoin = !((_side == west && _requiredSide == 2) || (_side == east && _requiredSide == 1));
+				if (!_canJoin) then {
+					[leader group _player, "LocalizeMessage", ['Teamstack',_name,_uid,_side]] Call WFBE_CO_FNC_SendToClient;
+				};
+			} else {
+				_skillBLUFOR = [west, _uid] Call WFBE_SE_FNC_GetTeamScore;
+				_skillOPFOR = [east, _uid] Call WFBE_SE_FNC_GetTeamScore;
+				if ((typeName _skillBLUFOR == "SCALAR") && (typeName _skillOPFOR == "SCALAR")) then {
+					_canJoin = [_side, _name, _uid, _player, _skillBLUFOR, _skillOPFOR] call WFBE_SE_FNC_CompareTeamScores;
+				} else {
+					_skillBLUFOR = 0;
+					_skillOPFOR = 0;
+				};
+			};
 
 			if (_canJoin) then {
 				_reason = " (Player joined the weaker team. Joining allowed.)";
