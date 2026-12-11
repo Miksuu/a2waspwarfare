@@ -1,4 +1,4 @@
-private ["_westSkill", "_eastSkill", "_westPlayers", "_eastPlayers", "_uid", "_side", "_now", "_previousSample", "_previousGap", "_skillMinuteGap", "_adjustment", "_scores", "_westScore", "_eastScore", "_requiredSide", "_response", "_sampleSeconds", "_nextLogAt", "_lastRequiredSide", "_sideLabel", "_sampleFailed", "_balanceDetails"];
+private ["_westSkill", "_eastSkill", "_westPlayers", "_eastPlayers", "_uid", "_side", "_now", "_previousSample", "_previousGap", "_skillMinuteGap", "_adjustment", "_scores", "_westScore", "_eastScore", "_requiredSide", "_response", "_sampleSeconds", "_nextLogAt", "_lastRequiredSide", "_sideLabel", "_sampleFailed", "_balanceDetails", "_diagnosticsResponse"];
 
 WFBE_SE_ANTI_STACK_SNAPSHOT = [];
 _skillMinuteGap = 0;
@@ -11,6 +11,7 @@ _sampleFailed = false;
 
 // Side -1 clears a previous match; 0 permits either side, 1 means west and 2 means east.
 "A2WaspDatabase" callExtension "1001,-1,0,0,0,0";
+"A2WaspDatabase" callExtension "1005";
 if ((missionNamespace getVariable ["WFBE_C_ANTISTACK_ENABLED", 1]) == 0) exitWith {};
 
 while {!WFBE_GameOver} do {
@@ -64,7 +65,14 @@ while {!WFBE_GameOver} do {
         if (_response != "[1]") then {
             ["WARNING", "AntiStack: Could not queue the join recommendation for Discord.", 2] call WFBE_CO_FNC_LogContent;
         };
+        _diagnosticsResponse = "A2WaspDatabase" callExtension (
+            format ["1005,%1,%2,%3,%4,%5,%6", _requiredSide, _westPlayers, _eastPlayers, _westSkill, _eastSkill, _westScore]
+            + format [",%1,%2,%3,%4,%5,%6", _eastScore, _skillMinuteGap, _adjustment, WFBE_C_ANTISTACK_SKILL_MINUTE_WEIGHT max 0, PLAYER_NUMBER_DIFFERENCE_MODIFIER, if (_response == "[1]") then {1} else {0}]
+        );
         if (_now >= _nextLogAt) then {
+            if (_diagnosticsResponse != "[1]") then {
+                ["WARNING", "AntiStack: Could not queue the Discord diagnostics snapshot.", 2] call WFBE_CO_FNC_LogContent;
+            };
             ["INFORMATION", format ["AntiStack: Balance sample %1 databaseQueueAccepted=%2", _balanceDetails, _response == "[1]"], 1] call WFBE_CO_FNC_LogContent;
             _nextLogAt = _now + 60;
         };
@@ -81,3 +89,4 @@ while {!WFBE_GameOver} do {
 
 WFBE_SE_ANTI_STACK_SNAPSHOT = [];
 "A2WaspDatabase" callExtension "1001,-1,0,0,0,0";
+"A2WaspDatabase" callExtension "1005";
