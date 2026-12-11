@@ -86,12 +86,12 @@
 	      <Italian>&lt;br/&gt;Warfare is a blend of a team-based multiplayer mission and realtime strategy, where BLUFOR and OPFOR fight for the island control. Key objectives are to capture towns, defend your base and destroy the base of enemy. Both sides are lead by a commander, who influences his side's strategy. There are two kinds of resources: Supply points are used by the commander for building factories. Money is used to purchase weapons, units and vehicles.</Italian>
       </Key>
 	<Key ID="STR_WF_CHAT_Teamstack"><!--shared U-->
-        <English>You are not allowed to join this team to guarantee balanced teams. Please join the team with lower skill value.  ---  BLUFOR skill: %1  ---  OPFOR skill: %2  ---</English>
-        <French>Vous n'êtes pas autorisé à rejoindre cette équipe pour préserver l'équilibre des forces. Merci de rejoindre l'équipe la plus faible. -- BLUFOR skill: %1 -- OPFOR skill: %2 --</French>
-		    <German>Du darfst diesem Team nicht beitreten, um die Ausgeglichenheit der Teams zu wahren. Bitte tritt dem Team mit dem geringeren Skill-Wert bei. -- BLUFOR-Skill: %1 -- OPFOR-Skill: %2 --</German>
-        <Russian>Вам запрещено присоединяться к этой команде, чтобы не нарушать баланс команд. Пожалуйста, присоединитесь к команде с недостающим уровнем навыков. -- Навык синих: %1 -- Навык красных: %2 --</Russian>
-        <Italian>You are not allowed to join this team to guarantee balanced teams. Please join the team with lower skill value.  ---  BLUFOR skill: %1  ---  OPFOR skill: %2  ---</Italian>
-        <Spanish>No tienes permitido unirte a este equipo para garantizar equipos equilibrados. Únete al equipo con menor valor de habilidad. -- Habilidad en BLUFOR: %1 -- Habilidad en OPFOR: %2 --</Spanish>
+        <English>To keep the teams balanced, please join the other side.</English>
+        <French>Pour garder les équipes équilibrées, rejoignez l'autre camp.</French>
+        <German>Bitte tritt der anderen Seite bei, damit die Teams ausgeglichen bleiben.</German>
+        <Russian>Чтобы сохранить баланс команд, пожалуйста, присоединитесь к другой стороне.</Russian>
+        <Italian>Per mantenere equilibrate le squadre, unisciti all'altra fazione.</Italian>
+        <Spanish>Para mantener el equilibrio entre los equipos, únete al otro bando.</Spanish>
       </Key>
     <Key ID="STR_WF_CHAT_TeamstackOrTeamSwap"><!--shared U-->
         <English>You are not allowed to join this team to guarantee balanced teams, or because you've been locked to other side in this match already. Please join the other team.</English>
