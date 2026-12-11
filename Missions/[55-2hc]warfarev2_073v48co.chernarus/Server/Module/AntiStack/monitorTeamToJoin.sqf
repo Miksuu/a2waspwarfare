@@ -1,10 +1,13 @@
-private ["_westSkill", "_eastSkill", "_westPlayers", "_eastPlayers", "_uid", "_side", "_now", "_previousSample", "_previousGap", "_skillMinuteGap", "_adjustment", "_scores", "_westScore", "_eastScore", "_requiredSide", "_response", "_sampleSeconds"];
+private ["_westSkill", "_eastSkill", "_westPlayers", "_eastPlayers", "_uid", "_side", "_now", "_previousSample", "_previousGap", "_skillMinuteGap", "_adjustment", "_scores", "_westScore", "_eastScore", "_requiredSide", "_response", "_sampleSeconds", "_nextLogAt", "_lastRequiredSide", "_sideLabel", "_sampleFailed", "_balanceDetails"];
 
 WFBE_SE_ANTI_STACK_SNAPSHOT = [];
 _skillMinuteGap = 0;
 _previousSample = -1;
 _previousGap = 0;
 _sampleSeconds = 30;
+_nextLogAt = 0;
+_lastRequiredSide = -1;
+_sampleFailed = false;
 
 // Side -1 clears a previous match; 0 permits either side, 1 means west and 2 means east.
 "A2WaspDatabase" callExtension "1001,-1,0,0,0,0";
@@ -45,13 +48,32 @@ while {!WFBE_GameOver} do {
         _requiredSide = 0;
         if (_westScore < _eastScore) then { _requiredSide = 1; };
         if (_eastScore < _westScore) then { _requiredSide = 2; };
-        WFBE_SE_ANTI_STACK_SNAPSHOT = [_now, _westSkill, _eastSkill, _requiredSide];
+        _sideLabel = ["either side", "BLUFOR", "OPFOR"] select _requiredSide;
+        if (_requiredSide != _lastRequiredSide) then {
+            ["INFORMATION", format ["AntiStack: New joiners may pick %1.", _sideLabel], 1] call WFBE_CO_FNC_LogContent;
+            _lastRequiredSide = _requiredSide;
+        };
+        if (_sampleFailed) then {
+            ["INFORMATION", "AntiStack: Team skill sampling resumed.", 1] call WFBE_CO_FNC_LogContent;
+            _sampleFailed = false;
+        };
+
+        _balanceDetails = format ["side=%1 players(BLUFOR,OPFOR)=%2 rawSkill=%3 effectiveSkill=%4 skillMinuteGap(BLUFOR-OPFOR)=%5 signedAdjustment=%6 weight=%7 headcountModifier=%8", _sideLabel, [_westPlayers, _eastPlayers], [_westSkill, _eastSkill], _scores, _skillMinuteGap, _adjustment, WFBE_C_ANTISTACK_SKILL_MINUTE_WEIGHT max 0, PLAYER_NUMBER_DIFFERENCE_MODIFIER];
+        WFBE_SE_ANTI_STACK_SNAPSHOT = [_now, _westSkill, _eastSkill, _requiredSide, _balanceDetails];
         _response = "A2WaspDatabase" callExtension format ["1001,%1,%2,%3,%4,%5", _requiredSide, _skillMinuteGap, _adjustment, _westScore, _eastScore];
         if (_response != "[1]") then {
-            ["WARNING", "AntiStack: Could not queue the join recommendation for Discord."] call WFBE_CO_FNC_LogContent;
+            ["WARNING", "AntiStack: Could not queue the join recommendation for Discord.", 2] call WFBE_CO_FNC_LogContent;
+        };
+        if (_now >= _nextLogAt) then {
+            ["INFORMATION", format ["AntiStack: Balance sample %1 databaseQueueAccepted=%2", _balanceDetails, _response == "[1]"], 1] call WFBE_CO_FNC_LogContent;
+            _nextLogAt = _now + 60;
         };
     } else {
         _previousSample = -1;
+        if (!WFBE_GameOver && !_sampleFailed) then {
+            ["WARNING", format ["AntiStack: Team skill sample unavailable. BLUFOR response type=%1 OPFOR response type=%2", typeName _westSkill, typeName _eastSkill], 2] call WFBE_CO_FNC_LogContent;
+            _sampleFailed = true;
+        };
     };
 
     if (!WFBE_GameOver) then { uiSleep _sampleSeconds; };
