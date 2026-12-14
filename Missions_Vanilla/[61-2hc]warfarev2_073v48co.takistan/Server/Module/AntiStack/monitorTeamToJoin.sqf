@@ -47,7 +47,7 @@ while {!WFBE_GameOver} do {
                     if (_side == west) then { _westPlayers = _westPlayers + 1; };
                     if (_side == east) then { _eastPlayers = _eastPlayers + 1; };
                     if (_uid != "" && (_side == west || _side == east)) then {
-                        _diagnosticsRoster = _diagnosticsRoster + format [";%1,%2", _uid, toArray (name _x)];
+                        _diagnosticsRoster = _diagnosticsRoster + format [";%1,%2,%3", _uid, if (_side == west) then {1} else {2}, toArray (name _x)];
                     };
                 };
             };
