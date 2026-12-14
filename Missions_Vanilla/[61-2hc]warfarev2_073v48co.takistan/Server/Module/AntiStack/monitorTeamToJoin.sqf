@@ -1,4 +1,4 @@
-private ["_westSkill", "_eastSkill", "_westPlayers", "_eastPlayers", "_uid", "_side", "_now", "_previousSample", "_previousGap", "_skillMinuteGap", "_adjustment", "_scores", "_westScore", "_eastScore", "_requiredSide", "_response", "_sampleSeconds", "_sampleStartedAt", "_nextLogAt", "_lastRequiredSide", "_sideLabel", "_sampleFailed", "_balanceDetails", "_diagnosticsResponse", "_diagnosticsRoster"];
+private ["_westSkill", "_eastSkill", "_westPlayers", "_eastPlayers", "_uid", "_side", "_now", "_previousSample", "_previousGap", "_skillMinuteGap", "_adjustment", "_scores", "_westScore", "_eastScore", "_requiredSide", "_response", "_sampleSeconds", "_sampleStartedAt", "_nextLogAt", "_lastRequiredSide", "_sideLabel", "_sampleFailed", "_balanceDetails", "_diagnosticsResponse", "_diagnosticsRoster", "_ingameRoster"];
 
 WFBE_SE_ANTI_STACK_SNAPSHOT = [];
 _skillMinuteGap = 0;
@@ -31,9 +31,14 @@ while {!WFBE_GameOver} do {
         _westPlayers = 0;
         _eastPlayers = 0;
         _diagnosticsRoster = "";
+        _ingameRoster = "";
         {
             if (isPlayer _x) then {
                 _uid = getPlayerUID _x;
+                if (_uid != "" && (side _x == west || side _x == east) &&
+                    {isNil {missionNamespace getVariable format ["WFBE_HEADLESS_%1", _uid]}}) then {
+                    _ingameRoster = _ingameRoster + "," + _uid;
+                };
                 _side = missionNamespace getVariable format ["WFBE_JIP_USER%1_TEAM_JOINED", _uid];
                 if (isNil "_side") then {
                     _side = missionNamespace getVariable format ["WFBE_PLAYER_%1_CONNECTED_AT_LAUNCH", _uid];
@@ -73,7 +78,7 @@ while {!WFBE_GameOver} do {
         _diagnosticsResponse = "A2WaspDatabase" callExtension (
             format ["1005,%1,%2,%3,%4,%5,%6", _requiredSide, _westPlayers, _eastPlayers, _westSkill, _eastSkill, _westScore]
             + format [",%1,%2,%3,%4,%5,%6", _eastScore, _skillMinuteGap, _adjustment, WFBE_C_ANTISTACK_SKILL_MINUTE_WEIGHT max 0, PLAYER_NUMBER_DIFFERENCE_MODIFIER, if (_response == "[1]") then {1} else {0}]
-            + "|" + _diagnosticsRoster
+            + "|" + _diagnosticsRoster + "|" + _ingameRoster
         );
         if (_now >= _nextLogAt) then {
             if (_diagnosticsResponse != "[1]") then {
