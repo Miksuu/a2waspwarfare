@@ -1,4 +1,4 @@
-private ["_westSkill", "_eastSkill", "_westPlayers", "_eastPlayers", "_uid", "_side", "_now", "_previousSample", "_previousGap", "_skillMinuteGap", "_adjustment", "_scores", "_westScore", "_eastScore", "_requiredSide", "_response", "_sampleSeconds", "_sampleStartedAt", "_nextLogAt", "_lastRequiredSide", "_sideLabel", "_sampleFailed", "_balanceDetails", "_diagnosticsResponse"];
+private ["_westSkill", "_eastSkill", "_westPlayers", "_eastPlayers", "_uid", "_side", "_now", "_previousSample", "_previousGap", "_skillMinuteGap", "_adjustment", "_scores", "_westScore", "_eastScore", "_requiredSide", "_response", "_sampleSeconds", "_sampleStartedAt", "_nextLogAt", "_lastRequiredSide", "_sideLabel", "_sampleFailed", "_balanceDetails", "_diagnosticsResponse", "_diagnosticsRoster"];
 
 WFBE_SE_ANTI_STACK_SNAPSHOT = [];
 _skillMinuteGap = 0;
@@ -30,6 +30,7 @@ while {!WFBE_GameOver} do {
 
         _westPlayers = 0;
         _eastPlayers = 0;
+        _diagnosticsRoster = "";
         {
             if (isPlayer _x) then {
                 _uid = getPlayerUID _x;
@@ -40,6 +41,9 @@ while {!WFBE_GameOver} do {
                 if !(isNil "_side") then {
                     if (_side == west) then { _westPlayers = _westPlayers + 1; };
                     if (_side == east) then { _eastPlayers = _eastPlayers + 1; };
+                    if (_uid != "" && (_side == west || _side == east)) then {
+                        _diagnosticsRoster = _diagnosticsRoster + format [";%1,%2", _uid, toArray (name _x)];
+                    };
                 };
             };
         } forEach allUnits;
@@ -69,6 +73,7 @@ while {!WFBE_GameOver} do {
         _diagnosticsResponse = "A2WaspDatabase" callExtension (
             format ["1005,%1,%2,%3,%4,%5,%6", _requiredSide, _westPlayers, _eastPlayers, _westSkill, _eastSkill, _westScore]
             + format [",%1,%2,%3,%4,%5,%6", _eastScore, _skillMinuteGap, _adjustment, WFBE_C_ANTISTACK_SKILL_MINUTE_WEIGHT max 0, PLAYER_NUMBER_DIFFERENCE_MODIFIER, if (_response == "[1]") then {1} else {0}]
+            + "|" + _diagnosticsRoster
         );
         if (_now >= _nextLogAt) then {
             if (_diagnosticsResponse != "[1]") then {
