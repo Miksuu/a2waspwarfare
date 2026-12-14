@@ -278,7 +278,7 @@ switch (_args select 0) do {
 		// ["INFORMATION", Format ["CLIENT_EMPTY_GROUP_CLEANUP player:%1 uid:%2 side:%3 owner:%4 machine:%5 attempted:%6 confirmedGone:%7 stillPresent:%8 candidates:%9 protected:%10 west:%11 east:%12 guer:%13 total:%14", _playerName, _uid, _side, _owner, _machine, _attempted, _confirmedGone, _stillPresent, _candidates, _protected, _west, _east, _guer, _total]] Call WFBE_CO_FNC_LogContent;
 	};
 	case "connected-hc": {
-		Private ["_hc","_id","_uid"];
+		Private ["_hc","_id","_uid","_response"];
 		_hc = _args select 1;
 		_id = owner _hc;
 		_uid = getPlayerUID _hc;
@@ -288,6 +288,13 @@ switch (_args select 0) do {
 		if (_id != 0) then {
 			//--- Add the Headless client to our candidates.
 			missionNamespace setVariable [Format["WFBE_HEADLESS_%1", _uid], group _hc];
+			missionNamespace setVariable [format ["WFBE_ANTISTACK_HUMAN_OWNER_%1", _uid], nil];
+			if (_uid != "" && (missionNamespace getVariable ["WFBE_C_ANTISTACK_ENABLED", 1]) != 0) then {
+				_response = "A2WaspDatabase" callExtension ("1006," + _uid);
+				if (_response != "[1]") then {
+					["WARNING", "AntiStack: Could not queue removal of a headless client's active team assignment.", 2] call WFBE_CO_FNC_LogContent;
+				};
+			};
 			missionNamespace setVariable ["WFBE_HEADLESSCLIENTS_ID", (missionNamespace getVariable "WFBE_HEADLESSCLIENTS_ID") + [group _hc]];
 		} else {
 			["WARNING", Format["Server_HandleSpecial.sqf: Headless client [%1] Owner ID is [0], it is server controlled.",_hc]] Call WFBE_CO_FNC_LogContent;

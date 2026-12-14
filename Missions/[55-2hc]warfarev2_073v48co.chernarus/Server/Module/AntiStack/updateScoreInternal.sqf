@@ -18,7 +18,7 @@ while { true } do {
 	_perfAllUnits = count allUnits;
 
 	{
-		if (isPlayer _x) then {
+		if ([_x] call WFBE_SE_FNC_IsAntiStackPlayer) then {
 			// Marty: Performance Audit player counter for AntiStack score sampling.
 			_perfPlayers = _perfPlayers + 1;
 			missionNamespace setVariable [format ["WFBE_CO_CURRENT_SCORE_PLAYER_%1", getPlayerUID _x], score _x];

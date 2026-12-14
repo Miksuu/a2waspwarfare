@@ -21,7 +21,7 @@ while { !WFBE_GameOver } do {
 	_perfAllUnits = count allUnits;
 
 	{
-		if (isPlayer _x) then {
+		if ([_x] call WFBE_SE_FNC_IsAntiStackPlayer) then {
 			// Marty: Performance Audit counters for AntiStack database score flush.
 			_perfPlayers = _perfPlayers + 1;
 			_playerScore = score _x;

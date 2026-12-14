@@ -5,10 +5,13 @@
 		- User Name
 */
 
-Private ['_buildings','_commander','_funds','_get','_hq','_id','_name','_old_unit','_old_unit_group','_respawnLoc','_side','_team','_units','_uid','_playerScore','_oldScore','_playerScoreDiff','_result','_logik'];
+Private ['_buildings','_commander','_funds','_get','_hq','_id','_name','_old_unit','_old_unit_group','_respawnLoc','_side','_team','_units','_uid','_playerScore','_oldScore','_playerScoreDiff','_result','_logik','_headlessGroup','_antiStackOwnerKey','_wasAntiStackHuman'];
 _uid = _this select 0;
 _name = _this select 1;
 _id = _this select 2;
+_antiStackOwnerKey = format ["WFBE_ANTISTACK_HUMAN_OWNER_%1", _uid];
+_wasAntiStackHuman = !(isNil {missionNamespace getVariable _antiStackOwnerKey});
+missionNamespace setVariable [_antiStackOwnerKey, nil];
 
 sleep 0.5;
 
@@ -20,10 +23,10 @@ if (_name == '__SERVER__' || _uid == '' || local player) exitWith {};
 ["INFORMATION", Format ["Server_PlayerDisconnected.sqf: Player [%1] [%2] has left the game", _name, _uid]] Call WFBE_CO_FNC_LogContent;
 
 //--- Headless Clients disconnection?.
+_headlessGroup = missionNamespace getVariable Format["WFBE_HEADLESS_%1", _uid];
 if ((missionNamespace getVariable "WFBE_C_AI_DELEGATION") == 2) then {
-	_get = missionNamespace getVariable Format["WFBE_HEADLESS_%1", _uid];
-	if !(isNil '_get') then {
-		missionNamespace setVariable ["WFBE_HEADLESSCLIENTS_ID", (missionNamespace getVariable "WFBE_HEADLESSCLIENTS_ID") - [_get]];
+	if !(isNil "_headlessGroup") then {
+		missionNamespace setVariable ["WFBE_HEADLESSCLIENTS_ID", (missionNamespace getVariable "WFBE_HEADLESSCLIENTS_ID") - [_headlessGroup]];
 		missionNamespace setVariable [Format["WFBE_HEADLESS_%1", _uid], nil];
 	};
 };
@@ -152,6 +155,8 @@ if !(isNull (_commander)) then {
 if ((missionNamespace getVariable ["WFBE_C_ANTISTACK_ENABLED", 1]) == 0) exitWith {
 	["INFORMATION", Format ["Server_PlayerDisconnected.sqf: AntiStack is disabled; skipped score DB save for player [%1] [%2].", _name, _uid]] Call WFBE_CO_FNC_LogContent;
 };
+
+if (!_wasAntiStackHuman || {!(isNil "_headlessGroup")}) exitWith {};
 
 //--- Save the player stats to database.
 _playerScore = missionNamespace getVariable format ["WFBE_CO_CURRENT_SCORE_PLAYER_%1", _uid];

@@ -24,7 +24,7 @@ while { !WFBE_GameOver } do {
 
 	_playersOnServer = [];
 	{
-		if (isPlayer _x) then {
+		if ([_x] call WFBE_SE_FNC_IsAntiStackPlayer) then {
 			// Marty: Performance Audit player counter for AntiStack player list flush.
 			_perfPlayers = _perfPlayers + 1;
 			uiSleep _miniSleep;

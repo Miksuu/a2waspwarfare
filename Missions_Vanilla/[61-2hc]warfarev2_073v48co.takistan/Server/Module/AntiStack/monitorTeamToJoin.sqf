@@ -33,12 +33,9 @@ while {!WFBE_GameOver} do {
         _diagnosticsRoster = "";
         _ingameRoster = "";
         {
-            if (isPlayer _x) then {
+            if ([_x] call WFBE_SE_FNC_IsAntiStackPlayer) then {
                 _uid = getPlayerUID _x;
-                if (_uid != "" && (side _x == west || side _x == east) &&
-                    {isNil {missionNamespace getVariable format ["WFBE_HEADLESS_%1", _uid]}}) then {
-                    _ingameRoster = _ingameRoster + "," + _uid;
-                };
+                _ingameRoster = _ingameRoster + "," + _uid;
                 _side = missionNamespace getVariable format ["WFBE_JIP_USER%1_TEAM_JOINED", _uid];
                 if (isNil "_side") then {
                     _side = missionNamespace getVariable format ["WFBE_PLAYER_%1_CONNECTED_AT_LAUNCH", _uid];

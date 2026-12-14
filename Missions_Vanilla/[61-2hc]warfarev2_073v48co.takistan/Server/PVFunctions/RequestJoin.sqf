@@ -1,10 +1,11 @@
-private ["_canJoin","_name","_player","_side","_uid","_skillBLUFOR","_skillOPFOR","_hasConnectedAtLaunchToSide","_teamJoinedConfirmed","_snapshot","_requiredSide","_reason","_balancePath","_balanceDetails"];
+private ["_canJoin","_name","_player","_side","_uid","_skillBLUFOR","_skillOPFOR","_hasConnectedAtLaunchToSide","_teamJoinedConfirmed","_snapshot","_requiredSide","_reason","_balancePath","_balanceDetails","_isAntiStackPlayer"];
 
 _player = _this select 0;
 _side = _this select 1;
 _name = name _player;
 
 _uid = getPlayerUID(_player);
+_isAntiStackPlayer = [_player, true] call WFBE_SE_FNC_IsAntiStackPlayer;
 _canJoin = true;
 
 _teamJoinedConfirmed = missionNamespace getVariable Format["WFBE_JIP_USER%1_TEAM_JOINED", _uid];
@@ -16,7 +17,11 @@ _reason = "";
 _balancePath = "confirmed side";
 _balanceDetails = "";
 
-if ( !(isNil "_teamJoinedConfirmed")) then { //--- Retrieve JIP Information if there's any.
+if (!_isAntiStackPlayer) then {
+	_balancePath = "outside AntiStack";
+};
+
+if (_isAntiStackPlayer && {!(isNil "_teamJoinedConfirmed")}) then { //--- Retrieve JIP Information if there's any.
 
 	if (_teamJoinedConfirmed != _side) then {
 
@@ -32,7 +37,7 @@ if ( !(isNil "_teamJoinedConfirmed")) then { //--- Retrieve JIP Information if t
 
 } else {
 
-	if (!(isNil "_hasConnectedAtLaunchToSide")) then {
+	if (_isAntiStackPlayer && {!(isNil "_hasConnectedAtLaunchToSide")}) then {
 		_balancePath = "launch side";
 
 		if (_hasConnectedAtLaunchToSide != _side) then {
@@ -48,7 +53,7 @@ if ( !(isNil "_teamJoinedConfirmed")) then { //--- Retrieve JIP Information if t
 
 	} else {
 
-		call {
+		if (_isAntiStackPlayer) then {
 			// Marty: Keep teamswap protection active, but skip only the AntiStack skill DB check when the module is disabled.
 			if ((missionNamespace getVariable ["WFBE_C_ANTISTACK_ENABLED", 1]) == 0) exitWith {
 				_canJoin = true;
@@ -109,9 +114,10 @@ if (WF_A2_Vanilla) then {
 ["INFORMATION", format ["AntiStack: Join request player=%1 uid=%2 requestedSide=%3 allowed=%4 path=%5 %6", _name, _uid, _side, _canJoin, _balancePath, _balanceDetails], 1] call WFBE_CO_FNC_LogContent;
 
 
-if (_canJoin) then {
+if (_canJoin && _isAntiStackPlayer) then {
 
 	missionNamespace setVariable [Format["WFBE_JIP_USER%1_TEAM_JOINED", _uid], _side];
+	missionNamespace setVariable [format ["WFBE_ANTISTACK_HUMAN_OWNER_%1", _uid], owner _player];
 	_result = ["STORE_SIDE", [_uid, _side]] call WFBE_SE_FNC_CallDatabaseStoreSide;
 
 };

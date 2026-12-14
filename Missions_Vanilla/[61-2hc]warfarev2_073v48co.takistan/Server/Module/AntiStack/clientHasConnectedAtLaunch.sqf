@@ -7,8 +7,11 @@
 	diag_log format ["(Supposed) UID: %1", _uid];
 
 	if (!(isNil "_uid")) then {
-		// Marty: This side tracking is teamswap protection and must remain active even when AntiStack skill balancing is disabled.
-		missionNamespace setVariable [format ["WFBE_PLAYER_%1_CONNECTED_AT_LAUNCH", _uid], side _player];
+		// Keep teamswap protection for players even when AntiStack skill balancing is disabled.
+		if ([_player, true] call WFBE_SE_FNC_IsAntiStackPlayer) then {
+			missionNamespace setVariable [format ["WFBE_ANTISTACK_HUMAN_OWNER_%1", _uid], owner _player];
+			missionNamespace setVariable [format ["WFBE_PLAYER_%1_CONNECTED_AT_LAUNCH", _uid], side _player];
+		};
 
 		WFBE_P_HAS_CONNECTED_AT_LAUNCH_ACK = true;
 

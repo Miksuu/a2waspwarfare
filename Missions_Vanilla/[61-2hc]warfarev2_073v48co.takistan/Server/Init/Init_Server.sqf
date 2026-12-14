@@ -76,6 +76,7 @@ WFBE_SE_FNC_FOB_Deposit = Compile preprocessFileLineNumbers "Server\Module\FOB\F
 WFBE_SE_FNC_FOB_Withdraw = Compile preprocessFileLineNumbers "Server\Module\FOB\FOB_Withdraw.sqf";
 WFBE_SE_FNC_FOB_OnKilled = Compile preprocessFileLineNumbers "Server\Module\FOB\FOB_OnKilled.sqf";
 WFBE_SE_FNC_FOB_Dismantle = Compile preprocessFileLineNumbers "Server\Module\FOB\FOB_Dismantle.sqf";
+WFBE_SE_FNC_IsAntiStackPlayer = Compile preprocessFileLineNumbers "Server\Module\AntiStack\isAntiStackPlayer.sqf";
 WFBE_SE_FNC_CallDatabaseRetrieve = Compile preprocessFileLineNumbers "Server\Module\AntiStack\callDatabaseRetrieve.sqf";
 WFBE_SE_FNC_CallDatabaseStore = Compile preprocessFileLineNumbers "Server\Module\AntiStack\callDatabaseStore.sqf";
 WFBE_SE_FNC_CallDatabaseStoreSide = Compile preprocessFileLineNumbers "Server\Module\AntiStack\callDatabaseStoreSide.sqf";
