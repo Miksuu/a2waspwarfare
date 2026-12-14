@@ -1,5 +1,5 @@
 // Call to database
-private ["_procedureName","_procedureCode","_parameters","_uid","_score","_response","_requestID","_responseCode","_responseTotalScore","_responseTicks","_playerSkill","_responseStats","_isArray","_parametersTemp","_side","_responseTotalSkill","_sleep","_procedureCodeRequestTotalSkill","_attempts","_attemptsMax","_sideAsNumber"];
+private ["_procedureName","_procedureCode","_parameters","_uid","_score","_response","_requestID","_responseCode","_responseTotalScore","_responseTicks","_playerSkill","_responseStats","_isArray","_parametersTemp","_side","_responseTotalSkill","_sleep","_procedureCodeRequestTotalSkill","_attempts","_attemptsMax","_sideAsNumber","_logSuccess"];
 
 // Marty: Neutral team skill for callers that still ask while the AntiStack mission parameter disables DB work.
 if ((missionNamespace getVariable ["WFBE_C_ANTISTACK_ENABLED", 1]) == 0) exitWith {
@@ -8,7 +8,9 @@ if ((missionNamespace getVariable ["WFBE_C_ANTISTACK_ENABLED", 1]) == 0) exitWit
 
 _procedureName = _this select 0;
 _side = _this select 1;
-_sleep = 3;
+// Optional polling interval and success logging for frequent monitor samples.
+_sleep = if (count _this > 2) then {(_this select 2) max 0.1} else {3};
+_logSuccess = if (count _this > 3) then {_this select 3} else {true};
 
 _sideAsNumber = 0;
 
@@ -43,7 +45,7 @@ _procedureCodeRequestTotalSkill = 707;
 _response = "A2WaspDatabase" callExtension format ["%1,%2",_procedureCodeRequestTotalSkill,_requestID];
 _response = call compile _response;
 _responseCode = _response select 0;
-_attemptsMax = 9;
+_attemptsMax = ceil (27 / _sleep);
 _attempts = 0;
 
 while { (_responseCode < 0) && (_attempts < _attemptsMax) } do 
@@ -65,6 +67,8 @@ if (_responseCode < 0) then {
 } else {
 	_responseTotalSkill = _response select 1;
 
-	["INFORMATION", format ["CallDatabaseRequestSideTotalSkill.sqf: Response from database with request ID: [%1] is: Total team [%2] skill is: %3.",_requestID,_side,_responseTotalSkill]] Call WFBE_CO_FNC_LogContent;
+	if (_logSuccess) then {
+		["INFORMATION", format ["CallDatabaseRequestSideTotalSkill.sqf: Response from database with request ID: [%1] is: Total team [%2] skill is: %3.",_requestID,_side,_responseTotalSkill]] Call WFBE_CO_FNC_LogContent;
+	};
 	_responseTotalSkill;
 };

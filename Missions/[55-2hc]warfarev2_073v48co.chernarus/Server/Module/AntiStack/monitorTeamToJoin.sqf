@@ -1,10 +1,10 @@
-private ["_westSkill", "_eastSkill", "_westPlayers", "_eastPlayers", "_uid", "_side", "_now", "_previousSample", "_previousGap", "_skillMinuteGap", "_adjustment", "_scores", "_westScore", "_eastScore", "_requiredSide", "_response", "_sampleSeconds", "_nextLogAt", "_lastRequiredSide", "_sideLabel", "_sampleFailed", "_balanceDetails", "_diagnosticsResponse"];
+private ["_westSkill", "_eastSkill", "_westPlayers", "_eastPlayers", "_uid", "_side", "_now", "_previousSample", "_previousGap", "_skillMinuteGap", "_adjustment", "_scores", "_westScore", "_eastScore", "_requiredSide", "_response", "_sampleSeconds", "_sampleStartedAt", "_nextLogAt", "_lastRequiredSide", "_sideLabel", "_sampleFailed", "_balanceDetails", "_diagnosticsResponse"];
 
 WFBE_SE_ANTI_STACK_SNAPSHOT = [];
 _skillMinuteGap = 0;
 _previousSample = -1;
 _previousGap = 0;
-_sampleSeconds = 30;
+_sampleSeconds = 5;
 _nextLogAt = 0;
 _lastRequiredSide = -1;
 _sampleFailed = false;
@@ -15,8 +15,9 @@ _sampleFailed = false;
 if ((missionNamespace getVariable ["WFBE_C_ANTISTACK_ENABLED", 1]) == 0) exitWith {};
 
 while {!WFBE_GameOver} do {
-    _westSkill = [west, ""] call WFBE_SE_FNC_GetTeamScore;
-    _eastSkill = [east, ""] call WFBE_SE_FNC_GetTeamScore;
+    _sampleStartedAt = diag_tickTime;
+    _westSkill = ["REQUEST_SIDE_SKILL", west, 0.5, false] call WFBE_SE_FNC_CallDatabaseRequestSideTotalSkill;
+    _eastSkill = ["REQUEST_SIDE_SKILL", east, 0.5, false] call WFBE_SE_FNC_CallDatabaseRequestSideTotalSkill;
     _now = diag_tickTime;
 
     if (!WFBE_GameOver && (typeName _westSkill == "SCALAR") && (typeName _eastSkill == "SCALAR")) then {
@@ -84,7 +85,9 @@ while {!WFBE_GameOver} do {
         };
     };
 
-    if (!WFBE_GameOver) then { uiSleep _sampleSeconds; };
+    if (!WFBE_GameOver) then {
+        uiSleep ((_sampleSeconds - (diag_tickTime - _sampleStartedAt)) max 0.5);
+    };
 };
 
 WFBE_SE_ANTI_STACK_SNAPSHOT = [];
