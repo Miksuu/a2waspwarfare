@@ -93,6 +93,14 @@
         <Italian>Per mantenere equilibrate le squadre, unisciti all'altra fazione.</Italian>
         <Spanish>Para mantener el equilibrio entre los equipos, únete al otro bando.</Spanish>
       </Key>
+    <Key ID="STR_WF_CHAT_TeamstackRecentChange">
+        <English>Sorry, the recommended team recently changed. Please check the current recommendation and try again. Join %1 for now.</English>
+        <French>Désolé, le camp recommandé a changé récemment. Vérifiez la recommandation actuelle et réessayez. Pour le moment, rejoignez %1.</French>
+        <German>Entschuldigung, die empfohlene Seite hat sich vor Kurzem geändert. Prüfe die aktuelle Empfehlung und versuche es erneut. Tritt vorerst %1 bei.</German>
+        <Russian>Извините, рекомендуемая сторона недавно изменилась. Проверьте текущую рекомендацию и попробуйте снова. Пока присоединяйтесь к %1.</Russian>
+        <Italian>La fazione consigliata è cambiata di recente. Controlla la raccomandazione attuale e riprova. Per ora unisciti a %1.</Italian>
+        <Spanish>Lo sentimos, el bando recomendado ha cambiado recientemente. Comprueba la recomendación actual y vuelve a intentarlo. Por ahora, únete a %1.</Spanish>
+    </Key>
     <Key ID="STR_WF_CHAT_TeamstackOrTeamSwap"><!--shared U-->
         <English>You are not allowed to join this team to guarantee balanced teams, or because you've been locked to other side in this match already. Please join the other team.</English>
         <French>Vous n'êtes pas autorisé à rejoindre cette équipe pour préserver l'équilibre des forces, ou parce que vous êtes déjà assigné à l'autre équipe. Merci de rejoindre l'autre équipe.</French>

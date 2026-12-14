@@ -428,7 +428,7 @@ sideHQ = _HQRadio;
 
 /* Wait for a valid signal (Teamswaping) with failover */
 if (isMultiplayer && ((missionNamespace getVariable "WFBE_C_GAMEPLAY_TEAMSWAP_DISABLE") > 0 && !WF_Debug) && time > 7) then {
-	Private ["_get","_timelaps"];
+	Private ["_get","_timelaps","_recentChangeText","_recentJoinSide"];
 	_get = true;
 
 	sleep (random 0.1);
@@ -452,7 +452,12 @@ if (isMultiplayer && ((missionNamespace getVariable "WFBE_C_GAMEPLAY_TEAMSWAP_DI
 	if !(_get) exitWith {
 		["WARNING", Format["Init_Client.sqf: [%1] Client [%2] has teamswapped/STACKED and is now being sent back to the lobby.",sideJoined,name player]] Call WFBE_CO_FNC_LogContent;
 
-		12452 cutText [(localize 'STR_WF_CHAT_TeamstackOrTeamSwap'),"BLACK FADED",50000];
+		_recentJoinSide = missionNamespace getVariable ["WFBE_P_RECENT_JOIN_SIDE", 0];
+		12452 cutText [localize "STR_WF_CHAT_TeamstackOrTeamSwap","BLACK FADED",50000];
+		if (_recentJoinSide > 0) then {
+			_recentChangeText = format [localize "STR_WF_CHAT_TeamstackRecentChange", ["", "BLUFOR", "OPFOR"] select _recentJoinSide];
+			_recentChangeText call CommandChatMessage;
+		};
 		sleep 12;
 		failMission "END1";
 	};

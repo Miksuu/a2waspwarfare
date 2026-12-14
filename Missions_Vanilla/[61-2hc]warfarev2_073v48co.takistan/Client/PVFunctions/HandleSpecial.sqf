@@ -32,6 +32,7 @@ switch (_request) do {
 	case "irsmoke-createfx": {{_x spawn WFBE_CO_MOD_IRS_CreateSmoke} forEach (_args select 0)};
 	case "join-answer": 
 	{
+		missionNamespace setVariable ['WFBE_P_RECENT_JOIN_SIDE', if (count _args > 3) then {_args select 3} else {0}];
 		missionNamespace setVariable ['WFBE_P_CANJOIN', (_args select 0)]; 
 		missionNamespace setVariable ['WFBE_BLUFOR_SCORE_JOIN', (_args select 1)];
 		missionNamespace setVariable ['WFBE_OPFOR_SCORE_JOIN', (_args select 2)]

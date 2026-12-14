@@ -1,4 +1,4 @@
-private ["_canJoin","_name","_player","_side","_uid","_skillBLUFOR","_skillOPFOR","_hasConnectedAtLaunchToSide","_teamJoinedConfirmed","_snapshot","_requiredSide","_reason","_balancePath","_balanceDetails","_isAntiStackPlayer"];
+private ["_canJoin","_name","_player","_side","_uid","_skillBLUFOR","_skillOPFOR","_hasConnectedAtLaunchToSide","_teamJoinedConfirmed","_snapshot","_requiredSide","_reason","_balancePath","_balanceDetails","_isAntiStackPlayer","_recentJoinSide","_requiredSideChangedAt"];
 
 _player = _this select 0;
 _side = _this select 1;
@@ -7,6 +7,7 @@ _name = name _player;
 _uid = getPlayerUID(_player);
 _isAntiStackPlayer = [_player, true] call WFBE_SE_FNC_IsAntiStackPlayer;
 _canJoin = true;
+_recentJoinSide = 0;
 
 _teamJoinedConfirmed = missionNamespace getVariable Format["WFBE_JIP_USER%1_TEAM_JOINED", _uid];
 _hasConnectedAtLaunchToSide = missionNamespace getVariable format ["WFBE_PLAYER_%1_CONNECTED_AT_LAUNCH", _uid];
@@ -94,6 +95,12 @@ if (_isAntiStackPlayer && {!(isNil "_teamJoinedConfirmed")}) then { //--- Retrie
 				_reason = " (Player joined the weaker team. Joining allowed.)";
 			} else {
 				_reason = " (Player attempted to join the stronger team. Joining denied.)";
+				if (count _snapshot > 5) then {
+					_requiredSideChangedAt = _snapshot select 5;
+					if (_requiredSideChangedAt >= 0 && {diag_tickTime - _requiredSideChangedAt < 300}) then {
+						_recentJoinSide = if (_side == west) then {2} else {1};
+					};
+				};
 			}
 		};
 
@@ -102,11 +109,11 @@ if (_isAntiStackPlayer && {!(isNil "_teamJoinedConfirmed")}) then { //--- Retrie
 
 if (WF_A2_Vanilla) then {
 
-	[_uid, "HandleSpecial", ["join-answer", _canJoin, _skillBLUFOR, _skillOPFOR]] Call WFBE_CO_FNC_SendToClients;
+	[_uid, "HandleSpecial", ["join-answer", _canJoin, _skillBLUFOR, _skillOPFOR, _recentJoinSide]] Call WFBE_CO_FNC_SendToClients;
 
 } else {
 
-	[_player, "HandleSpecial", ["join-answer", _canJoin, _skillBLUFOR, _skillOPFOR]] Call WFBE_CO_FNC_SendToClient;
+	[_player, "HandleSpecial", ["join-answer", _canJoin, _skillBLUFOR, _skillOPFOR, _recentJoinSide]] Call WFBE_CO_FNC_SendToClient;
 
 };
 
