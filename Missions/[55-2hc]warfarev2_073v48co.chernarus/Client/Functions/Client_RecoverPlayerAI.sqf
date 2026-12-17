@@ -94,7 +94,7 @@ if (!alive _player) exitWith {};
 _player_vehicle = vehicle _player;
 
 if (leader (group _player) != _player) exitWith {
-	"AI recovery is available only to the group leader." Call GroupChatMessage;
+	(localize "STR_WF_Loc_AiRecoverLeader") Call GroupChatMessage;
 };
 
 
@@ -159,7 +159,7 @@ if (!_is_automatic_recovery) then {
 	_last_use_time = missionNamespace getVariable ["Player_AI_Recover_Last_Use", -5000];
 
 	if (_current_time - _last_use_time < 10) then {
-		"AI recovery is cooling down." Call GroupChatMessage;
+		(localize "STR_WF_Loc_AiRecoverCooldown") Call GroupChatMessage;
 		_can_use_recovery = false;
 	};
 };
@@ -206,7 +206,7 @@ if (_is_automatic_recovery) then {
 
 if (count _units_to_recover == 0) exitWith {
 	if (!_is_automatic_recovery) then {
-		"No AI units to recover." Call GroupChatMessage;
+		(localize "STR_WF_Loc_AiRecoverEmpty") Call GroupChatMessage;
 	};
 };
 
@@ -512,7 +512,7 @@ sleep 0.25;
 } forEach _saved_movement_data;
 
 if (!_is_automatic_recovery) then {
-	(Format ["AI movement recovery checked %1 units.", count _saved_movement_data]) Call GroupChatMessage;
+	(Format [(localize "STR_WF_Loc_AiRecoverChecked"), count _saved_movement_data]) Call GroupChatMessage;
 };
 
 

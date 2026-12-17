@@ -42,7 +42,7 @@ if (isNull _player) exitWith {};
 if (!alive _player) exitWith {};
 
 if (leader (group _player) != _player) exitWith {
-	"AI diagnostic is available only to the group leader." Call GroupChatMessage;
+	(localize "STR_WF_Loc_AiDiagLeader") Call GroupChatMessage;
 };
 
 
@@ -85,7 +85,7 @@ _units_to_check = [];
 } forEach units (group _player);
 
 if (count _units_to_check == 0) exitWith {
-	"No AI units to diagnose." Call GroupChatMessage;
+	(localize "STR_WF_Loc_AiDiagEmpty") Call GroupChatMessage;
 };
 
 ["INFORMATION", Format [
@@ -231,4 +231,4 @@ if (count _units_to_check == 0) exitWith {
 
 } forEach _units_to_check;
 
-(Format ["AI diagnostic written to RPT for %1 units.", count _units_to_check]) Call GroupChatMessage;
+(Format [(localize "STR_WF_Loc_AiDiagReport"), count _units_to_check]) Call GroupChatMessage;

@@ -18,8 +18,8 @@ if (count _vehicles < 1) exitWith {};
 
 _vehicle = [_lifter,_vehicles] Call WFBE_CO_FNC_GetClosestEntity;
 
-if ((typeOf _vehicle in _ehq) && (!(alive _vehicle)) && (side _caller == WEST)) exitWith {hint "You can't airlift ennemy HQ wreck because someone thought it was a bit too much"};
-if ((typeOf _vehicle in _whq) && (!(alive _vehicle)) && (side _caller == EAST)) exitWith {hint "You can't airlift ennemy HQ wreck because someone thought it was a bit too much"};
+if ((typeOf _vehicle in _ehq) && (!(alive _vehicle)) && (side _caller == WEST)) exitWith {hint (localize "STR_WF_Loc_EnemyHqAirlift")};
+if ((typeOf _vehicle in _whq) && (!(alive _vehicle)) && (side _caller == EAST)) exitWith {hint (localize "STR_WF_Loc_EnemyHqAirlift")};
 _type = typeOf _lifter;
 _position = Zeta_DefaultPos;
 _index = Zeta_Special find _type;

@@ -33,7 +33,7 @@ class WFBE_UpgradeMenu {
 			x = 0.007;
 			y = 0.01;
 			w = 0.5;
-			text = "Upgrade Menu :";
+			text = "$STR_WF_Loc_UpgradeMenu";
 			colorText[] = WFBE_Menu_Title_Color;
 		};
 		class CA_Quit_Button: RscButton_Main {
@@ -126,7 +126,7 @@ class WFBE_UpgradeMenu {
 			w = 0.2;
 			h = 0.035;
 			sizeEx = 0.035;
-			text = "Upgrade";
+			text = "$STR_WF_Loc_Upgrade";
 			action = "WFBE_MenuAction = 1";
 		};
 		class CA_Details : CA_UpgradeDetails {
@@ -560,7 +560,7 @@ class WFBE_BuyGearMenu {
 			x = 0.007;
 			y = 0.01;
 			w = 0.5;
-			text = "Gear Purchase Menu :";
+			text = "$STR_WF_Loc_GearMenu";
 			colorText[] = WFBE_Menu_Title_Color;
 		};
 		class CA_Menu_Gear : RscText {
@@ -581,12 +581,12 @@ class WFBE_BuyGearMenu {
 			x = 0.01;
 			y = 0.195;
 			w = 0.20;
-			text = "View:";
+			text = "$STR_WF_Loc_View";
 			sizeEx = 0.035;
 		};
 		class CA_Label_Target : CA_Label_View {
 			y = 0.15;
-			text = "Target:";
+			text = "$STR_WF_Loc_Target";
 		};
 		class CA_Quit_Button: RscButton_Main {
 			x = 0.95;
@@ -961,7 +961,7 @@ class WFBE_BuyGearMenu {
 			w = 0.12;
 			h = 0.035;
 			sizeEx = 0.035;
-			text = "Buy";
+			text = "$STR_WF_Loc_Buy";
 			action = "WFBE_MenuAction = 501";
 		};
 		class CA_PurchaseDetails : CA_CargoDetails {
@@ -981,13 +981,13 @@ class WFBE_BuyGearMenu {
 			colorBackgroundActive[] = WFBE_Menu_Button_Sub_Color;
 			colorFocused[] = WFBE_Menu_Button_Sub_Focused_Color;
 			
-			text = "Create Template";
+			text = "$STR_WF_Loc_CreateTemplate";
 			action = "WFBE_MenuAction = 601";
 		};
 		class CA_DeleteTemplate : CA_MakeTemplate {
 			idc = 503010;
 			x = 0.255;
-			text = "Delete Template";
+			text = "$STR_WF_Loc_DeleteTemplate";
 			action = "WFBE_MenuAction = 602";
 		};
 		class CA_FundsDetails : CA_CargoDetails {
@@ -1002,7 +1002,7 @@ class WFBE_BuyGearMenu {
 			x = 0.505;
 			y = 0.01;
 			w = 0.17;
-			text = "Reload";
+			text = "$STR_WF_Loc_Reload";
 			action = "WFBE_MenuAction = 701";
 		};
 		class CA_QuickClear : CA_MakeTemplate {
@@ -1010,7 +1010,7 @@ class WFBE_BuyGearMenu {
 			x = 0.685;
 			y = 0.01;
 			w = 0.17;
-			text = "Clear";
+			text = "$STR_WF_Loc_Clear";
 			action = "WFBE_MenuAction = 702";
 		};
 	};
@@ -1214,7 +1214,7 @@ class WF_Menu {
 			h = 0.040;
 			text = "Client\images\hud_bis.paa";
 			action = "MenuAction = 16";
-			tooltip = "ALL SCREEN HUD On/Off";
+			tooltip = "$STR_WF_Loc_HudToggle";
 		};		
 		// Marty: Button next to RHUD for the lightweight client/server FPS overlay.
 		class CA_FPSHUD_Button : RscClickableText {
@@ -1225,7 +1225,7 @@ class WF_Menu {
 			h = 0.040;
 			text = "Client\images\fps_hud.jpg";
 			action = "MenuAction = 19";
-			tooltip = "FPS HUD On/Off";
+			tooltip = "$STR_WF_Loc_FpsToggle";
 		};
 	};
 };
@@ -1352,7 +1352,7 @@ class RscMenu_Team {
 			x = 0.513949;
 			y = 0.465;
 			w = 0.279999;
-			text = "Transfer (Adv)";			
+			text = "$STR_WF_Loc_TransferAdvanced";
 			action = "MenuAction = 101";
 		};
 		class CA_IC_SubTitle : RscText_SubTitle {
@@ -2289,7 +2289,7 @@ class RscMenu_Tactical {
 			x = 0.00434496;
 			y = 0.182926;
 			w = 0.2;
-			text = "Ammo:";
+			text = "$STR_WF_Loc_Ammo";
 		};
 		class CA_Artillery_Ammo_Combo : RscCombo {
 			idc = 17034;
@@ -2972,7 +2972,7 @@ class RscMenu_Service {
 			x = 0.161261;
 			y = 0.747311;
 			w = 0.22;
-			text = "Rearm All";
+			text = "$STR_WF_Loc_RearmAll";
 			action = "MenuAction = 11";
 		};
 		class CA_RepairAll_Button : RscButton {
@@ -2980,7 +2980,7 @@ class RscMenu_Service {
 			x = 0.50748;
 			y = 0.747311;
 			w = 0.22;
-			text = "Repair All";
+			text = "$STR_WF_Loc_RepairAll";
 			action = "MenuAction = 12";
 		};
 		class CA_HealAll_Button : RscButton {
@@ -2988,7 +2988,7 @@ class RscMenu_Service {
 			x = 0.161261;
 			y = 0.794819;
 			w = 0.22;
-			text = "Heal All";
+			text = "$STR_WF_Loc_HealAll";
 			action = "MenuAction = 15";
 		};
 		class CA_LabelRearm: RscText {
@@ -3403,7 +3403,7 @@ class RscMenu_Economy {
 			x = 0.0322372;
 			y = 0.264119;
 			w = 0.25;
-			text = "Economy Workers";
+			text = "$STR_WF_Loc_EconomyWorkers";
 		};
 		/* Income */
 		class CA_LabelPartIncome : CA_LabelPartWorkers {
@@ -3530,7 +3530,7 @@ class RscMenu_Help {
 			y = "SafeZoneY + (SafezoneH * 0.11)";
 			w = "SafeZoneW * 0.78";
 			h = "SafeZoneH * 0.037";
-			text = "Warfare Information Panel";
+			text = "$STR_WF_Loc_InformationPanel";
 			sizeEx = "(			(			(			((safezoneW / safezoneH) min 1.2) / 1.2) / 25) * 1)";
 		};
 		class CTI_Menu_InfoListFrame : RscFrame {

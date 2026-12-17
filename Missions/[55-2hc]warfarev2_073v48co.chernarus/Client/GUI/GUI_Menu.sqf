@@ -201,11 +201,11 @@ while {alive player && dialog} do {
 
 	if (MenuAction == 17) then {
 		MenuAction = -1;
-	if ( zoomgps < 1 ) then { zoomgps = (zoomgps + 0.025); hint "zoom OUT";} else { zoomgps = 1; hint "GPS Zoom: \n MAX Value";};
+	if ( zoomgps < 1 ) then { zoomgps = (zoomgps + 0.025); hint (localize "STR_WF_Loc_GpsZoomOut");} else { zoomgps = 1; hint (localize "STR_WF_Loc_GpsZoomMax");};
 	};
 	if (MenuAction == 18) then {
 		MenuAction = -1;
-	if ( zoomgps >= 0.025) then { zoomgps = (zoomgps - 0.025); hint "zoom IN";} else { zoomgps = 0.025; hint "GPS Zoom: \n MIN Value";};
+	if ( zoomgps >= 0.025) then { zoomgps = (zoomgps - 0.025); hint (localize "STR_WF_Loc_GpsZoomIn");} else { zoomgps = 0.025; hint (localize "STR_WF_Loc_GpsZoomMin");};
 	};
 
 	sleep 0.1;

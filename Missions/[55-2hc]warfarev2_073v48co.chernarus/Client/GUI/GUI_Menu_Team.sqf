@@ -70,7 +70,7 @@ _units = _units - [player];
 } forEach _units;
 lbSetCurSel[13013,0];
 
-{lbAdd[13018,_x]} forEach ["None","FX 1","FX 2","FX 3","FX 4","FX 5"];
+{lbAdd[13018,_x]} forEach [(localize "STR_WF_Loc_NoEffect"),"FX 1","FX 2","FX 3","FX 4","FX 5"];
 lbSetCurSel[13018,currentFX];
 
 while {alive player && dialog} do {

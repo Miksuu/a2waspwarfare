@@ -5,7 +5,7 @@
 		- Player.
 		- Request ID.
 		- Success (Boolean).
-		- Message (String).
+		- Localization key with optional format arguments (Array).
 */
 
 Private ["_id","_message","_ok","_player"];

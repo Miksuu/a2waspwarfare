@@ -19,7 +19,7 @@ _nearIsRT = false;
 	if ((typeOf _x) == WFBE_Logic_Depot) then {_nearIsDP = true};
 	if ((typeOf _x) in _typeRepair) then {_nearIsRT = true};
 } forEach _supports;
-if ((typeOf _veh) iskindOf "Air" && _nearIsDP) exitWith {Hint "You can't rearm air in town"};
+if ((typeOf _veh) iskindOf "Air" && _nearIsDP) exitWith {Hint (localize "STR_WF_Loc_RearmAircraftTown")};
 //--- Coefficient Vary depending on the support type.
 _airCoef = 1;
 _artCoef = 1;

@@ -33,7 +33,7 @@ while {_elapsedTime < _timerDuration} do {
 if (_changeTheViewDistance) then {
     setViewDistance newViewDistance;
 
-    (format ["Set the view distance to: %1", str(newViewDistance)]) call GroupChatMessage;
+    (format [(localize "STR_WF_Loc_ViewDistanceSet"), str(newViewDistance)]) call GroupChatMessage;
 
     newViewDistance = 0;
 };

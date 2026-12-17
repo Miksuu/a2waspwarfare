@@ -15,13 +15,13 @@ _id = _this select 2;
 
 if (isNull _player) exitWith {};
 
-_reason = "";
-if (isNil {_fob getVariable "wfbe_fob_sideid"}) then {_reason = "This is not a FOB."};
-if (_reason == "" && !alive _fob) then {_reason = "The FOB is destroyed."};
-if (_reason == "" && (_fob getVariable "wfbe_fob_sideid") != ((side (group _player)) Call GetSideID)) then {_reason = "This FOB does not belong to your side."};
-if (_reason == "" && (_player distance _fob) > (WFBE_C_FOB_DISMANTLE_RANGE + 10)) then {_reason = "You are too far away from the FOB."};
+_reason = [];
+if (isNil {_fob getVariable "wfbe_fob_sideid"}) then {_reason = ["STR_WF_Loc_FobNotFob"]};
+if (count _reason == 0 && !alive _fob) then {_reason = ["STR_WF_Loc_FobDestroyed"]};
+if (count _reason == 0 && (_fob getVariable "wfbe_fob_sideid") != ((side (group _player)) Call GetSideID)) then {_reason = ["STR_WF_Loc_FobWrongSide"]};
+if (count _reason == 0 && (_player distance _fob) > (WFBE_C_FOB_DISMANTLE_RANGE + 10)) then {_reason = ["STR_WF_Loc_FobTooFar"]};
 
-if (_reason != "") exitWith {[_player, _id, false, _reason] Call WFBE_SE_FNC_FOB_Reply};
+if (count _reason != 0) exitWith {[_player, _id, false, _reason] Call WFBE_SE_FNC_FOB_Reply};
 
 _side = side (group _player);
 _logic = (_side) Call WFBE_CO_FNC_GetSideLogic;
@@ -50,5 +50,5 @@ deleteVehicle _fob;
 
 ["INFORMATION", Format ["FOB_Dismantle.sqf: [%1] FOB near %2 dismantled by %3, $%4 budget returned as S %5.", str _side, _townName, name _player, _cash, _supply]] Call WFBE_CO_FNC_LogContent;
 
-[_player, _id, true, Format ["FOB dismantled. Its $%1 budget was returned to your side as S %2.", _cash, _supply]] Call WFBE_SE_FNC_FOB_Reply;
-[_side, "HandleSpecial", ["fob-message", Format ["%1 has dismantled the FOB near %2 (S %3 returned to supply).", name _player, _townName, _supply]]] Call WFBE_CO_FNC_SendToClients;
+[_player, _id, true, ["STR_WF_Loc_FobDismantled", _cash, _supply]] Call WFBE_SE_FNC_FOB_Reply;
+[_side, "HandleSpecial", ["fob-message", ["STR_WF_Loc_FobDismantledAnnounce", name _player, _townName, _supply]]] Call WFBE_CO_FNC_SendToClients;

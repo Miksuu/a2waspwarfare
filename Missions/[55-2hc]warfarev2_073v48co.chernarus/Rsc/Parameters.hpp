@@ -12,7 +12,7 @@
 	class WFBE_DAY_DURATION {
 		title = "$STR_WF_PARAMETER_DAY_DURATION";
 		values[] = {1,30,40,50,60,90,180};
-		texts[] = {"1 minute", "30 minutes", "40 minutes", "50 minutes", "60 minutes", "90 minutes", "180 minutes"};
+		texts[] = {"$STR_WF_Loc_DurationH1MS", "$STR_WF_Loc_DurationH30MS", "$STR_WF_Loc_DurationH40MS", "$STR_WF_Loc_DurationH50MS", "$STR_WF_Loc_DurationH60MS", "$STR_WF_Loc_DurationH90MS", "$STR_WF_Loc_DurationH180MS"};
 		default = 180;
 	};
 
@@ -20,31 +20,31 @@
 	class WFBE_NIGHT_DURATION {
 		title = "$STR_WF_PARAMETER_NIGHT_DURATION";
 		values[] = {1,5,10,15,20,30,60};
-		texts[] = {"1 minute", "5 minutes", "10 minutes", "15 minutes", "20 minutes", "30 minutes", "60 minutes"};
+		texts[] = {"$STR_WF_Loc_DurationH1MS", "$STR_WF_Loc_DurationH5MS", "$STR_WF_Loc_DurationH10MS", "$STR_WF_Loc_DurationH15MS", "$STR_WF_Loc_DurationH20MS", "$STR_WF_Loc_DurationH30MS", "$STR_WF_Loc_DurationH60MS"};
 		default = 30;
 	};
 	class WFBE_AIR_EVENT_ENABLED {
 		title = "$STR_WF_PARAMETER_AIR_EVENT_ENABLED";
 		values[] = {0,1,2};
-		texts[] = {"Default (no override)", "Disabled", "Enabled"};
+		texts[] = {"$STR_WF_Loc_DefaultOverride", "$STR_WF_Loc_OptDisabled", "$STR_WF_Loc_OptEnabled"};
 		default = 0;
 	};
 	class WFBE_ICBM_TIME_TO_IMPACT {
 		title = "$STR_WF_PARAMETER_ICBM_IMPACT_TIME";
 		values[] = {1,5,10,15,20};
-		texts[] = {"1 minute", "5 minutes", "10 minutes", "15 minutes", "20 minutes"};
+		texts[] = {"$STR_WF_Loc_DurationH1MS", "$STR_WF_Loc_DurationH5MS", "$STR_WF_Loc_DurationH10MS", "$STR_WF_Loc_DurationH15MS", "$STR_WF_Loc_DurationH20MS"};
 		default = 5;
 	};
 	class WFBE_RADZONE_TIME {
 		title = "$STR_WF_PARAMETER_RADZONE_TIME";
 		values[] = {1,5,10,15,20};
-		texts[] = {"1 minute", "5 minutes", "10 minutes", "15 minutes", "20 minutes"};
+		texts[] = {"$STR_WF_Loc_DurationH1MS", "$STR_WF_Loc_DurationH5MS", "$STR_WF_Loc_DurationH10MS", "$STR_WF_Loc_DurationH15MS", "$STR_WF_Loc_DurationH20MS"};
 		default = 10;
 	};
 	class WFBE_C_AFK_TIME {
 		title = "$STR_WF_PARAMETER_AFK_Time";
 		values[] = {1,5,10,15,20,30,60,90,120};
-		texts[] = {"1 minute", "5 minutes","10 minutes", "15 minutes", "20 minutes", "30 minutes", "60 minutes", "90 minutes", "120 minutes"};
+		texts[] = {"$STR_WF_Loc_DurationH1MS", "$STR_WF_Loc_DurationH5MS","$STR_WF_Loc_DurationH10MS", "$STR_WF_Loc_DurationH15MS", "$STR_WF_Loc_DurationH20MS", "$STR_WF_Loc_DurationH30MS", "$STR_WF_Loc_DurationH60MS", "$STR_WF_Loc_DurationH90MS", "$STR_WF_Loc_DurationH120MS"};
 		default = 90;
 	};
 	class WFBE_C_AI_DELEGATION {
@@ -158,7 +158,7 @@
 	class WFBE_C_ECONOMY_INCOME_INTERVAL {
 		title = "$STR_WF_PARAMETER_IncomeInterval";
 		values[] = {60,75,90,105,120,150,180,240,300,360,420,480,540,600};
-		texts[] = {"1 Minute","1 Minute 15 Seconds","1 Minute 30 Seconds","1 Minute 45 Seconds","2 Minutes","2 Minutes 30 Seconds","3 Minutes","4 Minutes","5 Minutes","6 Minutes","7 Minutes","8 Minutes","9 Minutes","10 Minutes"};
+		texts[] = {"$STR_WF_Loc_DurationH1MS","$STR_WF_Loc_DurationH1M15S","$STR_WF_Loc_DurationH1M30S","$STR_WF_Loc_DurationH1M45S","$STR_WF_Loc_DurationH2MS","$STR_WF_Loc_DurationH2M30S","$STR_WF_Loc_DurationH3MS","$STR_WF_Loc_DurationH4MS","$STR_WF_Loc_DurationH5MS","$STR_WF_Loc_DurationH6MS","$STR_WF_Loc_DurationH7MS","$STR_WF_Loc_DurationH8MS","$STR_WF_Loc_DurationH9MS","$STR_WF_Loc_DurationH10MS"};
 		default = 60;
 	};
 	class WFBE_C_ECONOMY_FUNDS_START_EAST {
@@ -203,7 +203,7 @@
 	class WFBE_C_ENVIRONMENT_STARTING_MONTH {
 		title = "$STR_WF_PARAMETER_Month";
 		values[] = {1,2,3,4,5,6,7,8,9,10,11,12};
-		texts[] = {"January","February","March","April","May","June","July","August","September","October","November","December"};
+		texts[] = {"$STR_WF_Loc_Month1","$STR_WF_Loc_Month2","$STR_WF_Loc_Month3","$STR_WF_Loc_Month4","$STR_WF_Loc_Month5","$STR_WF_Loc_Month6","$STR_WF_Loc_Month7","$STR_WF_Loc_Month8","$STR_WF_Loc_Month9","$STR_WF_Loc_Month10","$STR_WF_Loc_Month11","$STR_WF_Loc_Month12"};
 		default = 6;
 	};
 	// Marty: Volumetric clouds are disabled globally because the BIS cloud system can cost FPS and stutter with skipTime.
@@ -242,13 +242,13 @@
 	class WFBE_C_UNITS_CLEAN_TIMEOUT {
 		title = "$STR_WF_PARAMETER_BodiesTimeout";
 		values[] = {60,120,180,240,300,600,900,1200,1800,2400,3000,3600};
-		texts[] = {"1 Minute","2 Minutes","3 Minutes","4 Minutes","5 Minutes","10 Minutes","15 Minutes","20 Minutes","30 Minutes","40 Minutes","50 Minutes","1 Hour"};
+		texts[] = {"$STR_WF_Loc_DurationH1MS","$STR_WF_Loc_DurationH2MS","$STR_WF_Loc_DurationH3MS","$STR_WF_Loc_DurationH4MS","$STR_WF_Loc_DurationH5MS","$STR_WF_Loc_DurationH10MS","$STR_WF_Loc_DurationH15MS","$STR_WF_Loc_DurationH20MS","$STR_WF_Loc_DurationH30MS","$STR_WF_Loc_DurationH40MS","$STR_WF_Loc_DurationH50MS","$STR_WF_Loc_Duration1HMS"};
 		default = 240;
 	};
 	class WFBE_C_UNITS_EMPTY_TIMEOUT {
 		title = "$STR_WF_PARAMETER_VehicleDelay";
 		values[] = {60,120,180,240,300,600,900,1200,1800,2400,3000,3600};
-		texts[] = {"1 Minute","2 Minutes","3 Minutes","4 Minutes","5 Minutes","10 Minutes","15 Minutes","20 Minutes","30 Minutes","40 Minutes","50 Minutes","1 Hour"};
+		texts[] = {"$STR_WF_Loc_DurationH1MS","$STR_WF_Loc_DurationH2MS","$STR_WF_Loc_DurationH3MS","$STR_WF_Loc_DurationH4MS","$STR_WF_Loc_DurationH5MS","$STR_WF_Loc_DurationH10MS","$STR_WF_Loc_DurationH15MS","$STR_WF_Loc_DurationH20MS","$STR_WF_Loc_DurationH30MS","$STR_WF_Loc_DurationH40MS","$STR_WF_Loc_DurationH50MS","$STR_WF_Loc_Duration1HMS"};
 		default = 600;
 	};
 	class WFBE_C_GAMEPLAY_FAST_TRAVEL {
@@ -266,7 +266,7 @@
 	class WFBE_C_ENVIRONMENT_MAX_CLUTTER {
 		title = "$STR_WF_PARAMETER_Grass";
 		values[] = {10,20,30,50};
-		texts[] = {"Far","Medium","Short","Toggleable"};
+		texts[] = {"$STR_WF_Loc_OptFar","$STR_WF_Loc_OptMedium","$STR_WF_Loc_OptShort","$STR_WF_Loc_OptToggleable"};
 		default = 50;
 	};
 	class WFBE_C_GAMEPLAY_TEAMSWAP_DISABLE {
@@ -351,7 +351,7 @@
 	/* class WFBE_C_GAMEPLAY_UPGRADES_CLEARANCE {
 		title = "$STR_WF_PARAMETER_Upgrades";
 		values[] = {0,1,2,3,4,5,6,7};
-		texts[] = {"$STR_WF_Disabled","West","East","Resistance","West + East","West + Resistance","East + Resistance","All"};
+		texts[] = {"$STR_WF_Disabled","$STR_WF_Loc_West","$STR_WF_Loc_East","$STR_WF_Loc_Resistance","$STR_WF_Loc_WestEast","$STR_WF_Loc_WestResistance","$STR_WF_Loc_EastResistance","$STR_WF_Loc_All"};
 		default = 0;
 	}; */
 	class WFBE_C_GAMEPLAY_VICTORY_CONDITION {
@@ -411,8 +411,8 @@
 	class WFBE_C_RESPAWN_DELAY {
 		title = "$STR_WF_PARAMETER_Respawn";
 		values[] = {10,15,20,25,30,35,40,45,50,55,60,65,70,75,80,85,90};
-		texts[] = {"10 Seconds","15 Seconds","20 Seconds","25 Seconds","30 Seconds","35 Seconds","40 Seconds","45 Seconds","50 Seconds",
-		"55 Seconds","60 Seconds","65 Seconds","70 Seconds","75 Seconds","80 Seconds","85 Seconds","90 Seconds"};
+		texts[] = {"$STR_WF_Loc_DurationHM10S","$STR_WF_Loc_DurationHM15S","$STR_WF_Loc_DurationHM20S","$STR_WF_Loc_DurationHM25S","$STR_WF_Loc_DurationHM30S","$STR_WF_Loc_DurationHM35S","$STR_WF_Loc_DurationHM40S","$STR_WF_Loc_DurationHM45S","$STR_WF_Loc_DurationHM50S",
+		"$STR_WF_Loc_DurationHM55S","$STR_WF_Loc_DurationHM60S","$STR_WF_Loc_DurationHM65S","$STR_WF_Loc_DurationHM70S","$STR_WF_Loc_DurationHM75S","$STR_WF_Loc_DurationHM80S","$STR_WF_Loc_DurationHM85S","$STR_WF_Loc_DurationHM90S"};
 		default = 30;
 	};
 	class WFBE_C_RESPAWN_LEADER {
@@ -515,44 +515,44 @@
 	class WFBE_C_BUILDING_RESTORER_TIME_PERIOD {
 		title = "$STR_WF_PARAMETER_BuildingRestorerInterval";
 		values[] = {1800,3600,5400,7200};
-		texts[] = {"30 Minutes","1 Hour","90 Minutes","2 Hours"};
+		texts[] = {"$STR_WF_Loc_DurationH30MS","$STR_WF_Loc_Duration1HMS","$STR_WF_Loc_DurationH90MS","$STR_WF_Loc_Duration2HMS"};
 		default = 1800;
 	};
 	class WFBE_C_CRATER_CLEANER_TIME_PERIOD {
 		title = "$STR_WF_PARAMETER_CraterCleanerInterval";
 		values[] = {1800,3600,5400,7200};
-		texts[] = {"30 Minutes","1 Hour","90 Minutes","2 Hours"};
+		texts[] = {"$STR_WF_Loc_DurationH30MS","$STR_WF_Loc_Duration1HMS","$STR_WF_Loc_DurationH90MS","$STR_WF_Loc_Duration2HMS"};
 		default = 1800;
 	};
 	class WFBE_C_DROPPEDITEMS_CLEANER_TIME_PERIOD {
 		title = "$STR_WF_PARAMETER_DroppedItemsCleanerInterval";
 		values[] = {60,75,90,105,120,150,180,240,300,360,420,480,540,600};
-		texts[] = {"1 Minute","1 Minute 15 Seconds","1 Minute 30 Seconds","1 Minute 45 Seconds","2 Minutes","2 Minutes 30 Seconds","3 Minutes","4 Minutes","5 Minutes","6 Minutes","7 Minutes","8 Minutes","9 Minutes","10 Minutes"};
+		texts[] = {"$STR_WF_Loc_DurationH1MS","$STR_WF_Loc_DurationH1M15S","$STR_WF_Loc_DurationH1M30S","$STR_WF_Loc_DurationH1M45S","$STR_WF_Loc_DurationH2MS","$STR_WF_Loc_DurationH2M30S","$STR_WF_Loc_DurationH3MS","$STR_WF_Loc_DurationH4MS","$STR_WF_Loc_DurationH5MS","$STR_WF_Loc_DurationH6MS","$STR_WF_Loc_DurationH7MS","$STR_WF_Loc_DurationH8MS","$STR_WF_Loc_DurationH9MS","$STR_WF_Loc_DurationH10MS"};
 		default = 120;
 	};
 	class WFBE_C_MINEFIELDS_CLEANER_TIME_PERIOD {
 		title = "$STR_WF_PARAMETER_MinefieldCleanerInterval";
 		values[] = {1800,3600,5400,7200};
-		texts[] = {"30 Minutes","1 Hour","90 Minutes","2 Hours"};
+		texts[] = {"$STR_WF_Loc_DurationH30MS","$STR_WF_Loc_Duration1HMS","$STR_WF_Loc_DurationH90MS","$STR_WF_Loc_Duration2HMS"};
 		default = 5400;
 	};
 	class WFBE_C_RUINS_CLEANER_TIME_PERIOD {
 		title = "$STR_WF_PARAMETER_RuinsCleanerInterval";
 		values[] = {1800,3600,5400,7200};
-		texts[] = {"30 Minutes","1 Hour","90 Minutes","2 Hours"};
+		texts[] = {"$STR_WF_Loc_DurationH30MS","$STR_WF_Loc_Duration1HMS","$STR_WF_Loc_DurationH90MS","$STR_WF_Loc_Duration2HMS"};
 		default = 1800;
 	};
 
 	// Marty: Controlled ON/OFF switch for AntiStack performance comparison runs; default keeps current behavior.
 	class WFBE_C_ANTISTACK_ENABLED {
-		title = "AntiStack";
+		title = "$STR_WF_Loc_AntiStack";
 		values[] = {0,1};
 		texts[] = {"$STR_WF_Disabled","$STR_WF_Enabled"};
 		default = 1;
 	};
 
 	class WFBE_C_PERFORMANCE_AUDIT_ENABLED {
-		title = "Performance audit";
+		title = "$STR_WF_Loc_PerformanceAudit";
 		values[] = {0,1};
 		texts[] = {"$STR_WF_Disabled","$STR_WF_Enabled"};
 		// Marty: Keep the audit opt-in while the client commander/AFK regressions are being stabilized.

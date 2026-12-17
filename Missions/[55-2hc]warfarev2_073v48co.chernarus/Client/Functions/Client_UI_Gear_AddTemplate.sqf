@@ -129,7 +129,7 @@ if (_u_backpack != "" && count(_backpack_content) > 0) then {
 	_backpack_content = [];
 };
 
-if (_flag_cannotadd) exitWith {hint parseText("<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>The template cannot be set due to some foreign equipment.</t>")};
+if (_flag_cannotadd) exitWith {hint parseText((localize "STR_WF_Loc_GearForeignTemplate"))};
 
 //--- Check the final upgrade level.
 _upgrades = (WFBE_Client_SideJoined) Call WFBE_CO_FNC_GetSideUpgrades;
@@ -147,5 +147,5 @@ if (_u_upgrade <= (_upgrades select WFBE_UP_BARRACKS) || _u_upgrade <= (_upgrade
 	missionNamespace setVariable [Format ["WFBE_%1_Template", WFBE_Client_SideJoinedText], _template];
 	_need_save = true; //--- A modification was done to the template, update the profile.
 } else {
-	hint parseText("<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>The template upgrade level is above the current gear or barrack upgrade level.</t>");
+	hint parseText((localize "STR_WF_Loc_GearTemplateLevel"));
 };

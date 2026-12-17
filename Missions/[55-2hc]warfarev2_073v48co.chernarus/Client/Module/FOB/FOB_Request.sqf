@@ -28,7 +28,7 @@ missionNamespace setVariable [_var, nil];
 
 if (isNil '_result') then {
 	["WARNING", Format ["FOB_Request.sqf: No server answer for [%1] request [%2].", _action, _id]] Call WFBE_CO_FNC_LogContent;
-	_result = [false, "The server did not answer the FOB request, please try again."];
+	_result = [false, (localize "STR_WF_Loc_FobRequestTimeout")];
 };
 
 if (WF_Debug) then {["DEBUG", Format ["FOB_Request.sqf: [%1] id:%2 params:%3 result:%4", _action, _id, _params, _result]] Call WFBE_CO_FNC_LogContent};

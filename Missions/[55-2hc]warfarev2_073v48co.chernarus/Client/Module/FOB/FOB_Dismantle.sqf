@@ -8,10 +8,10 @@
 Private ["_abort","_fob","_left","_result","_start"];
 
 if (WFBE_CL_VAR_FOB_BUSY) exitWith {};
-if (vehicle player != player) exitWith {hint "You must be on foot to dismantle a FOB."};
+if (vehicle player != player) exitWith {hint (localize "STR_WF_Loc_FobDismantleOnFoot")};
 
 _fob = [player, WFBE_C_FOB_DISMANTLE_RANGE] Call WFBE_CL_FNC_FOB_GetInRange;
-if (isNull _fob) exitWith {hint Format ["You must be within %1m of a friendly FOB to dismantle it.", WFBE_C_FOB_DISMANTLE_RANGE]};
+if (isNull _fob) exitWith {hint Format [(localize "STR_WF_Loc_FobDismantleRange"), WFBE_C_FOB_DISMANTLE_RANGE]};
 
 WFBE_CL_VAR_FOB_BUSY = true;
 _start = time;
@@ -19,7 +19,7 @@ _start = time;
 //--- Abort when the player dies, gets in a vehicle, walks away or the FOB is gone.
 _abort = {!alive player || vehicle player != player || !alive _fob || (player distance _fob) > WFBE_C_FOB_DISMANTLE_RANGE};
 
-hint Format ["Dismantling FOB... %1s left.", WFBE_C_FOB_DISMANTLE_TIME];
+hint Format [(localize "STR_WF_Loc_FobDismantling"), WFBE_C_FOB_DISMANTLE_TIME];
 
 while {time - _start < WFBE_C_FOB_DISMANTLE_TIME} do {
 	sleep 0.5;
@@ -29,12 +29,12 @@ while {time - _start < WFBE_C_FOB_DISMANTLE_TIME} do {
 	if (Call _abort) exitWith {};
 
 	_left = round (WFBE_C_FOB_DISMANTLE_TIME - (time - _start));
-	if (_left > 0) then {hintSilent Format ["Dismantling FOB... %1s left.", _left]};
+	if (_left > 0) then {hintSilent Format [(localize "STR_WF_Loc_FobDismantling"), _left]};
 };
 
 if (Call _abort) exitWith {
 	WFBE_CL_VAR_FOB_BUSY = false;
-	hint parseText "<t color='#F56363'>FOB dismantling interrupted.</t>";
+	hint parseText (localize "STR_WF_Loc_FobDismantleInterrupted");
 };
 
 _result = ["fob-dismantle", [_fob]] Call WFBE_CL_FNC_FOB_Request;
@@ -45,5 +45,5 @@ if (_result select 0) then {
 	hint (_result select 1);
 	WFBE_ForceUpdate = true;
 } else {
-	hint parseText Format ["<t color='#F56363'>Cannot</t> dismantle the FOB: %1", _result select 1];
+	hint parseText Format [(localize "STR_WF_Loc_FobDismantleError"), _result select 1];
 };

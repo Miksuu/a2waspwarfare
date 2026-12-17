@@ -152,10 +152,10 @@ while {!gameOver && !_afkKickRequested} do {
 	if (_afkShouldBe && !_afkKickRequested) then {
 		if (_countDownKick > 1200) then {
 			if ((_countDownKick % 30) == 0) then {
-				hint format ["You are AFK. If you don't move you will be kicked in %1 minutes.", round (_countDownKick / 60)];
+				hint format [(localize "STR_WF_Loc_AfkMinutes"), round (_countDownKick / 60)];
 			};
 		} else {
-			hint format ["You are AFK. If you don't move you will be kicked in %1 seconds.", _countDownKick];
+			hint format [(localize "STR_WF_Loc_AfkSeconds"), _countDownKick];
 		};
 	};
 

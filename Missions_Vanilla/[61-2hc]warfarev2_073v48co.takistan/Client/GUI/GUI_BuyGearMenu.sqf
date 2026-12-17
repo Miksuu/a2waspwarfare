@@ -35,7 +35,7 @@ while {true} do {
 	_funds = if (_is_fob_gear) then {_fob_gear Call WFBE_CL_FNC_FOB_GetCash} else {Call WFBE_CL_FNC_GetClientFunds};
 	if (_funds_cli != _funds) then {
 		_funds_cli = _funds;
-		((uiNamespace getVariable "wfbe_display_buygear") displayCtrl 503011) ctrlSetStructuredText (parseText Format ["<t size='1.1'><t color='#42b6ff' shadow='1'>%2: </t><t shadow='1' color='#76F563'>$%1.</t></t>", _funds, if (_is_fob_gear) then {"FOB Budget"} else {"My Funds"}]);
+		((uiNamespace getVariable "wfbe_display_buygear") displayCtrl 503011) ctrlSetStructuredText (parseText Format ["<t size='1.1'><t color='#42b6ff' shadow='1'>%2: </t><t shadow='1' color='#76F563'>$%1.</t></t>", _funds, if (_is_fob_gear) then {(localize "STR_WF_Loc_FobGearBudget")} else {(localize "STR_WF_Loc_MyFunds")}]);
 	};
 
 	_tab_current = uiNamespace getVariable 'wfbe_display_buygear_tab';
@@ -71,7 +71,7 @@ while {true} do {
 		//todo refresh targets on click
 
 		if !(alive _target) then {
-			hint "the target is dead, refreshing";
+			hint (localize "STR_WF_Loc_TargetDead");
 			_update_target = true;
 			_target = player;
 			_targets = (_target) Call WFBE_CL_FNC_UI_Gear_UpdateTarget;
@@ -256,8 +256,8 @@ while {true} do {
 								case 5: {if !(_item_selected in _gear_items) then {_gear_items = _gear_items + [_item_selected]; _gear_sel_weapons = _gear_sel_weapons + [_item_selected]; _gear_refresh = ["items"];_update_inventory = true;_has_inv_changed = true;}};
 								case 100: {_mag_size = _get select 5; _size = (_gear_mag_pool) Call WFBE_CL_FNC_GetMagazinesSize; if (_mag_size + _size <= 8) then {_gear_mag_pool = _gear_mag_pool + [_get select 6];_gear_sel_magazines = _gear_mag_main + _gear_mag_pool; _gear_refresh = ["magazines_hand"]; _has_inv_changed = true; _update_inventory = true;}};
 								case 101: {_mag_size = _get select 5; _size = (_gear_mag_main) Call WFBE_CL_FNC_GetMagazinesSize; if (_mag_size + _size <= 12) then {_gear_mag_main = _gear_mag_main + [_get select 6];_gear_sel_magazines = _gear_mag_main + _gear_mag_pool; _gear_refresh = ["magazines_main"]; _has_inv_changed = true; _update_inventory = true;}};
-								case 200: {_add = true;if !(_target_cancarrybp) then {_add = false; hint "The target cannot carry a backpack!"};if (_gear_primary != "") then {if ((missionNamespace getVariable _gear_primary) select 4 == 3) then {_add = false}};if (_add) then {_gear_refresh = [];_gear_backpack_content = _get select 5;if (_gear_secondary != "") then {_gear_mag_main = [_gear_secondary, "", _gear_mag_main] Call WFBE_CL_FNC_ReplaceMagazinesGear; _gear_sel_magazines = _gear_mag_main + _gear_mag_pool; _gear_refresh = ["magazines_main"]; _gear_sel_weapons = _gear_sel_weapons - [_gear_secondary]};_gear_sel_weapons = _gear_sel_weapons - [_gear_backpack];_gear_backpack = _item_selected; _gear_sel_weapons = _gear_sel_weapons + [_gear_backpack]; _gear_refresh = _gear_refresh + ["weapons"];[_gear_backpack,_target] Call WFBE_CL_FNC_UI_Gear_UpdateView;_update_inventory = true;_has_inv_changed = true;}};
-								case 201: {_add = true;if !(_target_cancarrybp) then {_add = false; hint "The target cannot carry a backpack!"};if (_gear_primary != "") then {if ((missionNamespace getVariable _gear_primary) select 4 == 3) then {_add = false}};if (_add) then {_gear_refresh = [];_gear_backpack_content = [[[],[]],[[],[]]];if (_gear_secondary != "") then {_gear_mag_main = [_gear_secondary, "", _gear_mag_main] Call WFBE_CL_FNC_ReplaceMagazinesGear; _gear_sel_magazines = _gear_mag_main + _gear_mag_pool; _gear_refresh = ["magazines_main"]; _gear_sel_weapons = _gear_sel_weapons - [_gear_secondary]};_gear_sel_weapons = _gear_sel_weapons - [_gear_backpack];_gear_backpack = _item_selected; _gear_sel_weapons = _gear_sel_weapons + [_gear_backpack]; _gear_refresh = _gear_refresh + ["weapons"];[_gear_backpack,_target] Call WFBE_CL_FNC_UI_Gear_UpdateView;_update_inventory = true;_has_inv_changed = true;}};
+								case 200: {_add = true;if !(_target_cancarrybp) then {_add = false; hint (localize "STR_WF_Loc_BackpackUnavailable")};if (_gear_primary != "") then {if ((missionNamespace getVariable _gear_primary) select 4 == 3) then {_add = false}};if (_add) then {_gear_refresh = [];_gear_backpack_content = _get select 5;if (_gear_secondary != "") then {_gear_mag_main = [_gear_secondary, "", _gear_mag_main] Call WFBE_CL_FNC_ReplaceMagazinesGear; _gear_sel_magazines = _gear_mag_main + _gear_mag_pool; _gear_refresh = ["magazines_main"]; _gear_sel_weapons = _gear_sel_weapons - [_gear_secondary]};_gear_sel_weapons = _gear_sel_weapons - [_gear_backpack];_gear_backpack = _item_selected; _gear_sel_weapons = _gear_sel_weapons + [_gear_backpack]; _gear_refresh = _gear_refresh + ["weapons"];[_gear_backpack,_target] Call WFBE_CL_FNC_UI_Gear_UpdateView;_update_inventory = true;_has_inv_changed = true;}};
+								case 201: {_add = true;if !(_target_cancarrybp) then {_add = false; hint (localize "STR_WF_Loc_BackpackUnavailable")};if (_gear_primary != "") then {if ((missionNamespace getVariable _gear_primary) select 4 == 3) then {_add = false}};if (_add) then {_gear_refresh = [];_gear_backpack_content = [[[],[]],[[],[]]];if (_gear_secondary != "") then {_gear_mag_main = [_gear_secondary, "", _gear_mag_main] Call WFBE_CL_FNC_ReplaceMagazinesGear; _gear_sel_magazines = _gear_mag_main + _gear_mag_pool; _gear_refresh = ["magazines_main"]; _gear_sel_weapons = _gear_sel_weapons - [_gear_secondary]};_gear_sel_weapons = _gear_sel_weapons - [_gear_backpack];_gear_backpack = _item_selected; _gear_sel_weapons = _gear_sel_weapons + [_gear_backpack]; _gear_refresh = _gear_refresh + ["weapons"];[_gear_backpack,_target] Call WFBE_CL_FNC_UI_Gear_UpdateView;_update_inventory = true;_has_inv_changed = true;}};
 							};
 						};
 						case "backpack": {
@@ -451,16 +451,16 @@ while {true} do {
 				[vehicle _target, _gear_sel_vehicle] Call WFBE_CO_FNC_EquipVehicle;
 			};
 			if !(_is_fob_gear) then {-(_price) Call WFBE_CL_FNC_ChangeClientFunds};
-			if (_has_inv_changed || _has_veh_changed) then {hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>Purchased Equipement to %1 for $<t color='#F5D363'>%2</t>%3.</t>",_msg,_price,if (_is_fob_gear) then {" from the FOB budget"} else {""}];_price = 0;} else {hint parseText("<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>The gear was not purchased since nothing has changed.</t>");};
+			if (_has_inv_changed || _has_veh_changed) then {hint parseText Format[(localize "STR_WF_Loc_GearPurchase"),_msg,_price,if (_is_fob_gear) then {(" " + localize "STR_WF_Loc_FobBudgetSuffix")} else {""}];_price = 0;} else {hint parseText((localize "STR_WF_Loc_GearUnchanged"));};
 			_has_inv_changed = false;
 			_has_veh_changed = false;
 			_update_inventory = true;
 		} else {
 			if (_is_fob_gear) then {
 				if (_fob_msg == "") then {_fob_msg = Format ["The FOB budget is missing $%1. Support players can refill it by unloading supply trucks next to the FOB.", _price - _available]};
-				hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t><t color='#F56363'>Cannot</t> purchase equipment. %1</t>",_fob_msg];
+				hint parseText Format[(localize "STR_WF_Loc_GearFailed"),_fob_msg];
 			} else {
-				hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t><t color='#F56363'>Cannot</t> purchase equipment, missing $<t color='#F5D363'>%1</t>.</t>",_price - (Call WFBE_CL_FNC_GetClientFunds)];
+				hint parseText Format[(localize "STR_WF_Loc_GearMissingFunds"),_price - (Call WFBE_CL_FNC_GetClientFunds)];
 			};
 		};
 	};
@@ -481,14 +481,14 @@ while {true} do {
 			(_item_selected) Call WFBE_CL_FNC_UI_Gear_DeleteTemplate;
 			if (_tab_current == 0) then {_update_tab = true};
 		} else {
-			hint "A template may only be removed from the template tab in the gear view.";
+			hint (localize "STR_WF_Loc_TemplateTabOnly");
 		};
 	};
 
 	//--- Update the target eta
 	if !(alive _target) then {
 		//--- Get a living target
-		hint "the target is dead, refreshing";
+		hint (localize "STR_WF_Loc_TargetDead");
 		_update_target = true;
 		_target = player;
 		_targets = (_target) Call WFBE_CL_FNC_UI_Gear_UpdateTarget;
@@ -501,7 +501,7 @@ while {true} do {
 		_update_display = true;
 		_prices = [[_target_weapons,_gear_sel_weapons],[_target_magazines,_gear_sel_magazines],[_gear_sel_backpack, _gear_backpack_content],[_gear_sel_vehicle, _gear_vehicle_content]] Call WFBE_CL_FNC_UI_Gear_UpdatePrice;
 		_price = _prices select 0;
-		((uiNamespace getVariable "wfbe_display_buygear") displayCtrl 503008) ctrlSetStructuredText (parseText Format["<t size='1.1'><t color='#42b6ff' shadow='1'>Gear Cost: </t><t shadow='1' color='%1'>$%2.</t></t>",if (_price > 0) then {'#F56363'} else {'#76F563'},_price]);
+		((uiNamespace getVariable "wfbe_display_buygear") displayCtrl 503008) ctrlSetStructuredText (parseText Format["<t size='1.1'><t color='#42b6ff' shadow='1'>%3 </t><t shadow='1' color='%1'>$%2.</t></t>",if (_price > 0) then {'#F56363'} else {'#76F563'},_price,localize "STR_WF_Loc_GearCost"]);
 	};
 
 	//--- Update the inventory

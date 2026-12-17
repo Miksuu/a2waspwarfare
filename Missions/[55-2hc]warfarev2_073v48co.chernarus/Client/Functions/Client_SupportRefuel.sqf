@@ -6,7 +6,7 @@ _spType = _this select 3;
 _supportRange = missionNamespace getVariable "WFBE_C_UNITS_SUPPORT_RANGE";
 _repairRange = missionNamespace getVariable "WFBE_C_UNITS_REPAIR_TRUCK_RANGE";
 _get = _veh getVariable "stopped";
-if (_get) exitWith {hint "Quit the stealth mode !";};
+if (_get) exitWith {hint (localize "STR_WF_Loc_ExitStealth");};
 //--- Retrieve Informations.
 _name = [typeOf _veh, 'displayName'] Call GetConfigInfo;
 _refTime = missionNamespace getVariable "WFBE_C_UNITS_SUPPORT_REFUEL_TIME";

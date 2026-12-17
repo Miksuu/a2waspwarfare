@@ -28,29 +28,29 @@ if (isNil '_fobs') then {_fobs = []};
 _fobs = _fobs - [objNull];
 {if !(alive _x) then {_fobs = _fobs - [_x]}} forEach +_fobs;
 
-_reason = "";
+_reason = [];
 
-if ((missionNamespace getVariable "WFBE_C_FOB_ENABLED") == 0) then {_reason = "FOB construction is disabled."};
-if (_reason == "" && count _fobs >= WFBE_C_FOB_MAX_PER_SIDE) then {_reason = Format ["Your side already has the maximum of %1 FOBs.", WFBE_C_FOB_MAX_PER_SIDE]};
-if (_reason == "" && (_player distance _pos) > 40) then {_reason = "You are too far away from the construction position."};
-if (_reason == "") then {
-	{if (_x distance _pos < WFBE_C_FOB_MIN_DISTANCE) exitWith {_reason = Format ["Another friendly FOB is closer than %1m.", WFBE_C_FOB_MIN_DISTANCE]}} forEach _fobs;
+if ((missionNamespace getVariable "WFBE_C_FOB_ENABLED") == 0) then {_reason = ["STR_WF_Loc_FobBuildDisabled"]};
+if (count _reason == 0 && count _fobs >= WFBE_C_FOB_MAX_PER_SIDE) then {_reason = ["STR_WF_Loc_FobSideLimit", WFBE_C_FOB_MAX_PER_SIDE]};
+if (count _reason == 0 && (_player distance _pos) > 40) then {_reason = ["STR_WF_Loc_FobBuildFar"]};
+if (count _reason == 0) then {
+	{if (_x distance _pos < WFBE_C_FOB_MIN_DISTANCE) exitWith {_reason = ["STR_WF_Loc_FobOtherNearby", WFBE_C_FOB_MIN_DISTANCE]}} forEach _fobs;
 };
-if (_reason == "") then {
+if (count _reason == 0) then {
 	{
-		if ((_x getVariable "sideID") != _sideID && (_x distance _pos) < WFBE_C_FOB_HOSTILE_TOWN_RANGE) exitWith {_reason = Format ["Too close to %1, which is not held by your side (%2m minimum).", _x getVariable "name", WFBE_C_FOB_HOSTILE_TOWN_RANGE]};
+		if ((_x getVariable "sideID") != _sideID && (_x distance _pos) < WFBE_C_FOB_HOSTILE_TOWN_RANGE) exitWith {_reason = ["STR_WF_Loc_FobHostileTown", _x getVariable "name", WFBE_C_FOB_HOSTILE_TOWN_RANGE]};
 	} forEach towns;
 };
-if (_reason == "") then {
+if (count _reason == 0) then {
 	_enemyHQ = (_enemySide) Call WFBE_CO_FNC_GetSideHQ;
 	_enemyBuildings = (_enemySide) Call WFBE_CO_FNC_GetSideStructures;
 	if !(isNull _enemyHQ) then {_enemyBuildings = _enemyBuildings + [_enemyHQ]};
-	{if (alive _x && (_x distance _pos) < WFBE_C_FOB_ENEMY_BASE_RANGE) exitWith {_reason = Format ["Can't build here!", WFBE_C_FOB_ENEMY_BASE_RANGE]}} forEach _enemyBuildings;
+	{if (alive _x && (_x distance _pos) < WFBE_C_FOB_ENEMY_BASE_RANGE) exitWith {_reason = ["STR_WF_Loc_FobBuildBlocked"]}} forEach _enemyBuildings;
 };
 
 if (WF_Debug) then {["DEBUG", Format ["FOB_Construct.sqf: player:%1 side:%2 pos:%3 fobs:%4 reason:[%5]", name _player, _side, _pos, count _fobs, _reason]] Call WFBE_CO_FNC_LogContent};
 
-if (_reason != "") exitWith {[_player, _id, false, _reason] Call WFBE_SE_FNC_FOB_Reply};
+if (count _reason != 0) exitWith {[_player, _id, false, _reason] Call WFBE_SE_FNC_FOB_Reply};
 
 //--- The FOB is a regular service point object.
 _type = missionNamespace getVariable Format ["%1SP", str _side];
@@ -67,5 +67,5 @@ _logic setVariable ["wfbe_fobs", _fobs, true];
 
 ["INFORMATION", Format ["FOB_Construct.sqf: [%1] FOB constructed by %2 at %3 (%4/%5 FOBs).", str _side, name _player, _pos, count _fobs, WFBE_C_FOB_MAX_PER_SIDE]] Call WFBE_CO_FNC_LogContent;
 
-[_player, _id, true, "FOB constructed."] Call WFBE_SE_FNC_FOB_Reply;
-[_side, "HandleSpecial", ["fob-message", Format ["%1 has constructed a FOB near %2.", name _player, ([_fob, towns] Call WFBE_CO_FNC_GetClosestEntity) getVariable "name"]]] Call WFBE_CO_FNC_SendToClients;
+[_player, _id, true, ["STR_WF_Loc_FobBuilt"]] Call WFBE_SE_FNC_FOB_Reply;
+[_side, "HandleSpecial", ["fob-message", ["STR_WF_Loc_FobBuiltAnnounce", name _player, ([_fob, towns] Call WFBE_CO_FNC_GetClosestEntity) getVariable "name"]]] Call WFBE_CO_FNC_SendToClients;

@@ -11,14 +11,14 @@ if (_player distance _town >= 70 || {_player distance _truck >= 50} || {!(typeOf
 
 _notify = {
 	if (_player == player) then {
-		_this call GroupChatMessage;
+		(_this call WFBE_CL_FNC_LocalizePayload) call GroupChatMessage;
 	} else {
 		[getPlayerUID _player, "HandleSpecial", ["supply-mission-message", _this]] call WFBE_CO_FNC_SendToClients;
 	};
 };
 
 if (_truck getVariable ["wfbe_supply_mission_transport", false] || {_truck getVariable ["SupplyAmount", 0] > 0}) exitWith {
-	"This truck is already assigned a supply load." call _notify;
+	["STR_WF_Loc_SupplyTruckAssigned"] call _notify;
 };
 
 _percent = _town getVariable ["wfbe_supply_mission_percent", 0];
@@ -26,7 +26,7 @@ _upgrade = (_side call WFBE_CO_FNC_GetSideUpgrades) select WFBE_UP_SUPPLYRATE;
 _modifier = if (_upgrade >= 3) then {2} else {if (_upgrade == 2) then {1.5} else {1}};
 _amount = floor ((_town getVariable ["supplyValue", 0]) * WFBE_C_ECONOMY_SUPPLY_MISSION_MULTIPLIER * _modifier * _percent / 100);
 if (_amount <= 0) exitWith {
-	format ["%1 has no supplies ready to load (%2%3 stock).", _town getVariable "name", _percent, "%"] call _notify;
+	["STR_WF_Loc_SupplyNoStock", _town getVariable "name", _percent, "%"] call _notify;
 };
 
 // This handler runs without suspension, so concurrent requests cannot take the same stock.
@@ -35,7 +35,7 @@ _town setVariable ["wfbe_supply_mission_percent", 0, true];
 _truck setVariable ["wfbe_supply_mission_transport", true];
 _truck setVariable ["SupplyFromTown", _town, true];
 _truck setVariable ["SupplyAmount", _amount, true];
-format ["You loaded S %1 from %2 (%3%4 stock).", _amount, _town getVariable "name", _percent, "%"] call _notify;
+["STR_WF_Loc_SupplyLoaded", _amount, _town getVariable "name", _percent, "%"] call _notify;
 ["INFORMATION", format ["SupplyMissionStarted.sqf: %1 loaded S %2 from %3 at stock percentage %4.", name _player, _amount, _town, _percent]] call WFBE_CO_FNC_LogContent;
 
 [_player, _truck] spawn {

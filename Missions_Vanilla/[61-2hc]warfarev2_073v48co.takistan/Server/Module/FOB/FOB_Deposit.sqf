@@ -18,15 +18,15 @@ _id = _this select 3;
 
 if (isNull _player) exitWith {};
 
-_reason = "";
-if (isNil {_fob getVariable "wfbe_fob_sideid"}) then {_reason = "This is not a FOB."};
-if (_reason == "" && !alive _fob) then {_reason = "The FOB is destroyed."};
-if (_reason == "" && !alive _truck) then {_reason = "The supply truck is destroyed."};
-if (_reason == "" && (_fob getVariable "wfbe_fob_sideid") != ((side (group _player)) Call GetSideID)) then {_reason = "This FOB does not belong to your side."};
-if (_reason == "" && (_truck distance _fob) > WFBE_C_FOB_UNLOAD_RANGE) then {_reason = Format ["The supply truck must be within %1m of the FOB.", WFBE_C_FOB_UNLOAD_RANGE]};
-if (_reason == "" && (_player distance _fob) > (WFBE_C_FOB_UNLOAD_RANGE + 20)) then {_reason = "You are too far away from the FOB."};
+_reason = [];
+if (isNil {_fob getVariable "wfbe_fob_sideid"}) then {_reason = ["STR_WF_Loc_FobNotFob"]};
+if (count _reason == 0 && !alive _fob) then {_reason = ["STR_WF_Loc_FobDestroyed"]};
+if (count _reason == 0 && !alive _truck) then {_reason = ["STR_WF_Loc_SupplyTruckDestroyed"]};
+if (count _reason == 0 && (_fob getVariable "wfbe_fob_sideid") != ((side (group _player)) Call GetSideID)) then {_reason = ["STR_WF_Loc_FobWrongSide"]};
+if (count _reason == 0 && (_truck distance _fob) > WFBE_C_FOB_UNLOAD_RANGE) then {_reason = ["STR_WF_Loc_FobDepositTruckRange", WFBE_C_FOB_UNLOAD_RANGE]};
+if (count _reason == 0 && (_player distance _fob) > (WFBE_C_FOB_UNLOAD_RANGE + 20)) then {_reason = ["STR_WF_Loc_FobTooFar"]};
 
-if (_reason != "") exitWith {[_player, _id, false, _reason] Call WFBE_SE_FNC_FOB_Reply};
+if (count _reason != 0) exitWith {[_player, _id, false, _reason] Call WFBE_SE_FNC_FOB_Reply};
 
 _added = 0;
 _used = 0;
@@ -58,9 +58,9 @@ if (WF_Debug) then {["DEBUG", Format ["FOB_Deposit.sqf: player:%1 fob:%2 truck:%
 
 if (_used <= 0) exitWith {
 	if (_supply <= 0) then {
-		[_player, _id, false, "The supply truck is empty. Load supplies in a friendly town first."] Call WFBE_SE_FNC_FOB_Reply;
+		[_player, _id, false, ["STR_WF_Loc_FobTruckEmpty"]] Call WFBE_SE_FNC_FOB_Reply;
 	} else {
-		[_player, _id, false, Format ["The FOB budget is full ($%1).", WFBE_C_FOB_CASH_MAX]] Call WFBE_SE_FNC_FOB_Reply;
+		[_player, _id, false, ["STR_WF_Loc_FobBudgetFull", WFBE_C_FOB_CASH_MAX]] Call WFBE_SE_FNC_FOB_Reply;
 	};
 };
 
@@ -69,4 +69,4 @@ if (_used <= 0) exitWith {
 //--- Same score reward as a regular supply mission.
 [_player, (score _player) + (round ((_used / 100) * WFBE_SUPPLY_MISSION_SCORE_COEF))] Spawn SRVFNCRequestChangeScore;
 
-[_player, _id, true, Format ["Unloaded S %1 into the FOB: +$%2. FOB budget: $%3 / $%4. Supply left in truck: S %5.", _used, _added, _cash, WFBE_C_FOB_CASH_MAX, _supply]] Call WFBE_SE_FNC_FOB_Reply;
+[_player, _id, true, ["STR_WF_Loc_FobDeposited", _used, _added, _cash, WFBE_C_FOB_CASH_MAX, _supply]] Call WFBE_SE_FNC_FOB_Reply;

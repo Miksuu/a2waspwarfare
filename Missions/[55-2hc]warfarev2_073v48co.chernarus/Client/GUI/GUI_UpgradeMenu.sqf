@@ -241,22 +241,22 @@ while {alive player && dialog} do {
 									["RequestSpecial", ["upgrade-sync", WFBE_Client_SideJoined, _this select 0, _this select 1]] Call WFBE_CO_FNC_SendToServer;
 								};
 							};
-							hint parseText(Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>Upgrading <t color='#B6F563'>%1</t> to level <t color='#F5D363'>%2</t></t>",_upgrade_labels select _id,_upgrade_current + 1]);
+							hint parseText(Format[(localize "STR_WF_Loc_UpgradeStarted"),_upgrade_labels select _id,_upgrade_current + 1]);
 						} else {
-							hint parseText("<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>One or more <t color='#F56363'>dependencies</t> are needed in order to process this upgrade.");
+							hint parseText((localize "STR_WF_Loc_UpgradeDependency"));
 						};
 					} else {
-						hint parseText(Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t> There is not enough resources to process this upgrade (<t color='#F56363'>Funds</t> or <t color='#F56363'>Supply</t>)</t>",_upgrade_labels select _id,_upgrade_current]);
+						hint parseText(Format[(localize "STR_WF_Loc_UpgradeResources"),_upgrade_labels select _id,_upgrade_current]);
 					};
 				} else {
-					hint parseText("<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>The upgrade has reached it's <t color='#76F563'>maximum level</t></t>");
+					hint parseText((localize "STR_WF_Loc_UpgradeMax"));
 				};
 			} else {
 				// Marty: Name the running upgrade when another purchase is attempted.
 				_running_id = WFBE_Client_Logic getVariable "wfbe_upgrading_id";
 				if (isNil "_running_id") then {_running_id = -1};
 				_running_label = if (_running_id >= 0 && _running_id < count _upgrade_labels) then {_upgrade_labels select _running_id} else {"An upgrade"};
-				hint parseText(Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t><t color='#B6F563'>%1</t> is already running</t>", _running_label]);
+				hint parseText(Format[(localize "STR_WF_Loc_UpgradeRunning"), _running_label]);
 			};
 		};
 	};

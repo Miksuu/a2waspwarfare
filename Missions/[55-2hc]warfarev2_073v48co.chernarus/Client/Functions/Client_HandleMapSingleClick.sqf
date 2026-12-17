@@ -25,7 +25,7 @@ if (_ctrlPressed) exitWith {
 	_clickPosition2D = [_position select 0, _position select 1, 0];
 
 	if (count _units == 0) exitWith {
-		_message = "Disband: no AI in your group.";
+		_message = (localize "STR_WF_Loc_DisbandNoGroupAi");
 		titleText [_message, "PLAIN DOWN"];
 		false
 	};
@@ -44,50 +44,50 @@ if (_ctrlPressed) exitWith {
 	} forEach _units;
 
 	if (isNull _target) exitWith {
-		_message = "Disband: no AI from your group near this map click.";
+		_message = (localize "STR_WF_Loc_DisbandNoNearbyAi");
 		titleText [_message, "PLAIN DOWN"];
 		false
 	};
 
 	if (_distance > _range) exitWith {
-		_message = Format ["Disband: click closer to AI %1m/%2m.", round _distance, _range];
+		_message = Format [(localize "STR_WF_Loc_DisbandRange"), round _distance, _range];
 		titleText [_message, "PLAIN DOWN"];
 		false
 	};
 
 	if (_target == player) exitWith {
-		_message = "Disband: you cannot disband yourself.";
+		_message = (localize "STR_WF_Loc_DisbandSelf");
 		titleText [_message, "PLAIN DOWN"];
 		false
 	};
 
 	if (isPlayer _target) exitWith {
-		_message = "Disband: player units are protected.";
+		_message = (localize "STR_WF_Loc_DisbandPlayer");
 		titleText [_message, "PLAIN DOWN"];
 		false
 	};
 
 	if (_target in playableUnits) exitWith {
-		_message = "Disband: playable units are protected.";
+		_message = (localize "STR_WF_Loc_DisbandPlayable");
 		titleText [_message, "PLAIN DOWN"];
 		false
 	};
 
 	if ((group _target) != (group player)) exitWith {
-		_message = "Disband: this unit is not in your group.";
+		_message = (localize "STR_WF_Loc_DisbandOtherGroup");
 		titleText [_message, "PLAIN DOWN"];
 		false
 	};
 
 	if !(alive _target) exitWith {
-		_message = "Disband: this unit is already dead.";
+		_message = (localize "STR_WF_Loc_DisbandDead");
 		titleText [_message, "PLAIN DOWN"];
 		false
 	};
 
 	_aiId = _target Call WFBE_CL_FNC_GetAIID;
 	_target setDamage 1;
-	_message = Format ["Disbanded AI %1.", _aiId];
+	_message = Format [(localize "STR_WF_Loc_Disbanded"), _aiId];
 	titleText [_message, "PLAIN DOWN"];
 	false
 };

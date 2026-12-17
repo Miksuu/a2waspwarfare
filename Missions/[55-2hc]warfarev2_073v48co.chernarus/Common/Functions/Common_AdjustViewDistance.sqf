@@ -19,7 +19,7 @@ if (_key in (actionKeys "User18")) then
     if (_toggle_auto_distance_view) then 
     {
         missionNamespace setVariable ["TOOGLE_AUTO_DISTANCE_VIEW", false]; // deactivate the feature.
-        "Automatic view distance is now OFF" call GroupChatMessage;
+        (localize "STR_WF_Loc_ViewDistanceOff") call GroupChatMessage;
         playSound ["autoViewDistanceToggledOff",true];
         _savedViewDistance = missionNamespace getVariable "SAVED_VIEW_DISTANCE";
         setViewDistance _savedViewDistance;
@@ -27,7 +27,7 @@ if (_key in (actionKeys "User18")) then
     {
         missionNamespace setVariable ["SAVED_VIEW_DISTANCE", viewDistance];
         missionNamespace setVariable ["TOOGLE_AUTO_DISTANCE_VIEW", true]; // activate the feature.
-        "Automatic view distance is now ON" call GroupChatMessage;
+        (localize "STR_WF_Loc_ViewDistanceOn") call GroupChatMessage;
         playSound ["autoViewDistanceToggledOn",true];
     };
 };
@@ -38,7 +38,7 @@ if (_key in (actionKeys "User19")) then {
         _auto_distance_view_target_fps = (_auto_distance_view_target_fps - _adjustTargetFpsBy) max 30;
         if !(isNil 'WFBE_CO_FNC_SetProfileVariable') then {['WFBE_TARGET_FPS', _auto_distance_view_target_fps] Call WFBE_CO_FNC_SetProfileVariable; _need_save = true};
         missionNamespace setVariable ["AUTO_DISTANCE_VIEW_TARGET_FPS", _auto_distance_view_target_fps];
-        (format ["Target FPS has been set to be min. %1 max %2", _auto_distance_view_target_fps - 4, _auto_distance_view_target_fps + 4]) call GroupChatMessage;
+        (format [(localize "STR_WF_Loc_FpsTarget"), _auto_distance_view_target_fps - 4, _auto_distance_view_target_fps + 4]) call GroupChatMessage;
     } else {
         if (newViewDistance == 0) then {
             _newViewDistanceToBeSet = viewDistance;
@@ -46,7 +46,7 @@ if (_key in (actionKeys "User19")) then {
             _newViewDistanceToBeSet = newViewDistance;
         };
         newViewDistance = _newViewDistanceToBeSet - _adjustViewDistanceBy max 1;
-        (format ["Setting view distance to: %1", str(newViewDistance)]) call GroupChatMessage;
+        (format [(localize "STR_WF_Loc_ViewDistanceSetting"), str(newViewDistance)]) call GroupChatMessage;
         execVm "Common\Functions\Common_AdjustViewDistanceTimerScript.sqf";
     };
 };
@@ -57,7 +57,7 @@ if (_key in (actionKeys "User20")) then {
         _auto_distance_view_target_fps = (_auto_distance_view_target_fps + _adjustTargetFpsBy) min 240;
         missionNamespace setVariable ["AUTO_DISTANCE_VIEW_TARGET_FPS", _auto_distance_view_target_fps];
         if !(isNil 'WFBE_CO_FNC_SetProfileVariable') then {['WFBE_TARGET_FPS', _auto_distance_view_target_fps] Call WFBE_CO_FNC_SetProfileVariable; _need_save = true};
-        (format ["Target FPS has been set to be min. %1 max %2", _auto_distance_view_target_fps - 4, _auto_distance_view_target_fps + 4]) call GroupChatMessage;
+        (format [(localize "STR_WF_Loc_FpsTarget"), _auto_distance_view_target_fps - 4, _auto_distance_view_target_fps + 4]) call GroupChatMessage;
     } else {
         if (newViewDistance == 0) then {
             _newViewDistanceToBeSet = viewDistance;
@@ -65,7 +65,7 @@ if (_key in (actionKeys "User20")) then {
             _newViewDistanceToBeSet = newViewDistance;
         };
         newViewDistance = _newViewDistanceToBeSet + _adjustViewDistanceBy min WFBE_C_ENVIRONMENT_MAX_VIEW;
-        (format ["Setting view distance to: %1", str(newViewDistance)]) call GroupChatMessage;
+        (format [(localize "STR_WF_Loc_ViewDistanceSetting"), str(newViewDistance)]) call GroupChatMessage;
         [] execVm "Common\Functions\Common_AdjustViewDistanceTimerScript.sqf";
     };
 };

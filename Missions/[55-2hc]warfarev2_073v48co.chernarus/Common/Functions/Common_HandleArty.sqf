@@ -5,5 +5,5 @@ _vehicle = _this select 0;
 _isrestricted = _vehicle getVariable "restricted";
 
 waituntil {_isrestricted && ({isPlayer _x} count (crew _vehicle) != 0)};
-_unit action  ["getOut", _vehicle];hintsilent "ARTILLERY MISSION RUNNING";
+_unit action  ["getOut", _vehicle];hintsilent (localize "STR_WF_Loc_ArtilleryRunning");
 

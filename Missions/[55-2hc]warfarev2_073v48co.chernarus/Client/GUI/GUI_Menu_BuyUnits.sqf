@@ -114,7 +114,7 @@ while {alive player && dialog} do {
 			if (_funds < _currentCost) then {
 				_skip = true;
 				if (_isFOB) then {
-					hint parseText(Format["The FOB budget is missing $%1 to buy %2.<br /><br />Support players can refill it by unloading supply trucks next to the FOB.",_currentCost - _funds,_currentUnitLabelForFundsMissing]);
+					hint parseText(Format[(localize "STR_WF_Loc_FobUnitFunds"),_currentCost - _funds,_currentUnitLabelForFundsMissing]);
 				} else {
 					hint parseText(Format[localize 'STR_WF_INFO_Funds_Missing',_currentCost - _funds,_currentUnitLabelForFundsMissing]);
 				};
@@ -212,7 +212,7 @@ while {alive player && dialog} do {
 	//--- Player funds.
 	_isFOB = if (isNull _closest) then {false} else {!isNil {_closest getVariable "wfbe_fob_sideid"}};
 	if (_isFOB) then {
-		ctrlSetText [12019,Format ["FOB Budget: $%1",_closest Call WFBE_CL_FNC_FOB_GetCash]];
+		ctrlSetText [12019,Format [(localize "STR_WF_Loc_FobBudgetLabel"),_closest Call WFBE_CL_FNC_FOB_GetCash]];
 	} else {
 		ctrlSetText [12019,Format [localize 'STR_WF_UNITS_Cash',Call GetPlayerFunds]];
 	};
@@ -472,13 +472,13 @@ while {alive player && dialog} do {
 					hintSilent "";
 
 					if (_unit in (missionNamespace getVariable Format ["WFBE_%1AMBULANCES", sideJoinedText])) then {
-						hintSilent parseText "Ambulances are important vehicles because they can be used as mobile respawn points. <br/> <br/>You can see the current maximum allowed respawn range from any friendly ambulance from >> WF Menu -> Factory Upgrade -> Ambulance Range upgrade."
+						hintSilent parseText (localize "STR_WF_Loc_AmbulanceHelp")
 					};
 					if (_unit in (missionNamespace getVariable Format ["WFBE_%1REPAIRTRUCKS", sideJoinedText])) then {
-						hintSilent parseText "Repair trucks are special vehicles that can be used to build static structures and weapons. They are especially useful for advanced tactics. <br/> <br/>Get in driver seat of your repair truck and open action menu (mouse scroll). You should see the repair truck build menu option, select it and start building!";
+						hintSilent parseText (localize "STR_WF_Loc_RepairTruckHelp");
 					};
 					if (_unit in (missionNamespace getVariable Format ["WFBE_%1SUPPLYTRUCKS", sideJoinedText])) then {
-						hintSilent parseText "Supply trucks can be used to boost the supply income of your team. <br/> <br/>You can collect extra supply by driving to friendly town center (next to main depot of town), getting out of your supply truck, aiming at it and using action menu (mouse scroll) -> LOAD SUPPLIES... Then just drive next to friendly Command Center (marked with C) on map. <br/> <br/> Note that you need to have selected Support slot/class in server lobby. <br/><br/>Support class players can also construct FOBs with supply truck.";
+						hintSilent parseText (localize "STR_WF_Loc_SupplyTruckHelp");
 					};
 					
 					_artyClassnames = missionNamespace getVariable Format ['WFBE_%1_ARTILLERY_CLASSNAMES', sideJoinedText];
@@ -486,7 +486,7 @@ while {alive player && dialog} do {
 					_isNotArtillery = [_varPosInNestedArray, -1] call BIS_fnc_areEqual;
 					
 					if (!(_isNotArtillery)) then {
-						hintSilent parseText "Artillery units can be used by placing AI in artillery unit's gunner seat. <br/> <br/>For your convenience, there will be an AI in gunner seat in vehicles that you buy, unless you change the default selections. <br/> <br/>You can call an artillery strike via >> WF menu -> Tactical Center. <br/> <br/>You need to select the correct artillery type, set target radius, set the arty strike center point (within allowed range) and finally, call the arty strike. <br/><br/>Note that there are static arty units as well. You can build them with repair truck or as the commander of your side."
+						hintSilent parseText (localize "STR_WF_Loc_ArtilleryHelp")
 					};
 
 				} else {

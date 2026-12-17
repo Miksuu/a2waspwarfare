@@ -1,1 +1,1 @@
-hintSilent parseText format ["Available Items : " +"<t color='#00FF00'>"+" %1"+"</t>", _this];
+hintSilent parseText format [(localize "STR_WF_Loc_AvailableItems") +"<t color='#00FF00'>"+" %1"+"</t>", _this];

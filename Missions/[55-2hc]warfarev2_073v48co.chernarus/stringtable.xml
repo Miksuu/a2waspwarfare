@@ -8316,35 +8316,35 @@
         <Russian>[$] Медик</Russian>
         <Italian>[$] Medico</Italian>
 	</Key>	
-	 </Key><Key ID="STR_WF_ALL_TAI3">
+	 <Key ID="STR_WF_ALL_TAI3">
         <English>[$] AT Rifleman</English>
         <French>[$] anti réservoir Fusilier</French>
         <German>[$] AT Schütze</German>
         <Russian>[$] анти бак стрелок</Russian>
         <Italian>[$] anti cisterna Fuciliere</Italian>
 	 </Key>
-	 </Key><Key ID="STR_WF_ALL_TAI4">
+	 <Key ID="STR_WF_ALL_TAI4">
         <English>[$] Machine Gunner</English>
         <French>[$] Machine Canonnier</French>
         <German>[$] Maschinengewehrschütze</German>
         <Russian>[$] Машина наводчик</Russian>
         <Italian>[$] Macchina Artigliere</Italian>
 	 </Key>
-	 </Key><Key ID="STR_WF_ALL_TAI5">
+	 <Key ID="STR_WF_ALL_TAI5">
         <English>[$] Automatic Rifleman</English>
         <French>[$] Automatique Fusilier</French>
         <German>[$] Automatik Schütze</German>
         <Russian>[$] Автоматический стрелок</Russian>
         <Italian>[$] Automatico Fuciliere</Italian>
 	 </Key>
-	 </Key><Key ID="STR_WF_ALL_TAI6">
+	 <Key ID="STR_WF_ALL_TAI6">
         <English>[$] AT Specialist</English>
         <French>[$] anti réservoir Spécialiste</French>
         <German>[$] AT Spezialist</German>
         <Russian>[$] анти бак Специалист</Russian>
         <Italian>[$] anti cisterna Specialista</Italian>
 	 </Key>
-	 </Key><Key ID="STR_WF_ALL_TAI7">
+	 <Key ID="STR_WF_ALL_TAI7">
         <English>[$] AA Specialist</English>
        <French>[$] anti Air Spécialiste</French>
         <German>[$] AA Spezialist</German>
@@ -9506,6 +9506,2123 @@
       <Italian>Auto-flip: %1 e stato raddrizzato automaticamente.</Italian>
     </Key>
 
+    <Key ID="STR_WF_Loc_UpgradeMenu">
+        <English>Upgrade Menu :</English>
+        <French>Menu des améliorations :</French>
+        <German>Aufrüstungsmenü:</German>
+        <Italian>Menu potenziamenti:</Italian>
+        <Russian>Меню улучшений:</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Upgrade">
+        <English>Upgrade</English>
+        <French>Améliorer</French>
+        <German>Aufrüsten</German>
+        <Italian>Potenzia</Italian>
+        <Russian>Улучшить</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GearMenu">
+        <English>Gear Purchase Menu :</English>
+        <French>Menu d&apos;achat d&apos;équipement :</French>
+        <German>Ausrüstungsmenü:</German>
+        <Italian>Menu acquisto equipaggiamento:</Italian>
+        <Russian>Меню покупки снаряжения:</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_View">
+        <English>View:</English>
+        <French>Vue :</French>
+        <German>Ansicht:</German>
+        <Italian>Vista:</Italian>
+        <Russian>Вид:</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Target">
+        <English>Target:</English>
+        <French>Cible :</French>
+        <German>Ziel:</German>
+        <Italian>Bersaglio:</Italian>
+        <Russian>Цель:</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Buy">
+        <English>Buy</English>
+        <French>Acheter</French>
+        <German>Kaufen</German>
+        <Italian>Acquista</Italian>
+        <Russian>Купить</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_CreateTemplate">
+        <English>Create Template</English>
+        <French>Créer un modèle</French>
+        <German>Vorlage erstellen</German>
+        <Italian>Crea modello</Italian>
+        <Russian>Создать шаблон</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DeleteTemplate">
+        <English>Delete Template</English>
+        <French>Supprimer le modèle</French>
+        <German>Vorlage löschen</German>
+        <Italian>Elimina modello</Italian>
+        <Russian>Удалить шаблон</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Reload">
+        <English>Reload</English>
+        <French>Recharger</French>
+        <German>Neu laden</German>
+        <Italian>Ricarica</Italian>
+        <Russian>Перезагрузить</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Clear">
+        <English>Clear</English>
+        <French>Effacer</French>
+        <German>Leeren</German>
+        <Italian>Svuota</Italian>
+        <Russian>Очистить</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HudToggle">
+        <English>ALL SCREEN HUD On/Off</English>
+        <French>Afficher ou masquer tout le HUD</French>
+        <German>Gesamtes HUD ein/aus</German>
+        <Italian>Mostra o nascondi tutto l&apos;HUD</Italian>
+        <Russian>Включить или выключить весь интерфейс</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FpsToggle">
+        <English>FPS HUD On/Off</English>
+        <French>Afficher ou masquer les FPS</French>
+        <German>FPS-Anzeige ein/aus</German>
+        <Italian>Mostra o nascondi gli FPS</Italian>
+        <Russian>Включить или выключить счётчик FPS</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_TransferAdvanced">
+        <English>Transfer (Adv)</English>
+        <French>Transfert (avancé)</French>
+        <German>Transfer (erweitert)</German>
+        <Italian>Trasferimento (avanzato)</Italian>
+        <Russian>Передача (расширенная)</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Ammo">
+        <English>Ammo:</English>
+        <French>Munitions :</French>
+        <German>Munition:</German>
+        <Italian>Munizioni:</Italian>
+        <Russian>Боеприпасы:</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_RearmAll">
+        <English>Rearm All</English>
+        <French>Ravitailler tous en munitions</French>
+        <German>Alle aufmunitionieren</German>
+        <Italian>Rifornisci tutti di munizioni</Italian>
+        <Russian>Пополнить боезапас всем</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_RepairAll">
+        <English>Repair All</English>
+        <French>Réparer tout</French>
+        <German>Alle reparieren</German>
+        <Italian>Ripara tutti</Italian>
+        <Russian>Отремонтировать всё</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HealAll">
+        <English>Heal All</English>
+        <French>Soigner tous</French>
+        <German>Alle heilen</German>
+        <Italian>Cura tutti</Italian>
+        <Russian>Вылечить всех</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_EconomyWorkers">
+        <English>Economy Workers</English>
+        <French>Travailleurs de l&apos;économie</French>
+        <German>Wirtschaftsarbeiter</German>
+        <Italian>Lavoratori dell&apos;economia</Italian>
+        <Russian>Работники экономики</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_InformationPanel">
+        <English>Warfare Information Panel</English>
+        <French>Panneau d&apos;information Warfare</French>
+        <German>Warfare-Informationsfenster</German>
+        <Italian>Pannello informativo Warfare</Italian>
+        <Russian>Информационная панель Warfare</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AntiStack">
+        <English>AntiStack</English>
+        <French>Équilibrage des équipes</French>
+        <German>Teamausgleich</German>
+        <Italian>Bilanciamento delle squadre</Italian>
+        <Russian>Баланс команд</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_PerformanceAudit">
+        <English>Performance audit</English>
+        <French>Analyse des performances</French>
+        <German>Leistungsanalyse</German>
+        <Italian>Analisi delle prestazioni</Italian>
+        <Russian>Анализ производительности</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_West">
+        <English>West</English>
+        <French>Ouest</French>
+        <German>Westen</German>
+        <Italian>Ovest</Italian>
+        <Russian>Запад</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_East">
+        <English>East</English>
+        <French>Est</French>
+        <German>Osten</German>
+        <Italian>Est</Italian>
+        <Russian>Восток</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Resistance">
+        <English>Resistance</English>
+        <French>Résistance</French>
+        <German>Widerstand</German>
+        <Italian>Resistenza</Italian>
+        <Russian>Сопротивление</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_WestEast">
+        <English>West + East</English>
+        <French>Ouest + Est</French>
+        <German>Westen + Osten</German>
+        <Italian>Ovest + Est</Italian>
+        <Russian>Запад + Восток</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_WestResistance">
+        <English>West + Resistance</English>
+        <French>Ouest + Résistance</French>
+        <German>Westen + Widerstand</German>
+        <Italian>Ovest + Resistenza</Italian>
+        <Russian>Запад + Сопротивление</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_EastResistance">
+        <English>East + Resistance</English>
+        <French>Est + Résistance</French>
+        <German>Osten + Widerstand</German>
+        <Italian>Est + Resistenza</Italian>
+        <Russian>Восток + Сопротивление</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_All">
+        <English>All</English>
+        <French>Tous</French>
+        <German>Alle</German>
+        <Italian>Tutti</Italian>
+        <Russian>Все</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_LobbyEngineer">
+        <English>Engineer (Repair, Salvage, Camps restore)</English>
+        <French>Ingénieur (réparation, récupération, restauration des camps)</French>
+        <German>Pionier (reparieren, bergen, Lager wiederherstellen)</German>
+        <Italian>Genio (riparazione, recupero, ripristino degli accampamenti)</Italian>
+        <Russian>Инженер (ремонт, утилизация, восстановление лагерей)</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_LobbyHeadless">
+        <English>Headless Client</English>
+        <French>Client sans interface</French>
+        <German>Headless-Client</German>
+        <Italian>Client senza interfaccia</Italian>
+        <Russian>Клиент без интерфейса</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_LobbyMedic">
+        <English>Medic (Fast heal, Camps restore)</English>
+        <French>Infirmier (soins rapides, restauration des camps)</French>
+        <German>Sanitäter (schnell heilen, Lager wiederherstellen)</German>
+        <Italian>Medico (cure rapide, ripristino degli accampamenti)</Italian>
+        <Russian>Медик (быстрое лечение, восстановление лагерей)</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_LobbySniper">
+        <English>Sniper (Spot marks on map, Lockpick, Camps restore)</English>
+        <French>Tireur d&apos;élite (signalement sur la carte, crochetage, restauration des camps)</French>
+        <German>Scharfschütze (Sichtungen auf der Karte markieren, Schlösser knacken, Lager wiederherstellen)</German>
+        <Italian>Cecchino (segnalazioni sulla mappa, scasso, ripristino degli accampamenti)</Italian>
+        <Russian>Снайпер (отметки на карте, взлом замков, восстановление лагерей)</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_LobbySoldier">
+        <English>Soldier (Double team size, Camps restore)</English>
+        <French>Soldat (effectif doublé, restauration des camps)</French>
+        <German>Soldat (doppelte Truppgröße, Lager wiederherstellen)</German>
+        <Italian>Soldato (squadra doppia, ripristino degli accampamenti)</Italian>
+        <Russian>Солдат (двойной размер отряда, восстановление лагерей)</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_LobbySupport">
+        <English>Support (Supply run, Build FOB)</English>
+        <French>Soutien (ravitaillement, construction de FOB)</French>
+        <German>Unterstützung (Nachschubfahrten, FOB bauen)</German>
+        <Italian>Supporto (rifornimenti, costruzione di FOB)</Italian>
+        <Russian>Поддержка (доставка припасов, строительство передовой базы)</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DeadSpawnWarning">
+        <English>DEADSPAWNS, DO NOT ENTER!!!</English>
+        <French>ZONE MORTELLE, N&apos;ENTREZ PAS !</French>
+        <German>TÖDLICHER BEREICH, NICHT BETRETEN!</German>
+        <Italian>ZONA LETALE, NON ENTRARE!</Italian>
+        <Russian>ОПАСНАЯ ЗОНА, НЕ ВХОДИТЬ!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HqRepeatRepair">
+        <English>HQ cannot be repaired using cash twice!</English>
+        <French>Vous ne pouvez pas payer deux fois pour réparer le QG !</French>
+        <German>Die HQ-Reparatur kann nur einmal mit Geld bezahlt werden!</German>
+        <Italian>Non puoi pagare due volte per riparare il QG!</Italian>
+        <Russian>Штаб нельзя дважды отремонтировать за деньги!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_TownSupplyMinimum">
+        <English>ALL TOWNS&apos; SV ARE SET TO MINIMUM ...</English>
+        <French>La valeur de ravitaillement de toutes les villes est au minimum…</French>
+        <German>Der Nachschubwert aller Städte wurde auf das Minimum gesetzt …</German>
+        <Italian>Il valore dei rifornimenti di tutte le città è stato ridotto al minimo…</Italian>
+        <Russian>Ценность снабжения всех городов снижена до минимума…</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_NewHqDelivered">
+        <English>New HQ has been parachuted over your location !</English>
+        <French>Un nouveau QG a été parachuté à votre position !</French>
+        <German>Ein neues HQ wurde über deiner Position abgeworfen!</German>
+        <Italian>Un nuovo QG è stato paracadutato sulla tua posizione!</Italian>
+        <Russian>Новый штаб сброшен на парашюте к вашей позиции!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_TargetDead">
+        <English>the target is dead, refreshing</English>
+        <French>La cible est morte. Actualisation…</French>
+        <German>Das Ziel ist tot. Ansicht wird aktualisiert …</German>
+        <Italian>Il bersaglio è morto. Aggiornamento…</Italian>
+        <Russian>Цель погибла. Обновление…</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BackpackUnavailable">
+        <English>The target cannot carry a backpack!</English>
+        <French>La cible ne peut pas porter de sac à dos !</French>
+        <German>Das Ziel kann keinen Rucksack tragen!</German>
+        <Italian>Il bersaglio non può portare uno zaino!</Italian>
+        <Russian>Цель не может носить рюкзак!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_TemplateTabOnly">
+        <English>A template may only be removed from the template tab in the gear view.</English>
+        <French>Un modèle se supprime depuis l&apos;onglet Modèles de la vue Équipement.</French>
+        <German>Vorlagen können im Ausrüstungsmenü nur im Vorlagenreiter gelöscht werden.</German>
+        <Italian>Puoi eliminare un modello dalla scheda Modelli nella schermata dell&apos;equipaggiamento.</Italian>
+        <Russian>Шаблон можно удалить только на вкладке шаблонов в меню снаряжения.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_MinesInBase">
+        <English>Minefields are not allowed at base!</English>
+        <French>Les champs de mines sont interdits dans la base !</French>
+        <German>Minenfelder sind in der Basis verboten!</German>
+        <Italian>I campi minati sono vietati nella base!</Italian>
+        <Russian>На базе запрещено устанавливать минные поля!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_EnemyHqAirlift">
+        <English>You can&apos;t airlift ennemy HQ wreck because someone thought it was a bit too much</English>
+        <French>Vous ne pouvez pas hélitreuiller l&apos;épave du QG ennemi.</French>
+        <German>Das Wrack des feindlichen HQ kann nicht als Außenlast transportiert werden.</German>
+        <Italian>Non puoi trasportare in elicottero il relitto del QG nemico.</Italian>
+        <Russian>Обломки вражеского штаба нельзя перевозить на внешней подвеске.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GpsZoomOut">
+        <English>zoom OUT</English>
+        <French>Zoom arrière</French>
+        <German>Herauszoomen</German>
+        <Italian>Riduci zoom</Italian>
+        <Russian>Уменьшение масштаба</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GpsZoomIn">
+        <English>zoom IN</English>
+        <French>Zoom avant</French>
+        <German>Hineinzoomen</German>
+        <Italian>Aumenta zoom</Italian>
+        <Russian>Увеличение масштаба</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GpsZoomMax">
+        <English>GPS Zoom: \n MAX Value</English>
+        <French>Zoom GPS : maximum</French>
+        <German>GPS-Zoom: Höchstwert</German>
+        <Italian>Zoom GPS: massimo</Italian>
+        <Russian>Масштаб GPS: максимум</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GpsZoomMin">
+        <English>GPS Zoom: \n MIN Value</English>
+        <French>Zoom GPS : minimum</French>
+        <German>GPS-Zoom: Mindestwert</German>
+        <Italian>Zoom GPS: minimo</Italian>
+        <Russian>Масштаб GPS: минимум</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBuildOnFoot">
+        <English>You must be on foot to construct a FOB.</English>
+        <French>Vous devez être à pied pour construire une FOB.</French>
+        <German>Du musst zu Fuß sein, um eine FOB zu bauen.</German>
+        <Italian>Devi essere a piedi per costruire una FOB.</Italian>
+        <Russian>Чтобы построить передовую базу, выйдите из транспорта.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobTruckNeeded">
+        <English>You need a supply truck within 25m to construct a FOB.</English>
+        <French>Un camion de ravitaillement doit se trouver à moins de 25 m pour construire une FOB.</French>
+        <German>Für den Bau einer FOB muss ein Nachschub-Lkw im Umkreis von 25 m stehen.</German>
+        <Italian>Per costruire una FOB serve un camion di rifornimento entro 25 m.</Italian>
+        <Russian>Для постройки передовой базы нужен грузовик снабжения в пределах 25 м.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobWater">
+        <English>You can&apos;t construct a FOB on water.</English>
+        <French>Vous ne pouvez pas construire de FOB sur l&apos;eau.</French>
+        <German>Eine FOB kann nicht auf Wasser gebaut werden.</German>
+        <Italian>Non puoi costruire una FOB sull&apos;acqua.</Italian>
+        <Russian>Передовую базу нельзя построить на воде.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobFlatGround">
+        <English>Not enough flat and empty ground 15m in front of you to construct a FOB.</English>
+        <French>Il faut davantage de terrain plat et dégagé à 15 m devant vous pour construire une FOB.</French>
+        <German>15 m vor dir ist nicht genug ebener, freier Platz für eine FOB.</German>
+        <Italian>A 15 m davanti a te non c&apos;è abbastanza terreno piano e libero per una FOB.</Italian>
+        <Russian>В 15 м перед вами недостаточно ровного свободного места для постройки базы.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBuilding">
+        <English>Constructing FOB...</English>
+        <French>Construction de la FOB…</French>
+        <German>FOB wird gebaut …</German>
+        <Italian>Costruzione della FOB…</Italian>
+        <Russian>Строительство передовой базы…</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobDismantleOnFoot">
+        <English>You must be on foot to dismantle a FOB.</English>
+        <French>Vous devez être à pied pour démanteler une FOB.</French>
+        <German>Du musst zu Fuß sein, um eine FOB abzubauen.</German>
+        <Italian>Devi essere a piedi per smantellare una FOB.</Italian>
+        <Russian>Чтобы разобрать передовую базу, выйдите из транспорта.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_EngineerAircraft">
+        <English>Engineers can&apos;t repair aerial vehicles on their own!</English>
+        <French>Les ingénieurs ne peuvent pas réparer seuls les aéronefs !</French>
+        <German>Pioniere können Luftfahrzeuge nicht allein reparieren!</German>
+        <Italian>I genieri non possono riparare da soli i velivoli!</Italian>
+        <Russian>Инженеры не могут самостоятельно ремонтировать авиацию!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobTruckEmpty">
+        <English>The supply truck is empty. Load supplies in a friendly town first.</English>
+        <French>Le camion est vide. Chargez du ravitaillement dans une ville alliée.</French>
+        <German>Der Nachschub-Lkw ist leer. Lade zuerst Nachschub in einer verbündeten Stadt.</German>
+        <Italian>Il camion è vuoto. Carica prima i rifornimenti in una città alleata.</Italian>
+        <Russian>Грузовик пуст. Загрузите припасы в дружественном городе.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_RearmAircraftTown">
+        <English>You can&apos;t rearm air in town</English>
+        <French>Vous ne pouvez pas réarmer les aéronefs en ville.</French>
+        <German>Luftfahrzeuge können in Städten nicht aufmunitioniert werden.</German>
+        <Italian>Non puoi rifornire di munizioni i velivoli in città.</Italian>
+        <Russian>В городе нельзя пополнить боезапас авиации.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_ExitStealth">
+        <English>Quit the stealth mode !</English>
+        <French>Quittez le mode furtif !</French>
+        <German>Verlasse den Tarnmodus!</German>
+        <Italian>Esci dalla modalità furtiva!</Italian>
+        <Russian>Выйдите из режима скрытности!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_ArtilleryRunning">
+        <English>ARTILLERY MISSION RUNNING</English>
+        <French>MISSION D&apos;ARTILLERIE EN COURS</French>
+        <German>ARTILLERIEEINSATZ LÄUFT</German>
+        <Italian>MISSIONE DI ARTIGLIERIA IN CORSO</Italian>
+        <Russian>АРТИЛЛЕРИЙСКАЯ ЗАДАЧА ВЫПОЛНЯЕТСЯ</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_IncomingMissile">
+        <English>INCOMING MISSILE!</English>
+        <French>MISSILE EN APPROCHE !</French>
+        <German>RAKETE IM ANFLUG!</German>
+        <Italian>MISSILE IN ARRIVO!</Italian>
+        <Russian>ПРИБЛИЖАЕТСЯ РАКЕТА!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_ViewDistanceOff">
+        <English>Automatic view distance is now OFF</English>
+        <French>La distance de vue automatique est désactivée.</French>
+        <German>Automatische Sichtweite ist ausgeschaltet.</German>
+        <Italian>Distanza visiva automatica disattivata.</Italian>
+        <Russian>Автоматическая дальность обзора выключена.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_ViewDistanceOn">
+        <English>Automatic view distance is now ON</English>
+        <French>La distance de vue automatique est activée.</French>
+        <German>Automatische Sichtweite ist eingeschaltet.</German>
+        <Italian>Distanza visiva automatica attivata.</Italian>
+        <Russian>Автоматическая дальность обзора включена.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FpsTarget">
+        <English>Target FPS has been set to be min. %1 max %2</English>
+        <French>Objectif d&apos;IPS : de %1 à %2.</French>
+        <German>FPS-Ziel: mindestens %1, höchstens %2.</German>
+        <Italian>FPS obiettivo: minimo %1, massimo %2.</Italian>
+        <Russian>Целевой FPS: минимум %1, максимум %2.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_ViewDistanceSetting">
+        <English>Setting view distance to: %1</English>
+        <French>Réglage de la distance de vue sur %1.</French>
+        <German>Sichtweite wird auf %1 eingestellt.</German>
+        <Italian>Impostazione della distanza visiva su %1.</Italian>
+        <Russian>Установка дальности обзора: %1.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_ViewDistanceSet">
+        <English>Set the view distance to: %1</English>
+        <French>Distance de vue réglée sur %1.</French>
+        <German>Sichtweite auf %1 eingestellt.</German>
+        <Italian>Distanza visiva impostata su %1.</Italian>
+        <Russian>Дальность обзора установлена: %1.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AfkMinutes">
+        <English>You are AFK. If you don&apos;t move you will be kicked in %1 minutes.</English>
+        <French>Vous êtes inactif. Bougez, sinon vous serez expulsé dans %1 min.</French>
+        <German>Du bist inaktiv. Bewege dich, sonst wirst du in %1 Min. entfernt.</German>
+        <Italian>Sei inattivo. Se non ti muovi, verrai espulso tra %1 min.</Italian>
+        <Russian>Вы неактивны. Если не начнёте двигаться, вас отключат через %1 мин.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AfkSeconds">
+        <English>You are AFK. If you don&apos;t move you will be kicked in %1 seconds.</English>
+        <French>Vous êtes inactif. Bougez, sinon vous serez expulsé dans %1 s.</French>
+        <German>Du bist inaktiv. Bewege dich, sonst wirst du in %1 Sek. entfernt.</German>
+        <Italian>Sei inattivo. Se non ti muovi, verrai espulso tra %1 s.</Italian>
+        <Russian>Вы неактивны. Если не начнёте двигаться, вас отключат через %1 с.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AfkMapOrMove">
+        <English>If you don&apos;t move or open map in %1 minutes, you will be kicked for being AFK.</English>
+        <French>Bougez ou ouvrez la carte dans les %1 prochaines minutes pour éviter une expulsion pour inactivité.</French>
+        <German>Bewege dich oder öffne die Karte innerhalb von %1 Min., sonst wirst du wegen Inaktivität entfernt.</German>
+        <Italian>Muoviti o apri la mappa entro %1 min. per evitare l&apos;espulsione per inattività.</Italian>
+        <Russian>Если за %1 мин. вы не начнёте двигаться и не откроете карту, вас отключат за бездействие.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AutoWaypointOff">
+        <English>Auto send spawned units to current waypoint is now OFF</English>
+        <French>Envoi automatique des nouvelles unités au point de passage désactivé.</French>
+        <German>Neue Einheiten werden nicht mehr automatisch zum aktuellen Wegpunkt geschickt.</German>
+        <Italian>Invio automatico delle nuove unità al punto di passaggio disattivato.</Italian>
+        <Russian>Автоматическая отправка новых бойцов к текущей точке маршрута выключена.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AutoWaypointOn">
+        <English>Auto send spawned units to current waypoint is now ON</English>
+        <French>Envoi automatique des nouvelles unités au point de passage activé.</French>
+        <German>Neue Einheiten werden automatisch zum aktuellen Wegpunkt geschickt.</German>
+        <Italian>Invio automatico delle nuove unità al punto di passaggio attivato.</Italian>
+        <Russian>Автоматическая отправка новых бойцов к текущей точке маршрута включена.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AiDiagLeader">
+        <English>AI diagnostic is available only to the group leader.</English>
+        <French>Le diagnostic de l&apos;IA est réservé au chef de groupe.</French>
+        <German>Die KI-Diagnose steht nur dem Gruppenführer zur Verfügung.</German>
+        <Italian>La diagnostica IA è riservata al capogruppo.</Italian>
+        <Russian>Диагностика ИИ доступна только командиру группы.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AiDiagEmpty">
+        <English>No AI units to diagnose.</English>
+        <French>Aucune unité IA à diagnostiquer.</French>
+        <German>Keine KI-Einheiten für die Diagnose vorhanden.</German>
+        <Italian>Nessuna unità IA da diagnosticare.</Italian>
+        <Russian>Нет бойцов ИИ для диагностики.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AiDiagReport">
+        <English>AI diagnostic written to RPT for %1 units.</English>
+        <French>Diagnostic de %1 unités IA consigné dans le RPT.</French>
+        <German>KI-Diagnose für %1 Einheiten in die RPT geschrieben.</German>
+        <Italian>Diagnostica IA di %1 unità salvata nel registro RPT.</Italian>
+        <Russian>Диагностика ИИ для %1 бойцов записана в RPT.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AiRecoverLeader">
+        <English>AI recovery is available only to the group leader.</English>
+        <French>Le déblocage de l&apos;IA est réservé au chef de groupe.</French>
+        <German>Nur der Gruppenführer kann feststeckende KI-Einheiten befreien.</German>
+        <Italian>Solo il capogruppo può sbloccare le unità IA.</Italian>
+        <Russian>Восстановление ИИ доступно только командиру группы.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AiRecoverCooldown">
+        <English>AI recovery is cooling down.</English>
+        <French>Patientez avant de relancer le déblocage de l&apos;IA.</French>
+        <German>Warte, bevor du die KI-Befreiung erneut auslöst.</German>
+        <Italian>Attendi prima di sbloccare di nuovo le unità IA.</Italian>
+        <Russian>Подождите перед повторным восстановлением ИИ.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AiRecoverEmpty">
+        <English>No AI units to recover.</English>
+        <French>Aucune unité IA à débloquer.</French>
+        <German>Keine KI-Einheiten zum Befreien vorhanden.</German>
+        <Italian>Nessuna unità IA da sbloccare.</Italian>
+        <Russian>Нет бойцов ИИ для восстановления.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AiRecoverChecked">
+        <English>AI movement recovery checked %1 units.</English>
+        <French>Le déblocage des déplacements a vérifié %1 unités IA.</French>
+        <German>Die KI-Bewegungswiederherstellung hat %1 Einheiten überprüft.</German>
+        <Italian>Il ripristino dei movimenti ha controllato %1 unità IA.</Italian>
+        <Russian>Проверено движение у %1 бойцов ИИ.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AutoWall">
+        <English>Auto Wall Construction is: %1</English>
+        <French>Construction automatique des murs : %1</French>
+        <German>Automatischer Mauerbau: %1</German>
+        <Italian>Costruzione automatica delle mura: %1</Italian>
+        <Russian>Автоматическое строительство стен: %1</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_SupplyAim">
+        <English>Aim at the supply truck you want to load from within 50 meters.</English>
+        <French>Visez le camion à charger à moins de 50 m.</French>
+        <German>Visiere den zu beladenden Nachschub-Lkw aus höchstens 50 m Entfernung an.</German>
+        <Italian>Mira al camion da caricare da una distanza massima di 50 m.</Italian>
+        <Russian>Наведитесь на грузовик снабжения, который хотите загрузить, с расстояния до 50 м.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobUnloadRange">
+        <English>The supply truck must be within %1m of a friendly FOB.</English>
+        <French>Le camion doit être à moins de %1 m d&apos;une FOB alliée.</French>
+        <German>Der Nachschub-Lkw muss im Umkreis von %1 m einer verbündeten FOB stehen.</German>
+        <Italian>Il camion deve trovarsi entro %1 m da una FOB alleata.</Italian>
+        <Russian>Грузовик снабжения должен быть в пределах %1 м от дружественной передовой базы.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobDismantleRange">
+        <English>You must be within %1m of a friendly FOB to dismantle it.</English>
+        <French>Vous devez être à moins de %1 m d&apos;une FOB alliée pour la démanteler.</French>
+        <German>Zum Abbau musst du höchstens %1 m von einer verbündeten FOB entfernt sein.</German>
+        <Italian>Per smantellare una FOB alleata devi trovarti entro %1 m.</Italian>
+        <Russian>Чтобы разобрать дружественную передовую базу, подойдите к ней на %1 м.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobDismantling">
+        <English>Dismantling FOB... %1s left.</English>
+        <French>Démantèlement de la FOB… Il reste %1 s.</French>
+        <German>FOB wird abgebaut … Noch %1 Sek.</German>
+        <Italian>Smantellamento della FOB… Mancano %1 s.</Italian>
+        <Russian>Разборка передовой базы… Осталось %1 с.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobSideLimit">
+        <English>Your side already has the maximum of %1 FOBs.</English>
+        <French>Votre camp a déjà atteint la limite de %1 FOB.</French>
+        <German>Deine Seite hat bereits das Limit von %1 FOBs erreicht.</German>
+        <Italian>La tua fazione ha già raggiunto il limite di %1 FOB.</Italian>
+        <Russian>Ваша сторона уже достигла лимита в %1 передовых баз.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_ServiceNoUnits">
+        <English>No units eligible for %1 all.</English>
+        <French>Aucune unité ne peut recevoir ce service de groupe (%1).</French>
+        <German>Keine Einheit kann diesen Sammeldienst nutzen (%1).</German>
+        <Italian>Nessuna unità può ricevere questo servizio di gruppo (%1).</Italian>
+        <Russian>Ни одному бойцу нельзя оказать групповую услугу (%1).</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_ServiceNoFunds">
+        <English>Not enough funds for %1 all: $%2 needed.</English>
+        <French>Fonds insuffisants pour le service de groupe (%1). Il manque $%2.</French>
+        <German>Zu wenig Geld für den Sammeldienst (%1). Es fehlen $%2.</German>
+        <Italian>Fondi insufficienti per il servizio di gruppo (%1). Mancano $%2.</Italian>
+        <Russian>Недостаточно денег для групповой услуги (%1). Не хватает $%2.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_ServiceQueued">
+        <English>%1 all queued: %2 units for $%3.</English>
+        <French>Service de groupe (%1) en attente : %2 unités pour $%3.</French>
+        <German>Sammeldienst (%1) vorgemerkt: %2 Einheiten für $%3.</German>
+        <Italian>Servizio di gruppo (%1) in coda: %2 unità per $%3.</Italian>
+        <Russian>Групповая услуга (%1) в очереди: %2 бойцов за $%3.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobDestroyedByYou">
+        <English>You destroyed the enemy FOB near %1 and have been rewarded with $%2.</English>
+        <French>Vous avez détruit la FOB ennemie près de %1 et reçu $%2.</French>
+        <German>Du hast die feindliche FOB bei %1 zerstört und $%2 erhalten.</German>
+        <Italian>Hai distrutto la FOB nemica vicino a %1 e hai ricevuto $%2.</Italian>
+        <Russian>Вы уничтожили вражескую передовую базу у %1 и получили $%2.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobDestroyedByPlayer">
+        <English>%1 destroyed the enemy FOB near %2 and has been rewarded with $%3.</English>
+        <French>%1 a détruit la FOB ennemie près de %2 et a reçu $%3.</French>
+        <German>%1 hat die feindliche FOB bei %2 zerstört und $%3 erhalten.</German>
+        <Italian>%1 ha distrutto la FOB nemica vicino a %2 e ha ricevuto $%3.</Italian>
+        <Russian>%1 уничтожил вражескую передовую базу у %2 и получил $%3.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_SupplyComplete">
+        <English>You have successfully completed a supply mission and earned $%1 as a reward.</English>
+        <French>Vous avez terminé une mission de ravitaillement et reçu $%1.</French>
+        <German>Du hast eine Nachschubmission abgeschlossen und $%1 erhalten.</German>
+        <Italian>Hai completato una missione di rifornimento e hai ricevuto $%1.</Italian>
+        <Russian>Вы выполнили задание по снабжению и получили $%1.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DisbandRange">
+        <English>Disband: click closer to AI %1m/%2m.</English>
+        <French>Dissolution : cliquez plus près de l&apos;IA (%1 m/%2 m).</French>
+        <German>Auflösen: Klicke näher an die KI-Einheit (%1 m/%2 m).</German>
+        <Italian>Congedo: fai clic più vicino all&apos;unità IA (%1 m/%2 m).</Italian>
+        <Russian>Роспуск: щёлкните ближе к бойцу ИИ (%1 м/%2 м).</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Disbanded">
+        <English>Disbanded AI %1.</English>
+        <French>Unité IA %1 dissoute.</French>
+        <German>KI-Einheit %1 aufgelöst.</German>
+        <Italian>Unità IA %1 congedata.</Italian>
+        <Russian>Боец ИИ %1 распущен.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_StealthOn">
+        <English>STEALTH ON</English>
+        <French>ACTIVER LA FURTIVITÉ</French>
+        <German>TARNMODUS EIN</German>
+        <Italian>ATTIVA FURTIVITÀ</Italian>
+        <Russian>ВКЛЮЧИТЬ СКРЫТНОСТЬ</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_StealthOff">
+        <English>STEALTH OFF</English>
+        <French>DÉSACTIVER LA FURTIVITÉ</French>
+        <German>TARNMODUS AUS</German>
+        <Italian>DISATTIVA FURTIVITÀ</Italian>
+        <Russian>ВЫКЛЮЧИТЬ СКРЫТНОСТЬ</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_RecoverHq">
+        <English>RECOVER HQ</English>
+        <French>RÉCUPÉRER LE QG</French>
+        <German>HQ BERGEN</German>
+        <Italian>RECUPERA QG</Italian>
+        <Russian>ВОССТАНОВИТЬ ШТАБ</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBudgetSuffix">
+        <English>from the FOB budget</English>
+        <French>sur le budget de la FOB</French>
+        <German>aus dem FOB-Budget</German>
+        <Italian>dal bilancio della FOB</Italian>
+        <Russian>из бюджета передовой базы</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobRequestTimeout">
+        <English>The server did not answer the FOB request, please try again.</English>
+        <French>Le serveur n&apos;a pas répondu à la demande de FOB. Réessayez.</French>
+        <German>Der Server hat die FOB-Anfrage nicht beantwortet. Versuche es erneut.</German>
+        <Italian>Il server non ha risposto alla richiesta relativa alla FOB. Riprova.</Italian>
+        <Russian>Сервер не ответил на запрос по передовой базе. Попробуйте ещё раз.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefCommanderTitle">
+        <English>Commander</English>
+        <French>Commandant</French>
+        <German>Kommandant</German>
+        <Italian>Comandante</Italian>
+        <Russian>Командир</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefTeamTitle">
+        <English>Team</English>
+        <French>Équipe</French>
+        <German>Team</German>
+        <Italian>Squadra</Italian>
+        <Russian>Команда</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefBasesTitle">
+        <English>Building Bases (As Commander)</English>
+        <French>Construire des bases (commandant)</French>
+        <German>Basen bauen (als Kommandant)</German>
+        <Italian>Costruire basi (comandante)</Italian>
+        <Russian>Строительство баз (для командира)</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefTownsTitle">
+        <English>Capturing Towns</English>
+        <French>Capturer des villes</French>
+        <German>Städte einnehmen</German>
+        <Italian>Conquistare città</Italian>
+        <Russian>Захват городов</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefGettingStartedTitle">
+        <English>Getting Started</English>
+        <French>Bien débuter</French>
+        <German>Erste Schritte</German>
+        <Italian>Primi passi</Italian>
+        <Russian>Первые шаги</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefTaskTitle">
+        <English>Your Task</English>
+        <French>Votre mission</French>
+        <German>Dein Auftrag</German>
+        <Italian>Il tuo compito</Italian>
+        <Russian>Ваша задача</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefSummaryTitle">
+        <English>Gameplay Summary</English>
+        <French>Présentation du jeu</French>
+        <German>Spielübersicht</German>
+        <Italian>Panoramica di gioco</Italian>
+        <Russian>Обзор игры</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefModsTitle">
+        <English>Mods</English>
+        <French>Mods</French>
+        <German>Mods</German>
+        <Italian>Mod</Italian>
+        <Russian>Моды</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefDiscordTitle">
+        <English>Our Discord</English>
+        <French>Notre Discord</French>
+        <German>Unser Discord</German>
+        <Italian>Il nostro Discord</Italian>
+        <Russian>Наш Discord</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefCommander">
+        <English>&lt;br/&gt;The Commander role can (and should) be controlled by player. The team&apos;s commander has access to extra resources and abilities: developing the bases, researching technology upgrades and defining the strategy of your side.</English>
+        <French>&lt;br/&gt;Un joueur peut et devrait tenir le rôle de commandant. Il dispose de ressources et de capacités supplémentaires pour développer les bases, rechercher des améliorations et définir la stratégie de son camp.</French>
+        <German>&lt;br/&gt;Ein Spieler kann und sollte das Kommando übernehmen. Der Kommandant hat zusätzliche Ressourcen und Fähigkeiten, um Basen auszubauen, Verbesserungen zu erforschen und die Strategie seiner Seite festzulegen.</German>
+        <Italian>&lt;br/&gt;Un giocatore può e dovrebbe assumere il ruolo di comandante. Il comandante ha risorse e capacità extra per sviluppare le basi, ricercare potenziamenti e definire la strategia della fazione.</Italian>
+        <Russian>&lt;br/&gt;Роль командира может и должен занять игрок. Командир получает дополнительные ресурсы и возможности для развития баз, исследования улучшений и определения стратегии своей стороны.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefTowns">
+        <English>&lt;br/&gt;You can capture towns by capturing the strongpoints around town at first, and then going to main depot of town. Captured strongpoints also serve as respawn points when you&apos;re within the town range!</English>
+        <French>&lt;br/&gt;Pour prendre une ville, capturez d&apos;abord les points fortifiés alentour, puis rejoignez le dépôt principal. Les points capturés servent aussi de points de réapparition dans le périmètre de la ville !</French>
+        <German>&lt;br/&gt;Um eine Stadt einzunehmen, erobere zuerst die Stützpunkte rund um die Stadt und gehe dann zum Hauptdepot. Eroberte Stützpunkte dienen im Stadtbereich auch als Wiedereinstiegspunkte!</German>
+        <Italian>&lt;br/&gt;Per conquistare una città, prendi prima i capisaldi circostanti e poi raggiungi il deposito principale. I capisaldi conquistati sono anche punti di rientro entro il raggio della città!</Italian>
+        <Russian>&lt;br/&gt;Чтобы захватить город, сначала возьмите опорные пункты вокруг него, затем доберитесь до главного склада. Захваченные пункты также служат местами возрождения в пределах города!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefTask">
+        <English>&lt;br/&gt;Your tasks are:&lt;br/&gt;&lt;br/&gt;1. to capture towns from local resistance and enemy team,&lt;br/&gt;&lt;br/&gt;2. to destroy enemy bases and HQ and,&lt;br/&gt;&lt;br/&gt;3. defend friendly bases and HQ.</English>
+        <French>&lt;br/&gt;Vos objectifs :&lt;br/&gt;&lt;br/&gt;1. prendre les villes à la résistance locale et à l&apos;équipe ennemie ;&lt;br/&gt;&lt;br/&gt;2. détruire les bases et les QG ennemis ;&lt;br/&gt;&lt;br/&gt;3. défendre les bases et les QG alliés.</French>
+        <German>&lt;br/&gt;Deine Ziele:&lt;br/&gt;&lt;br/&gt;1. Städte vom lokalen Widerstand und vom Gegner erobern.&lt;br/&gt;&lt;br/&gt;2. Feindliche Basen und HQs zerstören.&lt;br/&gt;&lt;br/&gt;3. Eigene Basen und HQs verteidigen.</German>
+        <Italian>&lt;br/&gt;I tuoi obiettivi:&lt;br/&gt;&lt;br/&gt;1. Conquistare le città controllate dalla resistenza locale e dalla squadra nemica.&lt;br/&gt;&lt;br/&gt;2. Distruggere le basi e i QG nemici.&lt;br/&gt;&lt;br/&gt;3. Difendere le basi e i QG alleati.</Italian>
+        <Russian>&lt;br/&gt;Ваши задачи:&lt;br/&gt;&lt;br/&gt;1. Захватывать города у местного сопротивления и противника.&lt;br/&gt;&lt;br/&gt;2. Уничтожать вражеские базы и штабы.&lt;br/&gt;&lt;br/&gt;3. Защищать дружественные базы и штабы.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefSummary">
+        <English>&lt;br/&gt;Warfare is a blend of a team-based multiplayer mission and realtime strategy, where BLUFOR and OPFOR fight for the control of the map. Both sides are lead by a commander, who influences his side&apos;s strategy. There are two kinds of resources: Supply points are used by the commander for building factories. Money is used to purchase weapons, units and vehicles.</English>
+        <French>&lt;br/&gt;Warfare mêle jeu multijoueur en équipe et stratégie en temps réel. BLUFOR et OPFOR se disputent le contrôle de la carte. Chaque camp est dirigé par un commandant. Il utilise les points de ravitaillement pour construire des usines ; l&apos;argent sert à acheter des armes, des unités et des véhicules.</French>
+        <German>&lt;br/&gt;Warfare verbindet teambasierten Mehrspieler und Echtzeitstrategie. BLUFOR und OPFOR kämpfen um die Kontrolle der Karte. Jede Seite wird von einem Kommandanten geführt. Nachschubpunkte dienen zum Bau von Fabriken, Geld zum Kauf von Waffen, Einheiten und Fahrzeugen.</German>
+        <Italian>&lt;br/&gt;Warfare unisce il multigiocatore a squadre alla strategia in tempo reale. BLUFOR e OPFOR si contendono il controllo della mappa. Ogni fazione è guidata da un comandante. I punti rifornimento servono a costruire fabbriche; il denaro serve ad acquistare armi, unità e veicoli.</Italian>
+        <Russian>&lt;br/&gt;Warfare сочетает командную сетевую игру и стратегию в реальном времени. BLUFOR и OPFOR сражаются за контроль над картой. Каждую сторону возглавляет командир. Очки снабжения используются для строительства заводов, а деньги — для покупки оружия, бойцов и техники.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefMods">
+        <English>&lt;br/&gt;We strongly suggest to download and enable the mods listed on Discord. The mods improve your experience enormously!</English>
+        <French>&lt;br/&gt;Nous vous conseillons de télécharger et d&apos;activer les mods indiqués sur Discord. Ils améliorent considérablement l&apos;expérience de jeu !</French>
+        <German>&lt;br/&gt;Wir empfehlen, die auf Discord aufgeführten Mods herunterzuladen und zu aktivieren. Sie verbessern das Spielerlebnis deutlich!</German>
+        <Italian>&lt;br/&gt;Consigliamo di scaricare e attivare i mod elencati su Discord. Migliorano notevolmente l&apos;esperienza di gioco!</Italian>
+        <Russian>&lt;br/&gt;Рекомендуем скачать и включить моды, перечисленные в Discord. Они заметно улучшают игровой процесс!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefTeam">
+        <English>&lt;br/&gt;All players can buy subordinates, equipment and vehicles from the main base as well as some vehicles from the captured town forts. You can access all available facilities through the Purchase interface from inside the main base perimeter or anywhere on the map once a Command Center has been erected. Accessible supply factories are indicated by icons on right edge of the screen. If a Barracks has been built, select the Purchase Gear button to purchase weapons and ammunition. The equipment you purchase here will also be your starting kit when you respawn. In Purchase Units button, you will find a list of unit type icons along the top. Here you can buy empty or manned units from soldiers to aircraft.</English>
+        <French>&lt;br/&gt;Tous les joueurs peuvent acheter des subordonnés, de l&apos;équipement et des véhicules à la base principale, ainsi que certains véhicules dans les forts des villes capturées. Le menu d&apos;achat est accessible dans le périmètre de la base ou partout sur la carte après la construction d&apos;un centre de commandement. Les icônes à droite indiquent les usines accessibles. Si une caserne est construite, le menu d&apos;équipement permet d&apos;acheter armes et munitions. Cet équipement vous sera rendu à votre réapparition. Dans le menu des unités, les icônes du haut permettent de choisir des soldats et des véhicules, avec ou sans équipage.</French>
+        <German>&lt;br/&gt;Alle Spieler können an der Hauptbasis Untergebene, Ausrüstung und Fahrzeuge kaufen, manche Fahrzeuge auch in eroberten Stadtforts. Das Kaufmenü ist in der Basis oder nach Bau einer Kommandozentrale auf der ganzen Karte verfügbar. Symbole rechts zeigen verfügbare Fabriken. Mit einer Kaserne kaufst du Waffen und Munition im Ausrüstungsmenü. Diese Ausrüstung steht dir auch nach dem Wiedereinstieg zur Verfügung. Über die Symbole oben im Einheitenmenü kaufst du Soldaten und Fahrzeuge bis hin zu Luftfahrzeugen, mit oder ohne Besatzung.</German>
+        <Italian>&lt;br/&gt;Tutti i giocatori possono acquistare subordinati, equipaggiamento e veicoli alla base principale e alcuni veicoli nei forti delle città conquistate. Il menu acquisti è disponibile nel perimetro della base oppure ovunque dopo la costruzione del centro di comando. Le icone a destra indicano le fabbriche disponibili. Se c&apos;è una caserma, acquista armi e munizioni dal menu dell&apos;equipaggiamento. Riceverai lo stesso equipaggiamento al rientro. Le icone in alto nel menu delle unità permettono di acquistare soldati e veicoli, con o senza equipaggio.</Italian>
+        <Russian>&lt;br/&gt;Все игроки могут покупать бойцов, снаряжение и технику на главной базе, а некоторые машины — в укреплениях захваченных городов. Меню покупок доступно на базе, а после строительства командного центра — по всей карте. Значки справа показывают доступные заводы. При наличии казармы оружие и боеприпасы покупаются в меню снаряжения. Купленное снаряжение сохраняется при возрождении. Значки вверху меню покупки бойцов позволяют выбрать пехоту и технику вплоть до авиации, с экипажем или без.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefBases">
+        <English>&lt;br/&gt;The commander builds a base. Each side starts with one Mobile Headqarters (MHQ). This is a vehicle the commander can use to build the headquarters (HQ) anywhere on the map. After the HQ is built, other buildings can be constructed. Only the commander can build factories and defenses around the base using the HQ. The HQ can also be packed up back as MHQ again and moved to another location.</English>
+        <French>&lt;br/&gt;Le commandant construit la base. Chaque camp commence avec un QG mobile (MHQ). Ce véhicule permet au commandant de déployer le QG n&apos;importe où sur la carte. Une fois le QG déployé, le commandant peut construire des usines et des défenses. Le QG peut ensuite être replié en MHQ et déplacé.</French>
+        <German>&lt;br/&gt;Der Kommandant baut die Basis. Jede Seite startet mit einem mobilen HQ (MHQ). Mit diesem Fahrzeug kann der Kommandant das HQ überall auf der Karte errichten. Danach kann er Fabriken und Verteidigungsanlagen bauen. Das HQ lässt sich wieder als MHQ zusammenpacken und verlegen.</German>
+        <Italian>&lt;br/&gt;Il comandante costruisce la base. Ogni fazione parte con un QG mobile (MHQ), che permette di schierare il QG ovunque sulla mappa. Dopo averlo schierato, il comandante può costruire fabbriche e difese. Il QG può tornare mobile ed essere spostato altrove.</Italian>
+        <Russian>&lt;br/&gt;Базу строит командир. У каждой стороны есть один мобильный штаб (MHQ), который командир может развернуть в любой точке карты. После развёртывания штаба командир может строить заводы и укрепления. Штаб можно снова свернуть и перевезти в другое место.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefGettingStarted">
+        <English>&lt;br/&gt;Most actions in the game happen via WF menu. You can open it by using your mouse scroll.&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;You need to be in range of factories in order to use them. If necessary, respawn and select a base area on map.&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;You can buy gear and AI subordinates from Barracks (B), light vehicles from Light Factory (L), tanks from heavy factory (H) and aircrafts from Air Factory (A).&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;Special vehicles are marked with colors in the Buy Units menu and a hint how and why to use the given vehicle appears when you single-click them.&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;The other base structures support the team, like: Command Center (C) that&apos;s required to do multiple things like firing arty, Anti-Air Radar (AAR) that spots enemy aircraft flying above 100 m altitude, and Service Point (S) that you can use to rearm your vehicles.</English>
+        <French>&lt;br/&gt;Le menu WF permet la plupart des actions. Ouvrez-le avec la molette de la souris.&lt;br/&gt;&lt;br/&gt;Approchez-vous des usines pour les utiliser. Si nécessaire, réapparaissez et sélectionnez une base sur la carte.&lt;br/&gt;&lt;br/&gt;La caserne (B) fournit l&apos;équipement et les subordonnés IA, l&apos;usine légère (L) les véhicules légers, l&apos;usine lourde (H) les chars et l&apos;usine aérienne (A) les aéronefs.&lt;br/&gt;&lt;br/&gt;Les véhicules spéciaux sont repérés par des couleurs dans le menu d&apos;achat des unités. Cliquez une fois pour voir leurs usages.&lt;br/&gt;&lt;br/&gt;Le centre de commandement (C) permet notamment les tirs d&apos;artillerie. Le radar antiaérien (AAR) détecte les aéronefs ennemis au-dessus de 100 m. Le point de service (S) permet de réarmer vos véhicules.</French>
+        <German>&lt;br/&gt;Die meisten Aktionen laufen über das WF-Menü. Öffne es mit dem Mausrad.&lt;br/&gt;&lt;br/&gt;Du musst in Reichweite einer Fabrik sein. Wähle beim Wiedereinstieg bei Bedarf eine Basis auf der Karte.&lt;br/&gt;&lt;br/&gt;Ausrüstung und KI-Untergebene gibt es an der Kaserne (B), leichte Fahrzeuge an der Leichtfabrik (L), Panzer an der Schwerfabrik (H) und Luftfahrzeuge an der Flugzeugfabrik (A).&lt;br/&gt;&lt;br/&gt;Spezialfahrzeuge sind im Kaufmenü farbig markiert. Ein Klick zeigt Hinweise zu ihrer Verwendung.&lt;br/&gt;&lt;br/&gt;Die Kommandozentrale (C) ermöglicht unter anderem Artilleriefeuer. Das Flugabwehrradar (AAR) erkennt Feindflugzeuge über 100 m Höhe. Am Wartungspunkt (S) kannst du Fahrzeuge aufmunitionieren.</German>
+        <Italian>&lt;br/&gt;La maggior parte delle azioni passa dal menu WF. Aprilo con la rotellina del mouse.&lt;br/&gt;&lt;br/&gt;Per usare una fabbrica devi trovarti a portata. Se necessario, rientra scegliendo una base sulla mappa.&lt;br/&gt;&lt;br/&gt;La caserma (B) offre equipaggiamento e subordinati IA, la fabbrica leggera (L) veicoli leggeri, la fabbrica pesante (H) carri armati e la fabbrica aerea (A) velivoli.&lt;br/&gt;&lt;br/&gt;I veicoli speciali sono colorati nel menu acquisti. Fai clic una volta per vedere come usarli.&lt;br/&gt;&lt;br/&gt;Il centro di comando (C) consente, tra l&apos;altro, il tiro d&apos;artiglieria. Il radar antiaereo (AAR) rileva i velivoli nemici sopra i 100 m. Il punto di servizio (S) permette di rifornire i veicoli di munizioni.</Italian>
+        <Russian>&lt;br/&gt;Большинство действий доступно через меню WF. Откройте его колёсиком мыши.&lt;br/&gt;&lt;br/&gt;Чтобы пользоваться заводом, подойдите к нему. При необходимости возродитесь, выбрав базу на карте.&lt;br/&gt;&lt;br/&gt;В казарме (B) покупают снаряжение и бойцов ИИ, на лёгком заводе (L) — лёгкую технику, на тяжёлом (H) — танки, на авиационном (A) — самолёты и вертолёты.&lt;br/&gt;&lt;br/&gt;Особая техника выделена цветом в меню покупки. Нажмите на неё один раз, чтобы увидеть подсказку.&lt;br/&gt;&lt;br/&gt;Командный центр (C) позволяет, в частности, использовать артиллерию. Радар ПВО (AAR) обнаруживает авиацию противника выше 100 м. Сервисный пункт (S) пополняет боезапас техники.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_BriefDiscord">
+        <English>&lt;br/&gt;DISCORD (open link with browser like Chrome): &gt;&gt;&gt; discord.me/warfare &lt;&lt;&lt;.&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;Or if the link doesn&apos;t work, use backup link: &gt;&gt;&gt; discord.gg/knXvYMX &lt;&lt;&lt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;You can help cover the monthly costs of this server by becoming a Patreon at &gt;&gt; patreon.com/WarfareArma2&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;If you can&apos;t or don&apos;t want to use Patreon, send a direct message to Miksuu on our Discord server.&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;There&apos;s also an extensive FPS optimization guide on our Discord. Check it out!</English>
+        <French>&lt;br/&gt;Ouvrez notre Discord dans un navigateur : discord.me/warfare.&lt;br/&gt;&lt;br/&gt;Lien de secours : discord.gg/knXvYMX.&lt;br/&gt;&lt;br/&gt;Vous pouvez aider à financer le serveur sur patreon.com/WarfareArma2 ou contacter Miksuu en privé sur Discord.&lt;br/&gt;&lt;br/&gt;Vous y trouverez aussi un guide détaillé d&apos;optimisation des FPS.</French>
+        <German>&lt;br/&gt;Öffne unseren Discord im Browser: discord.me/warfare.&lt;br/&gt;&lt;br/&gt;Ersatzlink: discord.gg/knXvYMX.&lt;br/&gt;&lt;br/&gt;Du kannst den Server auf patreon.com/WarfareArma2 unterstützen oder Miksuu auf Discord direkt anschreiben.&lt;br/&gt;&lt;br/&gt;Auf Discord gibt es auch eine ausführliche Anleitung zur FPS-Optimierung.</German>
+        <Italian>&lt;br/&gt;Apri il nostro Discord nel browser: discord.me/warfare.&lt;br/&gt;&lt;br/&gt;Link di riserva: discord.gg/knXvYMX.&lt;br/&gt;&lt;br/&gt;Puoi sostenere il server su patreon.com/WarfareArma2 o scrivere a Miksuu in privato su Discord.&lt;br/&gt;&lt;br/&gt;Su Discord trovi anche una guida dettagliata all&apos;ottimizzazione degli FPS.</Italian>
+        <Russian>&lt;br/&gt;Откройте наш Discord в браузере: discord.me/warfare.&lt;br/&gt;&lt;br/&gt;Запасная ссылка: discord.gg/knXvYMX.&lt;br/&gt;&lt;br/&gt;Поддержать сервер можно на patreon.com/WarfareArma2 или написав Миксуу в личные сообщения в Discord.&lt;br/&gt;&lt;br/&gt;В Discord также есть подробное руководство по повышению FPS.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DefaultOverride">
+        <English>Default (no override)</English>
+        <French>Par défaut (aucun remplacement)</French>
+        <German>Standard (keine Änderung)</German>
+        <Italian>Predefinito (nessuna modifica)</Italian>
+        <Russian>По умолчанию (без переопределения)</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_OptDisabled">
+        <English>Disabled</English>
+        <French>Désactivé</French>
+        <German>Deaktiviert</German>
+        <Italian>Disattivato</Italian>
+        <Russian>Выключено</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_OptEnabled">
+        <English>Enabled</English>
+        <French>Activé</French>
+        <German>Aktiviert</German>
+        <Italian>Attivato</Italian>
+        <Russian>Включено</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_OptFar">
+        <English>Far</English>
+        <French>Loin</French>
+        <German>Fern</German>
+        <Italian>Lontano</Italian>
+        <Russian>Далеко</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_OptMedium">
+        <English>Medium</English>
+        <French>Moyen</French>
+        <German>Mittel</German>
+        <Italian>Medio</Italian>
+        <Russian>Средне</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_OptShort">
+        <English>Short</English>
+        <French>Court</French>
+        <German>Kurz</German>
+        <Italian>Breve</Italian>
+        <Russian>Близко</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_OptToggleable">
+        <English>Toggleable</English>
+        <French>Commutable</French>
+        <German>Umschaltbar</German>
+        <Italian>Commutabile</Italian>
+        <Russian>Переключаемый</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobNotFob">
+        <English>This is not a FOB.</English>
+        <French>Ce n&apos;est pas une FOB.</French>
+        <German>Das ist keine FOB.</German>
+        <Italian>Questa non è una FOB.</Italian>
+        <Russian>Это не передовая база.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobDestroyed">
+        <English>The FOB is destroyed.</English>
+        <French>La FOB est détruite.</French>
+        <German>Die FOB ist zerstört.</German>
+        <Italian>La FOB è distrutta.</Italian>
+        <Russian>Передовая база уничтожена.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_SupplyTruckDestroyed">
+        <English>The supply truck is destroyed.</English>
+        <French>Le camion de ravitaillement est détruit.</French>
+        <German>Der Nachschub-Lkw ist zerstört.</German>
+        <Italian>Il camion di rifornimento è distrutto.</Italian>
+        <Russian>Грузовик снабжения уничтожен.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobWrongSide">
+        <English>This FOB does not belong to your side.</English>
+        <French>Cette FOB n&apos;appartient pas à votre camp.</French>
+        <German>Diese FOB gehört nicht zu deiner Seite.</German>
+        <Italian>Questa FOB non appartiene alla tua fazione.</Italian>
+        <Russian>Эта передовая база не принадлежит вашей стороне.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobTooFar">
+        <English>You are too far away from the FOB.</English>
+        <French>Vous êtes trop loin de la FOB.</French>
+        <German>Du bist zu weit von der FOB entfernt.</German>
+        <Italian>Sei troppo lontano dalla FOB.</Italian>
+        <Russian>Вы слишком далеко от передовой базы.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobInvalidAmount">
+        <English>Invalid amount.</English>
+        <French>Montant non valide.</French>
+        <German>Ungültiger Betrag.</German>
+        <Italian>Importo non valido.</Italian>
+        <Russian>Недопустимая сумма.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBuilt">
+        <English>FOB constructed.</English>
+        <French>FOB construite.</French>
+        <German>FOB gebaut.</German>
+        <Italian>FOB costruita.</Italian>
+        <Russian>Передовая база построена.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBuildDisabled">
+        <English>FOB construction is disabled.</English>
+        <French>La construction de FOB est désactivée.</French>
+        <German>Der Bau von FOBs ist deaktiviert.</German>
+        <Italian>La costruzione di FOB è disattivata.</Italian>
+        <Russian>Строительство передовых баз отключено.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBuildFar">
+        <English>You are too far away from the construction position.</English>
+        <French>Vous êtes trop loin du lieu de construction.</French>
+        <German>Du bist zu weit vom Bauplatz entfernt.</German>
+        <Italian>Sei troppo lontano dal punto di costruzione.</Italian>
+        <Russian>Вы слишком далеко от места строительства.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBuildBlocked">
+        <English>Can&apos;t build here!</English>
+        <French>Construction impossible ici !</French>
+        <German>Hier kann nicht gebaut werden!</German>
+        <Italian>Non puoi costruire qui!</Italian>
+        <Russian>Здесь нельзя строить!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobOtherNearby">
+        <English>Another friendly FOB is closer than %1m.</English>
+        <French>Une autre FOB alliée se trouve à moins de %1 m.</French>
+        <German>Eine andere verbündete FOB ist weniger als %1 m entfernt.</German>
+        <Italian>Un&apos;altra FOB alleata si trova a meno di %1 m.</Italian>
+        <Russian>Другая дружественная передовая база находится ближе %1 м.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobHostileTown">
+        <English>Too close to %1, which is not held by your side (%2m minimum).</English>
+        <French>Trop près de %1, qui n&apos;est pas contrôlé par votre camp (%2 m minimum).</French>
+        <German>Zu nah an %1, das deine Seite nicht kontrolliert (mindestens %2 m Abstand).</German>
+        <Italian>Troppo vicino a %1, che la tua fazione non controlla (minimo %2 m).</Italian>
+        <Russian>Слишком близко к %1, который не контролирует ваша сторона (минимум %2 м).</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobDepositTruckRange">
+        <English>The supply truck must be within %1m of the FOB.</English>
+        <French>Le camion de ravitaillement doit être à moins de %1 m de la FOB.</French>
+        <German>Der Nachschub-Lkw muss im Umkreis von %1 m der FOB stehen.</German>
+        <Italian>Il camion di rifornimento deve trovarsi entro %1 m dalla FOB.</Italian>
+        <Russian>Грузовик снабжения должен быть в пределах %1 м от передовой базы.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBudgetFull">
+        <English>The FOB budget is full ($%1).</English>
+        <French>Le budget de la FOB est au maximum ($%1).</French>
+        <German>Das FOB-Budget ist voll ($%1).</German>
+        <Italian>Il bilancio della FOB è al massimo ($%1).</Italian>
+        <Russian>Бюджет передовой базы заполнен ($%1).</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBudgetPaid">
+        <English>$%1 paid from the FOB budget. FOB budget left: $%2.</English>
+        <French>$%1 prélevés sur le budget de la FOB. Il reste $%2.</French>
+        <German>$%1 aus dem FOB-Budget bezahlt. Verbleibendes Budget: $%2.</German>
+        <Italian>$%1 spesi dal bilancio della FOB. Restano $%2.</Italian>
+        <Russian>Из бюджета передовой базы списано $%1. Остаток: $%2.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBudgetLow">
+        <English>The FOB budget is too low: $%1 needed, $%2 available.</English>
+        <French>Budget de la FOB insuffisant : $%1 nécessaires, $%2 disponibles.</French>
+        <German>FOB-Budget zu niedrig: $%1 benötigt, $%2 verfügbar.</German>
+        <Italian>Bilancio della FOB insufficiente: servono $%1, disponibili $%2.</Italian>
+        <Russian>Недостаточно средств на передовой базе: требуется $%1, доступно $%2.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobDeposited">
+        <English>Unloaded S %1 into the FOB: +$%2. FOB budget: $%3 / $%4. Supply left in truck: S %5.</English>
+        <French>S %1 déchargés à la FOB : +$%2. Budget : $%3 / $%4. Reste dans le camion : S %5.</French>
+        <German>S %1 an der FOB entladen: +$%2. FOB-Budget: $%3 / $%4. Rest im Lkw: S %5.</German>
+        <Italian>Scaricati S %1 alla FOB: +$%2. Bilancio: $%3 / $%4. Rifornimenti rimasti nel camion: S %5.</Italian>
+        <Russian>На базе разгружено S %1: +$%2. Бюджет базы: $%3 / $%4. В грузовике осталось S %5.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobDismantled">
+        <English>FOB dismantled. Its $%1 budget was returned to your side as S %2.</English>
+        <French>FOB démantelée. Son budget de $%1 a été rendu à votre camp sous forme de S %2.</French>
+        <German>FOB abgebaut. Das Budget von $%1 ging als S %2 an deine Seite zurück.</German>
+        <Italian>FOB smantellata. Il suo bilancio di $%1 è tornato alla tua fazione come S %2.</Italian>
+        <Russian>Передовая база разобрана. Её бюджет $%1 возвращён вашей стороне в виде S %2.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobDismantledAnnounce">
+        <English>%1 has dismantled the FOB near %2 (S %3 returned to supply).</English>
+        <French>%1 a démantelé la FOB près de %2 (S %3 récupérés).</French>
+        <German>%1 hat die FOB bei %2 abgebaut (S %3 zurück zum Nachschub).</German>
+        <Italian>%1 ha smantellato la FOB vicino a %2 (recuperati S %3).</Italian>
+        <Russian>%1 разобрал передовую базу возле %2 (возвращено S %3).</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBuiltAnnounce">
+        <English>%1 has constructed a FOB near %2.</English>
+        <French>%1 a construit une FOB près de %2.</French>
+        <German>%1 hat bei %2 eine FOB gebaut.</German>
+        <Italian>%1 ha costruito una FOB vicino a %2.</Italian>
+        <Russian>%1 построил передовую базу возле %2.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobLostAnnounce">
+        <English>Our FOB near %1 has been destroyed! Its $%2 budget is lost.</English>
+        <French>Notre FOB près de %1 a été détruite ! Son budget de $%2 est perdu.</French>
+        <German>Unsere FOB bei %1 wurde zerstört! Ihr Budget von $%2 ist verloren.</German>
+        <Italian>La nostra FOB vicino a %1 è stata distrutta! Il suo bilancio di $%2 è perso.</Italian>
+        <Russian>Наша передовая база возле %1 уничтожена! Её бюджет $%2 потерян.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_SupplyTruckAssigned">
+        <English>This truck is already assigned a supply load.</English>
+        <French>Ce camion a déjà un chargement de ravitaillement assigné.</French>
+        <German>Diesem Lkw ist bereits eine Nachschubladung zugeteilt.</German>
+        <Italian>A questo camion è già assegnato un carico di rifornimenti.</Italian>
+        <Russian>Этому грузовику уже назначен груз снабжения.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_SupplyNoStock">
+        <English>%1 has no supplies ready to load (%2%3 stock).</English>
+        <French>Aucun ravitaillement à charger à %1 (stock à %2%3).</French>
+        <German>In %1 ist kein Nachschub zum Verladen verfügbar (Bestand: %2%3).</German>
+        <Italian>A %1 non ci sono rifornimenti disponibili per il carico (scorte al %2%3).</Italian>
+        <Russian>В %1 нет припасов для погрузки (запас %2%3).</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_SupplyLoaded">
+        <English>You loaded S %1 from %2 (%3%4 stock).</English>
+        <French>Vous avez chargé S %1 à %2 (stock à %3%4).</French>
+        <German>Du hast S %1 in %2 geladen (Bestand: %3%4).</German>
+        <Italian>Hai caricato S %1 a %2 (scorte al %3%4).</Italian>
+        <Russian>Вы загрузили S %1 в %2 (запас %3%4).</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Month1">
+        <English>January</English>
+        <French>janvier</French>
+        <German>Januar</German>
+        <Italian>gennaio</Italian>
+        <Russian>январь</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Month2">
+        <English>February</English>
+        <French>février</French>
+        <German>Februar</German>
+        <Italian>febbraio</Italian>
+        <Russian>февраль</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Month3">
+        <English>March</English>
+        <French>mars</French>
+        <German>März</German>
+        <Italian>marzo</Italian>
+        <Russian>март</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Month4">
+        <English>April</English>
+        <French>avril</French>
+        <German>April</German>
+        <Italian>aprile</Italian>
+        <Russian>апрель</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Month5">
+        <English>May</English>
+        <French>mai</French>
+        <German>Mai</German>
+        <Italian>maggio</Italian>
+        <Russian>май</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Month6">
+        <English>June</English>
+        <French>juin</French>
+        <German>Juni</German>
+        <Italian>giugno</Italian>
+        <Russian>июнь</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Month7">
+        <English>July</English>
+        <French>juillet</French>
+        <German>Juli</German>
+        <Italian>luglio</Italian>
+        <Russian>июль</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Month8">
+        <English>August</English>
+        <French>août</French>
+        <German>August</German>
+        <Italian>agosto</Italian>
+        <Russian>август</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Month9">
+        <English>September</English>
+        <French>septembre</French>
+        <German>September</German>
+        <Italian>settembre</Italian>
+        <Russian>сентябрь</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Month10">
+        <English>October</English>
+        <French>octobre</French>
+        <German>Oktober</German>
+        <Italian>ottobre</Italian>
+        <Russian>октябрь</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Month11">
+        <English>November</English>
+        <French>novembre</French>
+        <German>November</German>
+        <Italian>novembre</Italian>
+        <Russian>ноябрь</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Month12">
+        <English>December</English>
+        <French>décembre</French>
+        <German>Dezember</German>
+        <Italian>dicembre</Italian>
+        <Russian>декабрь</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH1MS">
+        <English>1 minute</English>
+        <French>1 min</French>
+        <German>1 Min.</German>
+        <Italian>1 min</Italian>
+        <Russian>1 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH30MS">
+        <English>30 minutes</English>
+        <French>30 min</French>
+        <German>30 Min.</German>
+        <Italian>30 min</Italian>
+        <Russian>30 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH40MS">
+        <English>40 minutes</English>
+        <French>40 min</French>
+        <German>40 Min.</German>
+        <Italian>40 min</Italian>
+        <Russian>40 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH50MS">
+        <English>50 minutes</English>
+        <French>50 min</French>
+        <German>50 Min.</German>
+        <Italian>50 min</Italian>
+        <Russian>50 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH60MS">
+        <English>60 minutes</English>
+        <French>60 min</French>
+        <German>60 Min.</German>
+        <Italian>60 min</Italian>
+        <Russian>60 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH90MS">
+        <English>90 minutes</English>
+        <French>90 min</French>
+        <German>90 Min.</German>
+        <Italian>90 min</Italian>
+        <Russian>90 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH180MS">
+        <English>180 minutes</English>
+        <French>180 min</French>
+        <German>180 Min.</German>
+        <Italian>180 min</Italian>
+        <Russian>180 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH5MS">
+        <English>5 minutes</English>
+        <French>5 min</French>
+        <German>5 Min.</German>
+        <Italian>5 min</Italian>
+        <Russian>5 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH10MS">
+        <English>10 minutes</English>
+        <French>10 min</French>
+        <German>10 Min.</German>
+        <Italian>10 min</Italian>
+        <Russian>10 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH15MS">
+        <English>15 minutes</English>
+        <French>15 min</French>
+        <German>15 Min.</German>
+        <Italian>15 min</Italian>
+        <Russian>15 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH20MS">
+        <English>20 minutes</English>
+        <French>20 min</French>
+        <German>20 Min.</German>
+        <Italian>20 min</Italian>
+        <Russian>20 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH120MS">
+        <English>120 minutes</English>
+        <French>120 min</French>
+        <German>120 Min.</German>
+        <Italian>120 min</Italian>
+        <Russian>120 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH1M15S">
+        <English>1 Minute 15 Seconds</English>
+        <French>1 min 15 s</French>
+        <German>1 Min. 15 Sek.</German>
+        <Italian>1 min 15 s</Italian>
+        <Russian>1 мин 15 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH1M30S">
+        <English>1 Minute 30 Seconds</English>
+        <French>1 min 30 s</French>
+        <German>1 Min. 30 Sek.</German>
+        <Italian>1 min 30 s</Italian>
+        <Russian>1 мин 30 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH1M45S">
+        <English>1 Minute 45 Seconds</English>
+        <French>1 min 45 s</French>
+        <German>1 Min. 45 Sek.</German>
+        <Italian>1 min 45 s</Italian>
+        <Russian>1 мин 45 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH2MS">
+        <English>2 Minutes</English>
+        <French>2 min</French>
+        <German>2 Min.</German>
+        <Italian>2 min</Italian>
+        <Russian>2 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH2M30S">
+        <English>2 Minutes 30 Seconds</English>
+        <French>2 min 30 s</French>
+        <German>2 Min. 30 Sek.</German>
+        <Italian>2 min 30 s</Italian>
+        <Russian>2 мин 30 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH3MS">
+        <English>3 Minutes</English>
+        <French>3 min</French>
+        <German>3 Min.</German>
+        <Italian>3 min</Italian>
+        <Russian>3 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH4MS">
+        <English>4 Minutes</English>
+        <French>4 min</French>
+        <German>4 Min.</German>
+        <Italian>4 min</Italian>
+        <Russian>4 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH6MS">
+        <English>6 Minutes</English>
+        <French>6 min</French>
+        <German>6 Min.</German>
+        <Italian>6 min</Italian>
+        <Russian>6 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH7MS">
+        <English>7 Minutes</English>
+        <French>7 min</French>
+        <German>7 Min.</German>
+        <Italian>7 min</Italian>
+        <Russian>7 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH8MS">
+        <English>8 Minutes</English>
+        <French>8 min</French>
+        <German>8 Min.</German>
+        <Italian>8 min</Italian>
+        <Russian>8 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationH9MS">
+        <English>9 Minutes</English>
+        <French>9 min</French>
+        <German>9 Min.</German>
+        <Italian>9 min</Italian>
+        <Russian>9 мин</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Duration1HMS">
+        <English>1 Hour</English>
+        <French>1 h</French>
+        <German>1 Std.</German>
+        <Italian>1 h</Italian>
+        <Russian>1 ч</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM10S">
+        <English>10 Seconds</English>
+        <French>10 s</French>
+        <German>10 Sek.</German>
+        <Italian>10 s</Italian>
+        <Russian>10 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM15S">
+        <English>15 Seconds</English>
+        <French>15 s</French>
+        <German>15 Sek.</German>
+        <Italian>15 s</Italian>
+        <Russian>15 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM20S">
+        <English>20 Seconds</English>
+        <French>20 s</French>
+        <German>20 Sek.</German>
+        <Italian>20 s</Italian>
+        <Russian>20 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM25S">
+        <English>25 Seconds</English>
+        <French>25 s</French>
+        <German>25 Sek.</German>
+        <Italian>25 s</Italian>
+        <Russian>25 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM30S">
+        <English>30 Seconds</English>
+        <French>30 s</French>
+        <German>30 Sek.</German>
+        <Italian>30 s</Italian>
+        <Russian>30 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM35S">
+        <English>35 Seconds</English>
+        <French>35 s</French>
+        <German>35 Sek.</German>
+        <Italian>35 s</Italian>
+        <Russian>35 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM40S">
+        <English>40 Seconds</English>
+        <French>40 s</French>
+        <German>40 Sek.</German>
+        <Italian>40 s</Italian>
+        <Russian>40 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM45S">
+        <English>45 Seconds</English>
+        <French>45 s</French>
+        <German>45 Sek.</German>
+        <Italian>45 s</Italian>
+        <Russian>45 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM50S">
+        <English>50 Seconds</English>
+        <French>50 s</French>
+        <German>50 Sek.</German>
+        <Italian>50 s</Italian>
+        <Russian>50 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM55S">
+        <English>55 Seconds</English>
+        <French>55 s</French>
+        <German>55 Sek.</German>
+        <Italian>55 s</Italian>
+        <Russian>55 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM60S">
+        <English>60 Seconds</English>
+        <French>60 s</French>
+        <German>60 Sek.</German>
+        <Italian>60 s</Italian>
+        <Russian>60 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM65S">
+        <English>65 Seconds</English>
+        <French>65 s</French>
+        <German>65 Sek.</German>
+        <Italian>65 s</Italian>
+        <Russian>65 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM70S">
+        <English>70 Seconds</English>
+        <French>70 s</French>
+        <German>70 Sek.</German>
+        <Italian>70 s</Italian>
+        <Russian>70 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM75S">
+        <English>75 Seconds</English>
+        <French>75 s</French>
+        <German>75 Sek.</German>
+        <Italian>75 s</Italian>
+        <Russian>75 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM80S">
+        <English>80 Seconds</English>
+        <French>80 s</French>
+        <German>80 Sek.</German>
+        <Italian>80 s</Italian>
+        <Russian>80 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM85S">
+        <English>85 Seconds</English>
+        <French>85 s</French>
+        <German>85 Sek.</German>
+        <Italian>85 s</Italian>
+        <Russian>85 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DurationHM90S">
+        <English>90 Seconds</English>
+        <French>90 s</French>
+        <German>90 Sek.</German>
+        <Italian>90 s</Italian>
+        <Russian>90 с</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Duration2HMS">
+        <English>2 Hours</English>
+        <French>2 h</French>
+        <German>2 Std.</German>
+        <Italian>2 h</Italian>
+        <Russian>2 ч</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_CampCaptured">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Your squad has captured a camp near &lt;t color=&apos;#B6F563&apos;&gt;%1&lt;/t&gt; and has been rewarded with &lt;t color=&apos;#EAD267&apos;&gt;$%2.&lt;/t&gt;&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Votre groupe a pris un camp près de %1 et reçu $%2.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Dein Trupp hat ein Lager bei %1 erobert und $%2 erhalten.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;La tua squadra ha conquistato un accampamento vicino a %1 e ha ricevuto $%2.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Ваш отряд захватил лагерь возле %1 и получил $%2.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_UpgradeStarted">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Upgrading &lt;t color=&apos;#B6F563&apos;&gt;%1&lt;/t&gt; to level &lt;t color=&apos;#F5D363&apos;&gt;%2&lt;/t&gt;&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Amélioration de %1 au niveau %2.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 wird auf Stufe %2 aufgerüstet.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Potenziamento di %1 al livello %2.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Улучшение %1 до уровня %2.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_UpgradeDependency">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;One or more &lt;t color=&apos;#F56363&apos;&gt;dependencies&lt;/t&gt; are needed in order to process this upgrade.</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Un ou plusieurs prérequis manquent pour cette amélioration.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Für diese Aufrüstung fehlen Voraussetzungen.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Mancano uno o più prerequisiti per questo potenziamento.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Для этого улучшения не выполнены необходимые условия.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_UpgradeResources">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt; There is not enough resources to process this upgrade (&lt;t color=&apos;#F56363&apos;&gt;Funds&lt;/t&gt; or &lt;t color=&apos;#F56363&apos;&gt;Supply&lt;/t&gt;)&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Fonds ou ravitaillement insuffisants pour cette amélioration.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Zu wenig Geld oder Nachschub für diese Aufrüstung.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Fondi o rifornimenti insufficienti per questo potenziamento.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Не хватает денег или припасов для улучшения.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_UpgradeMax">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The upgrade has reached it&apos;s &lt;t color=&apos;#76F563&apos;&gt;maximum level&lt;/t&gt;&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;L&apos;amélioration a atteint son niveau maximal.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Aufrüstung hat die Höchststufe erreicht.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Il potenziamento ha raggiunto il livello massimo.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Достигнут максимальный уровень улучшения.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_UpgradeRunning">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;&lt;t color=&apos;#B6F563&apos;&gt;%1&lt;/t&gt; is already running&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 est déjà en cours.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 läuft bereits.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 è già in corso.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 уже выполняется.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobUnitFunds">
+        <English>The FOB budget is missing $%1 to buy %2.&lt;br /&gt;&lt;br /&gt;Support players can refill it by unloading supply trucks next to the FOB.</English>
+        <French>Il manque $%1 au budget de la FOB pour acheter %2.&lt;br /&gt;&lt;br /&gt;Les joueurs de soutien peuvent le renflouer en déchargeant des camions à côté de la FOB.</French>
+        <German>Im FOB-Budget fehlen $%1 für den Kauf von %2.&lt;br /&gt;&lt;br /&gt;Unterstützungsspieler können das Budget durch Entladen von Nachschub-Lkw an der FOB auffüllen.</German>
+        <Italian>Al bilancio della FOB mancano $%1 per acquistare %2.&lt;br /&gt;&lt;br /&gt;I giocatori di supporto possono rifornirlo scaricando camion vicino alla FOB.</Italian>
+        <Russian>В бюджете передовой базы не хватает $%1 на покупку %2.&lt;br /&gt;&lt;br /&gt;Поддержка может пополнить бюджет, разгрузив грузовик рядом с базой.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GearPurchase">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Purchased Equipement to %1 for $&lt;t color=&apos;#F5D363&apos;&gt;%2&lt;/t&gt;%3.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Équipement acheté pour %1 : $%2%3.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Ausrüstung für %1 gekauft: $%2%3.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Equipaggiamento acquistato per %1: $%2%3.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Снаряжение для %1 куплено за $%2%3.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GearUnchanged">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The gear was not purchased since nothing has changed.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Aucun équipement acheté, car rien n&apos;a changé.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Es wurde keine Ausrüstung gekauft, da nichts geändert wurde.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Nessun equipaggiamento acquistato perché non è cambiato nulla.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Снаряжение не куплено, так как ничего не изменилось.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GearFailed">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; purchase equipment. %1&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossible d&apos;acheter l&apos;équipement. %1&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Ausrüstung kann nicht gekauft werden. %1&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossibile acquistare l&apos;equipaggiamento. %1&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Не удалось купить снаряжение. %1&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GearMissingFunds">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; purchase equipment, missing $&lt;t color=&apos;#F5D363&apos;&gt;%1&lt;/t&gt;.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossible d&apos;acheter l&apos;équipement : il manque $%1.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Ausrüstung kann nicht gekauft werden. Es fehlen $%1.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossibile acquistare l&apos;equipaggiamento: mancano $%1.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Не удалось купить снаряжение: не хватает $%1.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GroupAccepted">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Your request to join the the group &lt;t color=&apos;#BD63F5&apos;&gt;%1&lt;/t&gt; has been &lt;t color=&apos;#B6F563&apos;&gt;Accepted&lt;/t&gt;.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Votre demande pour rejoindre le groupe %1 a été acceptée.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Deine Anfrage, Gruppe %1 beizutreten, wurde angenommen.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;La tua richiesta di entrare nel gruppo %1 è stata accettata.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Ваша заявка на вступление в группу %1 принята.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GroupDenied">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Your request to join the the group &lt;t color=&apos;#BD63F5&apos;&gt;%1&lt;/t&gt; has been &lt;t color=&apos;#B6F563&apos;&gt;Denied&lt;/t&gt;.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Votre demande pour rejoindre le groupe %1 a été refusée.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Deine Anfrage, Gruppe %1 beizutreten, wurde abgelehnt.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;La tua richiesta di entrare nel gruppo %1 è stata respinta.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Ваша заявка на вступление в группу %1 отклонена.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GroupKicked">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;You were kicked from the group &lt;t color=&apos;#BD63F5&apos;&gt;%1&lt;/t&gt;, you have been transfered back to your &lt;t color=&apos;#B6F563&apos;&gt;Original group&lt;/t&gt;.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Vous avez été exclu du groupe %1 et réintégré à votre groupe d&apos;origine.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Du wurdest aus Gruppe %1 ausgeschlossen und deiner ursprünglichen Gruppe zugeteilt.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Sei stato espulso dal gruppo %1 e riassegnato al tuo gruppo originale.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Вы исключены из группы %1 и возвращены в исходную группу.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GroupIncoming">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Player &lt;t color=&apos;#BD63F5&apos;&gt;%1&lt;/t&gt; has been requested to join your squad, you may accept or deny the request in the &lt;t color=&apos;#B6F563&apos;&gt;Groups Menu&lt;/t&gt;.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 souhaite rejoindre votre groupe. Vous pouvez accepter ou refuser dans le menu Groupes.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 möchte deinem Trupp beitreten. Du kannst im Gruppenmenü zustimmen oder ablehnen.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 vuole entrare nella tua squadra. Puoi accettare o rifiutare nel menu Gruppi.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 хочет вступить в ваш отряд. Примите или отклоните заявку в меню групп.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GroupRestored">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;You have joined back your original group (&lt;t color=&apos;#BD63F5&apos;&gt;%1&lt;/t&gt;) as a squad leader.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Vous avez repris le commandement de votre groupe d&apos;origine (%1).&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Du bist als Truppführer zu deiner ursprünglichen Gruppe (%1) zurückgekehrt.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Sei tornato al tuo gruppo originale (%1) come caposquadra.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Вы вернулись в исходную группу (%1) в роли командира.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GroupRequestSent">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;A &lt;t color=&apos;#B6F563&apos;&gt;Group join Request&lt;/t&gt; has been sent to the group &lt;t color=&apos;#BD63F5&apos;&gt;%1&lt;/t&gt; controlled by &lt;t color=&apos;#BD63F5&apos;&gt;%2&lt;/t&gt;.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Une demande pour rejoindre le groupe %1, dirigé par %2, a été envoyée.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Eine Beitrittsanfrage wurde an Gruppe %1 unter der Führung von %2 gesendet.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;La richiesta di adesione è stata inviata al gruppo %1, guidato da %2.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Заявка на вступление отправлена группе %1 под командованием %2.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GroupAiDisabled">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Warning:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;&lt;t color=&apos;#B6F563&apos;&gt;AI Teams&lt;/t&gt; might not be joined if the AI Teams parameter is disabled.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Attention :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Vous ne pouvez pas rejoindre une équipe IA si le paramètre Équipes IA est désactivé.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Warnung:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;KI-Teams sind bei deaktivierter Einstellung „KI-Teams“ nicht beitretbar.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Attenzione:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Non puoi entrare in una squadra IA se il parametro Squadre IA è disattivato.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Внимание:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Если настройка команд ИИ отключена, вступить в команду ИИ нельзя.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GroupLeaderUnavailable">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Warning:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The group you&apos;ve attempted to join has no leader or the leader is dead (&lt;t color=&apos;#BD63F5&apos;&gt;%1&lt;/t&gt;).&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Attention :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Le groupe que vous voulez rejoindre n&apos;a pas de chef en vie (%1).&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Warnung:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Gruppe, der du beitreten willst, hat keinen lebenden Anführer (%1).&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Attenzione:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Il gruppo a cui vuoi unirti non ha un capogruppo in vita (%1).&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Внимание:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;У группы, в которую вы хотите вступить, нет живого командира (%1).&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GroupChangeCooldown">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Warning:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;You cannot change groups that often, please wait &lt;t color=&apos;#F56363&apos;&gt;%1&lt;/t&gt; seconds.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Attention :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Vous changez de groupe trop souvent. Attendez %1 s.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Warnung:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Du wechselst zu häufig die Gruppe. Warte %1 Sek.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Attenzione:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Stai cambiando gruppo troppo spesso. Attendi %1 s.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Внимание:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Вы слишком часто меняете группу. Подождите %1 с.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GroupFull">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Warning:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The &lt;t color=&apos;#B6F563&apos;&gt;player limit&lt;/t&gt; on this group has been reached (&lt;t color=&apos;#F56363&apos;&gt;%1&lt;/t&gt;).&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Attention :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Ce groupe a atteint sa limite de joueurs (%1).&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Warnung:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Gruppe hat ihr Spielerlimit erreicht (%1).&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Attenzione:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Il gruppo ha raggiunto il limite di giocatori (%1).&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Внимание:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Группа достигла предельной численности (%1).&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GroupAlreadyMember">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;You are already in this squad.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Vous faites déjà partie de ce groupe.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Du bist bereits in diesem Trupp.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Fai già parte di questa squadra.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Вы уже состоите в этом отряде.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GearForeignTemplate">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The template cannot be set due to some foreign equipment.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossible d&apos;enregistrer le modèle, car il contient de l&apos;équipement étranger.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Vorlage enthält fremde Ausrüstung und kann nicht gespeichert werden.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossibile salvare il modello perché contiene equipaggiamento straniero.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Нельзя сохранить шаблон с иностранным снаряжением.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GearTemplateLevel">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The template upgrade level is above the current gear or barrack upgrade level.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Le modèle exige un niveau d&apos;amélioration supérieur à celui de l&apos;équipement ou de la caserne.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Vorlage erfordert eine höhere Ausrüstungs- oder Kasernenstufe.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Il modello richiede un livello di potenziamento superiore a quello dell&apos;equipaggiamento o della caserma.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Шаблон требует более высокого уровня улучшения снаряжения или казармы.&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobUnloadError">
+        <English>&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; unload supplies: %1</English>
+        <French>Impossible de décharger le ravitaillement : %1</French>
+        <German>Nachschub kann nicht entladen werden: %1</German>
+        <Italian>Impossibile scaricare i rifornimenti: %1</Italian>
+        <Russian>Не удалось разгрузить припасы: %1</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobStatus">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;FOB&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;Budget: &lt;t color=&apos;#76F563&apos;&gt;$%1&lt;/t&gt; / $%2&lt;br /&gt;Built by: %3&lt;br /&gt;&lt;br /&gt;Unload a loaded supply truck within %4m to add funds (S 1 = $%5). Units and gear bought here are paid from the budget.</English>
+        <French>FOB&lt;br /&gt;&lt;br /&gt;Budget : $%1 / $%2&lt;br /&gt;Construite par : %3&lt;br /&gt;&lt;br /&gt;Déchargez un camion à moins de %4 m pour ajouter des fonds (S 1 = $%5). Les unités et l&apos;équipement sont payés sur ce budget.</French>
+        <German>FOB&lt;br /&gt;&lt;br /&gt;Budget: $%1 / $%2&lt;br /&gt;Gebaut von: %3&lt;br /&gt;&lt;br /&gt;Entlade einen Nachschub-Lkw im Umkreis von %4 m (S 1 = $%5). Einheiten und Ausrüstung werden aus dem Budget bezahlt.</German>
+        <Italian>FOB&lt;br /&gt;&lt;br /&gt;Bilancio: $%1 / $%2&lt;br /&gt;Costruita da: %3&lt;br /&gt;&lt;br /&gt;Scarica un camion entro %4 m per aggiungere fondi (S 1 = $%5). Unità ed equipaggiamento sono pagati con il bilancio.</Italian>
+        <Russian>Передовая база&lt;br /&gt;&lt;br /&gt;Бюджет: $%1 / $%2&lt;br /&gt;Построил: %3&lt;br /&gt;&lt;br /&gt;Разгрузите грузовик в пределах %4 м, чтобы пополнить бюджет (S 1 = $%5). Бойцы и снаряжение оплачиваются из бюджета.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobDismantleInterrupted">
+        <English>&lt;t color=&apos;#F56363&apos;&gt;FOB dismantling interrupted.&lt;/t&gt;</English>
+        <French>Démantèlement de la FOB interrompu.</French>
+        <German>Abbau der FOB unterbrochen.</German>
+        <Italian>Smantellamento della FOB interrotto.</Italian>
+        <Russian>Разборка передовой базы прервана.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobDismantleError">
+        <English>&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; dismantle the FOB: %1</English>
+        <French>Impossible de démanteler la FOB : %1</French>
+        <German>Die FOB kann nicht abgebaut werden: %1</German>
+        <Italian>Impossibile smantellare la FOB: %1</Italian>
+        <Russian>Не удалось разобрать передовую базу: %1</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobCost">
+        <English>&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; construct a FOB, it costs $%1 and you have $%2.</English>
+        <French>Impossible de construire une FOB : prix $%1, solde $%2.</French>
+        <German>FOB kann nicht gebaut werden: Kosten $%1, verfügbar $%2.</German>
+        <Italian>Impossibile costruire una FOB: costo $%1, disponibili $%2.</Italian>
+        <Russian>Не удалось построить базу: требуется $%1, доступно $%2.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBuiltHelp">
+        <English>&lt;t color=&apos;#76F563&apos;&gt;FOB constructed&lt;/t&gt; for $%1.&lt;br /&gt;&lt;br /&gt;Unload supply trucks next to it to fill its budget (S 1 = $%2, max $%3). Units and gear bought at the FOB are paid from that budget.</English>
+        <French>FOB construite pour $%1.&lt;br /&gt;&lt;br /&gt;Déchargez les camions de ravitaillement à proximité pour alimenter son budget (S 1 = $%2, maximum $%3). Les unités et l&apos;équipement achetés ici sont payés sur ce budget.</French>
+        <German>FOB für $%1 gebaut.&lt;br /&gt;&lt;br /&gt;Entlade Nachschub-Lkw in der Nähe, um das Budget aufzufüllen (S 1 = $%2, maximal $%3). Einheiten und Ausrüstung werden aus diesem Budget bezahlt.</German>
+        <Italian>FOB costruita per $%1.&lt;br /&gt;&lt;br /&gt;Scarica i camion vicini per alimentare il bilancio (S 1 = $%2, massimo $%3). Le unità e l&apos;equipaggiamento acquistati qui vengono pagati con quel bilancio.</Italian>
+        <Russian>Передовая база построена за $%1.&lt;br /&gt;&lt;br /&gt;Разгружайте грузовики рядом с базой для пополнения бюджета (S 1 = $%2, максимум $%3). Бойцы и снаряжение оплачиваются из этого бюджета.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBuildError">
+        <English>&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; construct a FOB: %1</English>
+        <French>Impossible de construire une FOB : %1</French>
+        <German>FOB kann nicht gebaut werden: %1</German>
+        <Italian>Impossibile costruire una FOB: %1</Italian>
+        <Russian>Не удалось построить передовую базу: %1</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_Welcome">
+        <English>v16052026 &lt;br/&gt;&lt;br/&gt; &lt;t color=&apos;#28ff14&apos;&gt;If you&apos;re a new player:&lt;/t&gt; &lt;br/&gt;&lt;br/&gt;Read the instructions on map (press &apos;M&apos; key) on the &apos;Notes&apos; tab. &lt;br/&gt;&lt;br/&gt;Our Discord server: &lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;discord.me/warfare&lt;/t&gt;  &lt;br/&gt;&lt;br/&gt;(Open the link with a web browser like Chrome) &lt;br/&gt;&lt;br/&gt;Ask in chat or on our Discord server if you want to know how something works. &lt;br/&gt;&lt;br/&gt;You and your units are marked with &lt;t color=&apos;#FFAC1C&apos;&gt;orange&lt;/t&gt; color on map. &lt;br/&gt;&lt;br/&gt;Friendly towns are marked with &lt;t color=&apos;#1ff026&apos;&gt;green&lt;/t&gt; color. &lt;t color=&apos;#000bde&apos;&gt;Blue&lt;/t&gt; and &lt;t color=&apos;#de0300&apos;&gt;red&lt;/t&gt; towns are controlled by enemy. &lt;br/&gt;&lt;br/&gt;Note that you see friendly players and vehicles on map. &lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#42b6ff&apos;&gt;WF menu&lt;/t&gt; is important. You can open it by using action menu (mouse scroll). &lt;br/&gt;&lt;br/&gt;Welcome and good luck, soldier! :)</English>
+        <French>v16052026&lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;Nouveaux joueurs&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Ouvrez la carte (touche M) et lisez l&apos;onglet Notes.&lt;br/&gt;&lt;br/&gt;Notre Discord : discord.me/warfare. Ouvrez le lien dans un navigateur. Posez vos questions dans le jeu ou sur Discord.&lt;br/&gt;&lt;br/&gt;Vous et vos unités êtes en orange sur la carte. Les villes alliées sont vertes, et les villes ennemies bleues ou rouges. La carte montre aussi les joueurs et véhicules alliés.&lt;br/&gt;&lt;br/&gt;Ouvrez le menu WF avec la molette de la souris. Bienvenue et bonne chance !</French>
+        <German>v16052026&lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;Für neue Spieler&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Öffne mit M die Karte und lies den Reiter Notizen.&lt;br/&gt;&lt;br/&gt;Unser Discord: discord.me/warfare. Öffne den Link im Browser. Fragen kannst du im Chat oder auf Discord stellen.&lt;br/&gt;&lt;br/&gt;Du und deine Einheiten sind auf der Karte orange. Verbündete Städte sind grün, feindliche blau oder rot. Verbündete Spieler und Fahrzeuge siehst du ebenfalls auf der Karte.&lt;br/&gt;&lt;br/&gt;Das WF-Menü öffnest du mit dem Mausrad. Willkommen und viel Glück!</German>
+        <Italian>v16052026&lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;Per i nuovi giocatori&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Apri la mappa con M e leggi la scheda Note.&lt;br/&gt;&lt;br/&gt;Il nostro Discord: discord.me/warfare. Apri il link nel browser e fai domande in chat o su Discord.&lt;br/&gt;&lt;br/&gt;Tu e le tue unità siete in arancione. Le città alleate sono verdi, quelle nemiche blu o rosse. Sulla mappa vedi anche giocatori e veicoli alleati.&lt;br/&gt;&lt;br/&gt;Apri il menu WF con la rotellina. Benvenuto e buona fortuna!</Italian>
+        <Russian>v16052026&lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;Новым игрокам&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Откройте карту клавишей M и прочитайте вкладку «Заметки».&lt;br/&gt;&lt;br/&gt;Наш Discord: discord.me/warfare. Откройте ссылку в браузере. Вопросы можно задать в игровом чате или Discord.&lt;br/&gt;&lt;br/&gt;Вы и ваши бойцы отмечены оранжевым. Дружественные города зелёные, вражеские — синие или красные. На карте также видны дружественные игроки и техника.&lt;br/&gt;&lt;br/&gt;Меню WF открывается колёсиком мыши. Добро пожаловать и удачи!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_TdRequest">
+        <English>TD Test requested: %1 %2 groups on HC</English>
+        <French>Test TD demandé : %1, groupes %2 sur le client sans interface.</French>
+        <German>TD-Test angefordert: %1, Gruppen %2 auf dem Headless-Client.</German>
+        <Italian>Test TD richiesto: %1, gruppi %2 sul client senza interfaccia.</Italian>
+        <Russian>Запрошен тест TD: %1, группы %2 на клиенте без интерфейса.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AutoWallDisabled">
+        <English>disabled</English>
+        <French>désactivée</French>
+        <German>deaktiviert</German>
+        <Italian>disattivata</Italian>
+        <Russian>выключено</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AutoWallEnabled">
+        <English>enabled</English>
+        <French>activée</French>
+        <German>aktiviert</German>
+        <Italian>attivata</Italian>
+        <Russian>включено</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_TdDebugBuild">
+        <English>TD Debug build: 2026-06-14 11:36</English>
+        <French>Version de débogage TD : 2026-06-14 11:36</French>
+        <German>TD-Debug-Build: 2026-06-14 11:36</German>
+        <Italian>Build di debug TD: 2026-06-14 11:36</Italian>
+        <Russian>Отладочная сборка TD: 2026-06-14 11:36</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_RestrictedBuild">
+        <English>&lt;t color=&apos;#fb0808&apos;&gt; You have entered a restricted area ! Impossible to build here! &lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#fb0808&apos;&gt;Vous entrez dans une zone interdite à la construction !&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#fb0808&apos;&gt;Du hast ein Sperrgebiet betreten. Hier darfst du nicht bauen!&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#fb0808&apos;&gt;Sei entrato in un&apos;area dove è vietato costruire!&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#fb0808&apos;&gt;Вы вошли в запретную зону. Строительство здесь запрещено!&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_EnemiesNearBase">
+        <English>&lt;t color=&apos;#fb0808&apos;&gt; Enemies are detected near your base! &lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#fb0808&apos;&gt;Des ennemis ont été détectés près de votre base !&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#fb0808&apos;&gt;Feinde wurden in der Nähe deiner Basis entdeckt!&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#fb0808&apos;&gt;Nemici rilevati vicino alla tua base!&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#fb0808&apos;&gt;Возле вашей базы обнаружен противник!&lt;/t&gt;</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_NoEffect">
+        <English>None</English>
+        <French>Aucun</French>
+        <German>Kein Effekt</German>
+        <Italian>Nessuno</Italian>
+        <Russian>Нет</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_ArtyAmmoRequested">
+        <English>Artillery ammo %1 requested on %2 unit(s).</English>
+        <French>Munitions d&apos;artillerie %1 demandées pour %2 unité(s).</French>
+        <German>Artilleriemunition %1 für %2 Einheit(en) angefordert.</German>
+        <Italian>Munizioni d&apos;artiglieria %1 richieste per %2 unità.</Italian>
+        <Russian>Запрошены артиллерийские боеприпасы %1 для %2 ед.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HelpIntroduction">
+        <English>Introduction</English>
+        <French>Introduction</French>
+        <German>Einführung</German>
+        <Italian>Introduzione</Italian>
+        <Russian>Введение</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HelpRespawn">
+        <English>Respawn</English>
+        <French>Réapparition</French>
+        <German>Wiedereinstieg</German>
+        <Italian>Rientro</Italian>
+        <Russian>Возрождение</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HelpTowns">
+        <English>Towns</English>
+        <French>Villes</French>
+        <German>Städte</German>
+        <Italian>Città</Italian>
+        <Russian>Города</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HelpStructures">
+        <English>Base Structures and Functions</English>
+        <French>Bâtiments et fonctions de la base</French>
+        <German>Basisgebäude und Funktionen</German>
+        <Italian>Strutture e funzioni della base</Italian>
+        <Russian>Здания и возможности базы</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HelpMission">
+        <English>About the Mission</English>
+        <French>À propos de la mission</French>
+        <German>Über die Mission</German>
+        <Italian>Informazioni sulla missione</Italian>
+        <Russian>О миссии</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HelpRules">
+        <English>Server Rules</English>
+        <French>Règles du serveur</French>
+        <German>Serverregeln</German>
+        <Italian>Regole del server</Italian>
+        <Russian>Правила сервера</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HelpIntroBody">
+        <English>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Introduction&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;t&gt;&lt;t color=&apos;#ffec1c&apos;&gt;CTI&lt;/t&gt; (&lt;t color=&apos;#ffec1c&apos;&gt;Conquer The Island&lt;/t&gt;) is a gamemode where two sides, West and East fight for the control of an island.&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+Each side are led by a &lt;t color=&apos;#e8bd12&apos;&gt;Commander&lt;/t&gt; which may construct a base thanks to the &lt;t color=&apos;#e8bd12&apos;&gt;MHQ&lt;/t&gt;.&lt;br /&gt;
+&lt;br /&gt;
+As soon as the base is available, you may decide to reinforce your team by purchasing additional units and vehicles.&lt;br /&gt;
+&lt;br /&gt;
+Keep in mind that the &lt;t color=&apos;#e8bd12&apos;&gt;Commander&lt;/t&gt; may assign assign different tasks to your team.&lt;br /&gt;
+&lt;br /&gt;
+According to mission parameters there are several conditions under which game can be won: standardparameter is &apos;towns&apos;, &lt;br /&gt;
+which means you have to capture a certain number of towns to win the game. &lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+For optional victory-conditions, check parameters &lt;br /&gt;
+(e.g: &apos;annihilation&apos; = all enemy forces and structures have to be destroyed).&lt;br /&gt;
+&lt;br /&gt;
+</English>
+        <French>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Introduction&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Dans CTI (Conquer The Island), l&apos;Ouest et l&apos;Est se disputent l&apos;île. Le commandant de chaque camp construit une base à partir de son QG mobile (MHQ), puis les joueurs peuvent acheter des unités et véhicules. Le commandant peut aussi assigner des tâches. Avec la condition de victoire « Villes » par défaut, il faut capturer un nombre défini de villes. Les paramètres proposent d&apos;autres conditions, comme l&apos;annihilation de toutes les forces et structures ennemies.</French>
+        <German>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Einführung&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;In CTI (Conquer The Island) kämpfen Westen und Osten um die Insel. Der Kommandant baut mit dem mobilen HQ (MHQ) eine Basis. Danach können Spieler Einheiten und Fahrzeuge kaufen. Der Kommandant kann Aufträge verteilen. In der Standard-Siegbedingung „Städte“ muss eine bestimmte Anzahl von Städten eingenommen werden. In den Parametern sind weitere Siegbedingungen verfügbar, etwa die Vernichtung aller feindlichen Kräfte und Gebäude.</German>
+        <Italian>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Introduzione&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;In CTI (Conquer The Island), Ovest ed Est si contendono l&apos;isola. Il comandante di ogni fazione costruisce una base con il QG mobile (MHQ), poi i giocatori possono acquistare unità e veicoli. Il comandante può assegnare compiti. La condizione di vittoria predefinita richiede di conquistare un certo numero di città. I parametri permettono di scegliere altre condizioni, come l&apos;annientamento di tutte le forze e strutture nemiche.</Italian>
+        <Russian>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Введение&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;В CTI (Conquer The Island) Запад и Восток сражаются за остров. Командир каждой стороны строит базу с помощью мобильного штаба (MHQ), после чего игроки могут покупать бойцов и технику. Командир также назначает задачи. По умолчанию для победы нужно захватить заданное число городов. В параметрах доступны другие условия, например уничтожение всех сил и построек противника.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HelpRespawnBody">
+        <English>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Respawn&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;t size=&apos;1.2&apos; color=&apos;#ffec1c&apos; align=&apos;left&apos;&gt;Respawnpoints:&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+Generally respawnpoints are displayed as yellow circles on the map, which you see during your respawntime.&lt;br /&gt;
+&lt;br /&gt;
+These locations can be chosen by clicking on the circle. There are certain objects which establish spawn-locations:&lt;br /&gt;
+&lt;br /&gt;
+MEVs (an ambulance-vehicle is included in the set of vehicles you have from beginning or several vehicles can be purchased for purpose of spawning in light factory, heavy factory or air factory).&lt;br /&gt;
+&lt;br /&gt;
+MEV-spawns are limited in range (max is 500m), where they provide &apos;spawnability&apos;, that means if you die more than 500m away from these objects, you have to spawn at an unlimited spawnpoint.&lt;br /&gt;
+&lt;br /&gt;
+Spawnpoints of unlimited range are any buildings of base, except servicepoint, command center and anti-airradar.&lt;br /&gt;
+&lt;br /&gt;
+Spawnbuldings: &lt;br /&gt;
+MHQ, Baracks [B],Light-Factory [LF], Heavy-Factory [HF], Air-Factory [AF]).&lt;br /&gt;
+You can spawn there, no matter where you die on map.&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;So:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;
+be careful when you die and where you die. Always be aware of your spawn-locations. &lt;br /&gt;
+It might save time, if you wait with the attack on a town untill spawn is established. &lt;br /&gt;
+An existing spawnpoint prevents players from having to travel all the way from base to town over and over again.&lt;br /&gt;
+
+</English>
+        <French>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Réapparition&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Sur la carte de réapparition, cliquez sur un cercle jaune. Les ambulances mobiles (MEV), disponibles au départ ou dans les usines, permettent de réapparaître jusqu&apos;à 500 m du lieu de votre mort. Au-delà, utilisez un point sans limite de distance : le MHQ, la caserne ou une usine. Le point de service, le centre de commandement et le radar antiaérien ne sont pas des points de réapparition.&lt;br/&gt;&lt;br/&gt;Avant d&apos;attaquer une ville, établissez un point de réapparition proche pour éviter les longs trajets depuis la base.</French>
+        <German>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Wiedereinstieg&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Klicke auf der Wiedereinstiegskarte auf einen gelben Kreis. Mobile Sanitätsfahrzeuge (MEV) sind von Beginn an verfügbar oder in Fabriken erhältlich. Der Wiedereinstieg ist dort bis zu 500 m vom Todesort möglich. Für größere Entfernungen nutze das MHQ, die Kaserne oder eine Fabrik. Wartungspunkt, Kommandozentrale und Flugabwehrradar dienen nicht als Wiedereinstiegspunkte.&lt;br/&gt;&lt;br/&gt;Richte vor einem Stadtangriff einen nahen Wiedereinstiegspunkt ein, um lange Wege von der Basis zu vermeiden.</German>
+        <Italian>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Rientro&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Nella mappa di rientro, seleziona un cerchio giallo. I mezzi medici mobili (MEV) sono disponibili all&apos;inizio o acquistabili in fabbrica e permettono di rientrare entro 500 m dal luogo della morte. Oltre quella distanza, usa il MHQ, la caserma o una fabbrica. Il punto di servizio, il centro di comando e il radar antiaereo non sono punti di rientro.&lt;br/&gt;&lt;br/&gt;Prima di attaccare una città, prepara un punto di rientro vicino per evitare di tornare ogni volta dalla base.</Italian>
+        <Russian>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Возрождение&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;На карте возрождения нажмите на жёлтый круг. Мобильные санитарные машины (MEV) доступны в начале матча или покупаются на заводах. У них можно возродиться, если вы погибли не дальше 500 м. Для возрождения без ограничения расстояния используйте MHQ, казарму или завод. Сервисный пункт, командный центр и радар ПВО не являются точками возрождения.&lt;br/&gt;&lt;br/&gt;Перед атакой города разместите поблизости точку возрождения, чтобы не возвращаться каждый раз с базы.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HelpTownsBody">
+        <English>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Towns&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+As mentioned above it is goal of the game to capture a number of towns. Each of these towns is represented by a big circle (500m radius) on the map.&lt;br /&gt;
+&lt;br /&gt;
+There are several states a town can have, indicated by colour markings. Towns which can be captured have a blue or red marking in a 400m-radius around the center. These towns are adjacent to the territory already occupied by one side. &lt;br /&gt;
+&lt;br /&gt;
+Towns with a hatched yellow marking in a 600m radius are also not capturable, because enemy captured it recently and it is in so called &apos;peace-time&apos; (details see below). When you start an attack on a town (with orange 400m-radius), notice that the defending units first spawn, when a friendly unit crosses the 600m-radius. So pay attention when crossing the line.&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+The relevant buildings of a town are the depot (town-center) in the center of the circle, surrounded by a 50m-radius of slightly darker colour marking. More over a town can have one or more strongpoints (SPs, small cylinders on map).&lt;br /&gt;
+&lt;br /&gt;
+You have to capture these SPs (notice counter &apos;strongpoint&apos;), before you advance to the towncenter and finally capture the town by creating numerical superiority within the 50m radius of towncenter (notice counter &apos;town&apos;).&lt;br /&gt;
+&lt;br /&gt;
+Once a town is captured it will switch its colour marking to hatched green 600m-radius. Next to towncenter, a supplyvalue (SV) is displayed, e.g. 10/70. This SV can be increased by sending supplytrucks between MHQ or servicepoint (for reload) and the 50m-radius of towncenter. &lt;br /&gt;
+&lt;br /&gt;
+A fully &apos;pushed&apos; town creates a higher income of supplies and money for the &lt;br /&gt;
+commander and if town is attacked, there will spawn more and better units to defend it. &lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+Most of explanations refer to default parameters. If params are changed, some explanations are no longer valid. &lt;br /&gt;
+&lt;br /&gt;
+</English>
+        <French>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Villes&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Les villes sont signalées sur la carte par des cercles de 500 m. Les villes prenables proches de la ligne de front sont marquées en bleu ou rouge sur 400 m. Les hachures jaunes à 600 m signalent une période de protection après une capture. Les défenseurs apparaissent lorsqu&apos;une unité alliée franchit le rayon de 600 m.&lt;br/&gt;&lt;br/&gt;Prenez d&apos;abord les points fortifiés, puis obtenez la supériorité numérique à moins de 50 m du dépôt. Une ville prise passe aux hachures vertes. Les camions de ravitaillement se chargent au MHQ ou au point de service et déchargent près du dépôt. Une ville mieux ravitaillée produit plus de ressources et de meilleurs défenseurs. Les distances et règles correspondent aux paramètres par défaut.</French>
+        <German>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Städte&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Städte sind auf der Karte als Kreise mit 500 m Radius markiert. Angreifbare Städte an der Front sind blau oder rot auf 400 m markiert. Gelbe Schraffur auf 600 m zeigt eine Schutzzeit nach der Eroberung an. Verteidiger erscheinen, wenn eine verbündete Einheit die 600-m-Grenze überschreitet.&lt;br/&gt;&lt;br/&gt;Erobere zuerst die Stützpunkte und erreiche dann im Umkreis von 50 m um das Depot zahlenmäßige Überlegenheit. Eine eroberte Stadt wird grün schraffiert. Nachschub-Lkw laden am MHQ oder Wartungspunkt und entladen am Depot. Gut versorgte Städte liefern mehr Ressourcen und bessere Verteidiger. Die Angaben beziehen sich auf die Standardeinstellungen.</German>
+        <Italian>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Città&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Le città sono indicate da cerchi di 500 m. Quelle conquistabili vicino al fronte sono segnate in blu o rosso entro 400 m. Il tratteggio giallo entro 600 m indica la protezione dopo una conquista. I difensori appaiono quando un&apos;unità alleata supera il limite dei 600 m.&lt;br/&gt;&lt;br/&gt;Conquista prima i capisaldi, poi raggiungi la superiorità numerica entro 50 m dal deposito. Una città conquistata è tratteggiata in verde. I camion caricano rifornimenti al MHQ o al punto di servizio e scaricano al deposito. Una città rifornita fornisce più risorse e difensori migliori. Le indicazioni si riferiscono ai parametri predefiniti.</Italian>
+        <Russian>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Города&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Города обозначены кругами радиусом 500 м. Доступные для захвата города у линии фронта отмечены синим или красным кругом в 400 м. Жёлтая штриховка в радиусе 600 м означает период защиты после захвата. Защитники появляются, когда дружественный боец пересекает границу 600 м.&lt;br/&gt;&lt;br/&gt;Сначала захватите опорные пункты, затем получите численное превосходство в пределах 50 м от склада. Захваченный город штрихуется зелёным. Грузовики загружаются у MHQ или сервисного пункта и разгружаются у склада. Хорошо снабжаемый город даёт больше ресурсов и лучших защитников. Описание относится к стандартным настройкам.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HelpStructuresBody">
+        <English>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Base Structures and Functions&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+The Base Structures can be used for various purposes. &lt;br /&gt;
+As soon as the player is in range of a structure he may decide to purchase additional units or vehicles. &lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;t size=&apos;1.2&apos; color=&apos;#ffec1c&apos; align=&apos;left&apos;&gt;Mobile-Headquarters [MHQ]&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+Required to build base-structures.&lt;br /&gt;
+&lt;br /&gt;
+&lt;t size=&apos;1.2&apos; color=&apos;#ffec1c&apos; align=&apos;left&apos;&gt;CommandCenter [CC]&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+For players: &gt;&gt;WF-Menu Purchase Units (remote enabled)/ Tactical Center to order UAVs, Ammodrops,Arty, etc.&lt;br /&gt;
+for commander: &gt;&gt;WF-Menu Economy to sell Base-Structures and distribution income / Command Center to set Orders and Sqad-Respawn/ Upgrade-Menu to Make Upgrades for better equipment.&lt;br /&gt;
+&lt;br /&gt;
+&lt;t size=&apos;1.2&apos; color=&apos;#ffec1c&apos; align=&apos;left&apos;&gt;Barracks [B]&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+&gt;&gt;WF-Menu Purchase Gear (when player is in range of 120m)&lt;br /&gt;
+&gt;&gt;WF-Menu Purchase Units (normally in range of 120m - if Command Center exists, infantry can be purchased remote)&lt;br /&gt;
+- alternatively it is possible to purchase gear at the stairs of  captured towncenters.&lt;br /&gt;
+&lt;br /&gt;
+&lt;t size=&apos;1.2&apos; color=&apos;#ffec1c&apos; align=&apos;left&apos;&gt;Light-Factory [LF]&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+&gt;&gt;WF-Menu Purchase Units (normally in range of 120m - if Command Center exists, light vehicles can be purchased remote)&lt;br /&gt;
+- alternatively it is possible to purchase simple vehicles at the stairs of captured towncenters.&lt;br /&gt;
+&lt;br /&gt;
+&lt;t size=&apos;1.2&apos; color=&apos;#ffec1c&apos; align=&apos;left&apos;&gt;Heavy-Factory [HF]&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+&gt;&gt;WF-Menu Purchase Units (normally in range of 120m - if Command Center exists, Tanks can be purchased remote)&lt;br /&gt;
+&lt;br /&gt;
+&lt;t size=&apos;1.2&apos; color=&apos;#ffec1c&apos; align=&apos;left&apos;&gt;Air-Factory [AF]&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+&gt;&gt;WF-Menu Purchase Units (normally in range of 120m - if Command Center exists, helicopters can be purchased remote)&lt;br /&gt;
+notice: airplanes can be purchased at hangars (displayed with a green symbol at airfields on map), if airfactory exists.&lt;br /&gt;
+&lt;br /&gt;
+&lt;t size=&apos;1.2&apos; color=&apos;#ffec1c&apos; align=&apos;left&apos;&gt;Anti-Air-Radar [AA]&lt;/t&gt;&lt;br /&gt;
+Displays Enemy aircraft which fly about 30 meters on the map. (Red diamond icon) &lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;t size=&apos;1.2&apos; color=&apos;#ffec1c&apos; align=&apos;left&apos;&gt;Servicepoint&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+Reload and Refuel Supplytrucks.&lt;br /&gt;
+&gt;&gt;WF-Menu Servicepoint to Rearm, Refuel, Repair your Vehicle and Heal yourself and your units.&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+You may choose to buy a vehicle manned or empty (you may also buy a vehicle without a driver, gunner, commander or turrets and you can choose whether locked or  unlocked ).&lt;br /&gt;
+&lt;br /&gt;
+Usefull Fast Commands From Construction Menu:&lt;br /&gt;
+- Auto Wall Construction Mode -&gt; custom action 14&lt;br /&gt;
+- Auto Manning Defence Mode -&gt; custom action 16&lt;br /&gt;
+- Sell Fortification, Static Defence -&gt; custom action 17&lt;br /&gt;
+&lt;br /&gt;
+</English>
+        <French>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Bâtiments et fonctions de la base&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Le MHQ permet de construire la base. Le centre de commandement permet les achats à distance et les missions de drones, de ravitaillement et d&apos;artillerie. Le commandant y gère aussi les ordres et les points de réapparition. Les casernes, usines légères, lourdes et aériennes fournissent l&apos;infanterie, les véhicules légers, les chars et les hélicoptères. Leur portée habituelle est de 120 m. Vous pouvez aussi acheter de l&apos;équipement ou des véhicules simples auprès de certains dépôts capturés. Les avions s&apos;achètent aux hangars si une usine aérienne est disponible. Le radar antiaérien signale les appareils ennemis sur la carte. Le point de service permet de faire le plein, réarmer, réparer, soigner et recharger les camions de ravitaillement.&lt;br/&gt;&lt;br/&gt;Les véhicules sont disponibles vides ou avec équipage. Le menu de construction propose la construction automatique de murs (action 14), l&apos;occupation automatique des défenses (16) et la vente de fortifications (17).</French>
+        <German>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Basisgebäude und Funktionen&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Das MHQ ermöglicht den Basisbau. Mit der Kommandozentrale sind Fernkäufe sowie Drohnen-, Nachschub- und Artillerieeinsätze möglich. Der Kommandant verwaltet dort Befehle und Trupp-Wiedereinstiege. Kaserne, Leicht-, Schwer- und Flugzeugfabrik bieten Infanterie, leichte Fahrzeuge, Panzer und Hubschrauber. Die normale Reichweite liegt bei 120 m. An manchen eroberten Depots gibt es Ausrüstung und einfache Fahrzeuge. Flugzeuge gibt es an Hangars, wenn eine Flugzeugfabrik steht. Das Flugabwehrradar markiert Feindflugzeuge. Am Wartungspunkt kannst du auftanken, aufmunitionieren, reparieren, heilen und Nachschub-Lkw beladen.&lt;br/&gt;&lt;br/&gt;Fahrzeuge gibt es leer oder mit Besatzung. Im Baumenü stehen automatischer Mauerbau (Aktion 14), automatische Besetzung von Verteidigungen (16) und Verkauf von Befestigungen (17) zur Verfügung.</German>
+        <Italian>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Strutture e funzioni della base&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Il MHQ consente di costruire la base. Il centro di comando permette acquisti a distanza, missioni UAV, rifornimenti e artiglieria. Il comandante gestisce anche ordini e rientro della squadra. Caserma, fabbrica leggera, pesante e aerea forniscono fanteria, veicoli leggeri, carri ed elicotteri. Il raggio normale è di 120 m. Alcuni depositi conquistati offrono equipaggiamento e veicoli semplici. Gli aerei si acquistano negli hangar se esiste una fabbrica aerea. Il radar antiaereo segnala i velivoli nemici sulla mappa. Il punto di servizio consente di rifornire, riarmare, riparare, curare e caricare i camion.&lt;br/&gt;&lt;br/&gt;I veicoli si acquistano vuoti o con equipaggio. Il menu costruzione offre muri automatici (azione 14), occupazione automatica delle difese (16) e vendita delle fortificazioni (17).</Italian>
+        <Russian>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Здания и возможности базы&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;MHQ позволяет строить базу. Командный центр открывает дистанционные покупки и применение БПЛА, сброс боеприпасов и артиллерию. Командир также назначает приказы и точки возрождения отряда. Казарма, лёгкий, тяжёлый и авиационный заводы дают пехоту, лёгкие машины, танки и вертолёты. Обычная дальность доступа — 120 м. У некоторых захваченных складов продаются снаряжение и простая техника. Самолёты продаются в ангарах при наличии авиационного завода. Радар ПВО отмечает вражескую авиацию. На сервисном пункте можно заправлять, ремонтировать, пополнять боезапас, лечиться и загружать грузовики.&lt;br/&gt;&lt;br/&gt;Техника продаётся с экипажем или без. В меню строительства доступны автоматическая постройка стен (действие 14), автоматическое занятие обороны (16) и продажа укреплений (17).</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HelpMissionBody">
+        <English>&lt;br /&gt;
+&lt;t size=&apos;1.2&apos; color=&apos;#2394ef&apos; align=&apos;center&apos;&gt;Warfare WASP-AWESOME EDITION | v48 | - CO - Chernarus&lt;/t&gt;&lt;br /&gt;
+&lt;t align=&apos;center&apos;&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;img size=&apos;8&apos; image=&apos;Textures\logo1.paa&apos;/&gt;
+&lt;br/&gt;
+&lt;br/&gt;
+-The Mission is currently at version 48
+&lt;br/&gt;
+&lt;br/&gt;
+-This is not the original version of Benny!
+&lt;br/&gt;
+-The original was created by Benny.
+&lt;br/&gt;
+-Big thanks to him!
+&lt;br/&gt;
+&lt;br/&gt;
+&lt;br/&gt;
+Changelog (48): &lt;br/&gt;
+- Added max limit parameter in mission list of parameters (default 40000)
+- Added an unique mark on map for salvage trucks &lt;br/&gt;
+- Added yellow marks for friendly ambulance on map &lt;br/&gt;
+- Fixed often calls to db with updating of current match round &lt;br/&gt;
+- Fixed crew(in tanks, apcs) vulnerability from HE rounds &lt;br/&gt;
+- Added nvg for opfor bots &lt;br/&gt;
+- Added fast key description in help menu (Base Structures section) for construction menu &lt;br/&gt;
+- Added small resistance bases (only barracks) that randomly appear on map &lt;br/&gt;
+- Decreased amount of bots for player from 16 to 10 in parameter list &lt;br/&gt;
+- Added HC support for static defence on bases and in res rowns &lt;br/&gt;
+- Added dynamic defender resp in town according current upgrade level on team side &lt;br/&gt;
+- Added switcher to enable/disable auto wall construction around base structures (user/custom action 14)&lt;br/&gt;
+- Enabled friendly ai tacking on map&lt;br/&gt;
+Changelog (47): &lt;br/&gt;
+- Added item&apos;s cleaners and their settings in parameter list (GLOBAL section); &lt;br/&gt;
+- Added a message of what upgrade was started in team of player; &lt;br/&gt;
+- Added a restriction to build structures, statics and fortifications on base of an enemy team is around (250m radius); &lt;br/&gt;
+- Removed Artillery Computer from parameter list;&lt;br/&gt;
+- Fixed rocket glitch of AT missiles; &lt;br/&gt;
+- Added feature to assign a new commander without voting (works only for current commanders in teams); &lt;br/&gt;
+- Fixed set of script errrors on server and client sides; &lt;br/&gt;
+- Added logginf for money transfer, commander&apos;s voting; &lt;br/&gt;
+- Fixed HE shells of the 30mm cannons &lt;br/&gt;
+- Fixed Reflex for T90. Fast reloading time &lt;br/&gt;
+- Fixed TOW from ERA-Bradley is too powerfull &lt;br/&gt;
+- Fixed Players who leave stay at the map with their Icon &lt;br/&gt;
+- Fixed Some Upgrades at Blufor costs money &lt;br/&gt;
+- Fixed Selling factories gives 100% supplys back &lt;br/&gt;
+- Max suppluy limit is 50000 &lt;br/&gt;
+- Fixed mine bug &lt;br/&gt;
+- Added camos for btr60 and opf t34 &lt;br/&gt;
+- Removed tanks from start vehicles &lt;br/&gt;
+- Decreased damage for structures by shilka and tunga &lt;br/&gt;
+&lt;br/&gt;
+&lt;br/&gt;
+&lt;br/&gt;
+</English>
+        <French>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Warfare WASP-AWESOME EDITION v48&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;&lt;img size=&apos;8&apos; image=&apos;Textures\logo1.paa&apos;/&gt;&lt;br/&gt;&lt;br/&gt;Mission en version 48, adaptée de la version originale de Benny. Merci à lui !&lt;br/&gt;&lt;br/&gt;Version 48 : plafond configurable de 40 000 ; marqueurs pour camions de récupération et ambulances alliées ; optimisation des écritures de partie ; protection des équipages contre les obus HE ; vision nocturne pour l&apos;IA OPFOR ; raccourcis du menu de construction ; petites casernes de la résistance aléatoires ; limite d&apos;IA réduite de 16 à 10 ; client sans interface pour les défenses fixes ; défenseurs de villes adaptés aux améliorations ; murs automatiques (action 14) ; suivi de l&apos;IA alliée sur la carte.&lt;br/&gt;&lt;br/&gt;Version 47 : nettoyage configurable des objets ; annonces d&apos;amélioration ; interdiction de construire dans un rayon de 250 m d&apos;une base ennemie ; retrait du paramètre ordinateur d&apos;artillerie ; corrections des missiles antichars, des scripts et des obus HE de 30 mm ; remplacement du commandant sans vote ; journalisation des transferts et votes ; rechargement du Refleks du T-90 corrigé ; puissance du TOW du Bradley ERA réduite ; correction des icônes de joueurs déconnectés et des coûts BLUFOR ; revente des usines à 100 % ; plafond de ravitaillement de 50 000 ; correction des mines ; camouflages BTR-60 et T-34 ; retrait des chars de départ ; dégâts des Shilka et Tunguska aux bâtiments réduits.</French>
+        <German>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Warfare WASP-AWESOME EDITION v48&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;&lt;img size=&apos;8&apos; image=&apos;Textures\logo1.paa&apos;/&gt;&lt;br/&gt;&lt;br/&gt;Mission in Version 48, basierend auf Benny&apos;s Original. Vielen Dank an Benny!&lt;br/&gt;&lt;br/&gt;Version 48: einstellbares Maximum von 40.000; Kartenmarker für Berge-Lkw und eigene Ambulanzen; weniger Datenbankzugriffe für die Spielrunde; Schutz von Besatzungen vor HE-Geschossen; Nachtsicht für OPFOR-KI; Baumenü-Tastenkürzel; zufällige kleine Widerstandskasernen; KI-Limit von 16 auf 10 gesenkt; Headless-Client für stationäre Verteidigung; Stadtverteidiger abhängig von Aufrüstungen; automatischer Mauerbau (Aktion 14); eigene KI auf der Karte sichtbar.&lt;br/&gt;&lt;br/&gt;Version 47: einstellbare Objektbereinigung; Aufrüstungsmeldungen; Bauverbot im Umkreis von 250 m um Feindbasen; Artilleriecomputer-Parameter entfernt; Fehlerbehebung bei Panzerabwehrraketen, Skripten und 30-mm-HE; Kommandantenwechsel ohne Wahl; Protokolle für Geldtransfers und Wahlen; T-90-Refleks-Nachladezeit korrigiert; ERA-Bradley-TOW abgeschwächt; Korrekturen bei Symbolen getrennter Spieler und BLUFOR-Aufrüstungskosten; 100 % Rückerstattung beim Fabrikverkauf; Nachschublimit 50.000; Minenfehler behoben; Tarnungen für BTR-60 und T-34; keine Startpanzer; geringerer Gebäudeschaden durch Shilka und Tunguska.</German>
+        <Italian>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Warfare WASP-AWESOME EDITION v48&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;&lt;img size=&apos;8&apos; image=&apos;Textures\logo1.paa&apos;/&gt;&lt;br/&gt;&lt;br/&gt;Missione alla versione 48, basata sull&apos;originale di Benny. Grazie a Benny!&lt;br/&gt;&lt;br/&gt;Versione 48: limite configurabile di 40.000; indicatori per camion da recupero e ambulanze alleate; meno accessi al database per il turno; protezione degli equipaggi dai colpi HE; visori notturni per l&apos;IA OPFOR; scorciatoie di costruzione; piccole caserme casuali della resistenza; limite IA ridotto da 16 a 10; client senza interfaccia per le difese statiche; difensori delle città in base ai potenziamenti; muri automatici (azione 14); tracciamento dell&apos;IA alleata sulla mappa.&lt;br/&gt;&lt;br/&gt;Versione 47: pulizia degli oggetti configurabile; notifiche dei potenziamenti; divieto di costruzione entro 250 m da basi nemiche; rimozione del parametro del computer d&apos;artiglieria; correzioni a missili anticarro, script e proiettili HE da 30 mm; sostituzione del comandante senza voto; registri dei trasferimenti e delle votazioni; correzione della ricarica Refleks del T-90; TOW del Bradley ERA ridimensionato; correzioni alle icone dei disconnessi e ai costi BLUFOR; rimborso del 100% vendendo fabbriche; limite rifornimenti di 50.000; correzione mine; mimetiche per BTR-60 e T-34; rimossi i carri iniziali; ridotti i danni di Shilka e Tunguska agli edifici.</Italian>
+        <Russian>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Warfare WASP-AWESOME EDITION v48&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;&lt;img size=&apos;8&apos; image=&apos;Textures\logo1.paa&apos;/&gt;&lt;br/&gt;&lt;br/&gt;Версия миссии 48, основана на оригинальной работе Benny. Спасибо ему!&lt;br/&gt;&lt;br/&gt;Версия 48: настраиваемый лимит 40 000; отметки машин эвакуации и дружественных санитарных машин; меньше обращений к базе данных для обновления матча; защита экипажей от фугасных снарядов; приборы ночного видения ИИ OPFOR; клавиши меню строительства; случайные небольшие казармы сопротивления; лимит ИИ снижен с 16 до 10; клиент без интерфейса для стационарной обороны; защитники городов зависят от улучшений; автоматические стены (действие 14); отслеживание дружественного ИИ на карте.&lt;br/&gt;&lt;br/&gt;Версия 47: настраиваемая очистка объектов; уведомления об улучшениях; запрет на строительство в пределах 250 м от вражеской базы; убран параметр артиллерийского компьютера; исправлены противотанковые ракеты, сценарии и 30-мм фугасные снаряды; смена командира без голосования; журналы переводов денег и голосования; исправлена перезарядка «Рефлекса» Т-90; ослаблен TOW Bradley ERA; исправлены отметки вышедших игроков и стоимость улучшений BLUFOR; при продаже завода возвращается 100%; предел снабжения 50 000; исправлены мины; камуфляж БТР-60 и Т-34; убраны стартовые танки; снижен урон «Шилки» и «Тунгуски» по зданиям.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_HelpRulesBody">
+        <English>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;SERVER RULES&lt;/t&gt;&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+The following penalty scale represents the maximum penalty admins may give for breaching of rules: &lt;br /&gt;
+- Teamkilling, Stealing or destroying teammates property without compensation: 1) kick 2) !btk 1h ban 3) 2 weeks timeban &lt;br /&gt;
+- Intentional(attempted) HQ-Teamkill: 2 weeks timeban &lt;br /&gt;
+- Entering HQ without beeing commander: kick &lt;br /&gt;
+- Insults aiming at players real life: 1) warnings, 2) kick &lt;br /&gt;
+- Racism 1) kick 2) 2 weeks timeban &lt;br /&gt;
+- Bugusing*: 1) kick 2) 2 weeks timeban &lt;br /&gt;
+- Hacking: ban &lt;br /&gt;
+- Producing factories (B,LF,HF,AF) must have an entrance 1) warning 2) kick 3) 2 weeks timeban &lt;br /&gt;
+- You may not stack a WF-building (HQ,B,LF,HF,AF,S,C,AAR) inside enviroment objects to more than 50%.  1) warning 2) kick 3) 2 weeks timeban &lt;br /&gt;
+ &lt;br/&gt;
+&lt;br/&gt;
+&lt;br/&gt;</English>
+        <French>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Règles du serveur&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Sanctions maximales :&lt;br/&gt;• Tuer un allié, voler ou détruire ses biens sans compensation : expulsion, bannissement d&apos;une heure (!btk), puis deux semaines.&lt;br/&gt;• Destruction volontaire ou tentative de destruction du QG allié : bannissement de deux semaines.&lt;br/&gt;• Entrer dans le QG sans être commandant : expulsion.&lt;br/&gt;• Insultes visant la vie privée : avertissement, puis expulsion.&lt;br/&gt;• Racisme ou exploitation de bugs : expulsion, puis bannissement de deux semaines.&lt;br/&gt;• Piratage : bannissement.&lt;br/&gt;• Les usines B, LF, HF et AF doivent avoir une entrée. Les bâtiments WF HQ, B, LF, HF, AF, S, C et AAR ne doivent pas être imbriqués à plus de 50 % dans le décor. Sanctions : avertissement, expulsion, puis bannissement de deux semaines.</French>
+        <German>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Serverregeln&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Höchststrafen:&lt;br/&gt;• Teamkills, Diebstahl oder Zerstörung von Eigentum ohne Entschädigung: Kick, eine Stunde Sperre (!btk), dann zwei Wochen Sperre.&lt;br/&gt;• Absichtliche oder versuchte Zerstörung des eigenen HQ: zwei Wochen Sperre.&lt;br/&gt;• HQ ohne Kommandantenrolle betreten: Kick.&lt;br/&gt;• Persönliche Beleidigungen: Verwarnung, dann Kick.&lt;br/&gt;• Rassismus oder Bugusing: Kick, dann zwei Wochen Sperre.&lt;br/&gt;• Hacking: Sperre.&lt;br/&gt;• Fabriken B, LF, HF und AF müssen einen Eingang haben. WF-Gebäude HQ, B, LF, HF, AF, S, C und AAR dürfen sich zu höchstens 50 % mit Umgebungsobjekten überschneiden. Strafen: Verwarnung, Kick, dann zwei Wochen Sperre.</German>
+        <Italian>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Regole del server&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Sanzioni massime:&lt;br/&gt;• Uccidere alleati, rubare o distruggere le loro proprietà senza compensazione: espulsione, ban di un&apos;ora (!btk), poi ban di due settimane.&lt;br/&gt;• Distruggere o tentare di distruggere intenzionalmente il QG alleato: ban di due settimane.&lt;br/&gt;• Entrare nel QG senza essere comandante: espulsione.&lt;br/&gt;• Insulti sulla vita privata: avviso, poi espulsione.&lt;br/&gt;• Razzismo o abuso di bug: espulsione, poi ban di due settimane.&lt;br/&gt;• Hacking: ban.&lt;br/&gt;• Le fabbriche B, LF, HF e AF devono avere un ingresso. Le strutture WF HQ, B, LF, HF, AF, S, C e AAR non devono sovrapporsi a oggetti ambientali per oltre il 50%. Sanzioni: avviso, espulsione, poi ban di due settimane.</Italian>
+        <Russian>&lt;t size=&apos;1.4&apos; color=&apos;#2394ef&apos; underline=&apos;true&apos;&gt;Правила сервера&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Максимальные наказания:&lt;br/&gt;• Убийство союзников, кража или уничтожение их имущества без возмещения: отключение, бан на час (!btk), затем бан на две недели.&lt;br/&gt;• Умышленное уничтожение или попытка уничтожения союзного штаба: бан на две недели.&lt;br/&gt;• Вход в штаб без роли командира: отключение.&lt;br/&gt;• Оскорбления, касающиеся личной жизни: предупреждение, затем отключение.&lt;br/&gt;• Расизм или использование ошибок игры: отключение, затем бан на две недели.&lt;br/&gt;• Взлом: бан.&lt;br/&gt;• Заводы B, LF, HF и AF должны иметь вход. Здания WF HQ, B, LF, HF, AF, S, C и AAR не должны перекрываться с объектами окружения более чем на 50%. Наказания: предупреждение, отключение, затем бан на две недели.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobBudgetLabel">
+        <English>FOB Budget: $%1</English>
+        <French>Budget de la FOB : $%1</French>
+        <German>FOB-Budget: $%1</German>
+        <Italian>Bilancio della FOB: $%1</Italian>
+        <Russian>Бюджет базы: $%1</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AmbulanceHelp">
+        <English>Ambulances are important vehicles because they can be used as mobile respawn points. &lt;br/&gt; &lt;br/&gt;You can see the current maximum allowed respawn range from any friendly ambulance from &gt;&gt; WF Menu -&gt; Factory Upgrade -&gt; Ambulance Range upgrade.</English>
+        <French>Les ambulances servent de points de réapparition mobiles.&lt;br/&gt;&lt;br/&gt;Le rayon maximal d&apos;une ambulance alliée est indiqué dans Menu WF → Améliorations → Portée des ambulances.</French>
+        <German>Ambulanzen dienen als mobile Wiedereinstiegspunkte.&lt;br/&gt;&lt;br/&gt;Die maximale Reichweite verbündeter Ambulanzen steht im WF-Menü unter Fabrikaufrüstung → Ambulanzreichweite.</German>
+        <Italian>Le ambulanze sono punti di rientro mobili.&lt;br/&gt;&lt;br/&gt;Controlla la distanza massima delle ambulanze alleate nel menu WF → Potenziamenti → Portata ambulanze.</Italian>
+        <Russian>Санитарные машины служат мобильными точками возрождения.&lt;br/&gt;&lt;br/&gt;Максимальную дальность возрождения у дружественной машины можно посмотреть в меню WF → Улучшения → Дальность санитарных машин.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_RepairTruckHelp">
+        <English>Repair trucks are special vehicles that can be used to build static structures and weapons. They are especially useful for advanced tactics. &lt;br/&gt; &lt;br/&gt;Get in driver seat of your repair truck and open action menu (mouse scroll). You should see the repair truck build menu option, select it and start building!</English>
+        <French>Les camions de réparation construisent des structures et des armes fixes.&lt;br/&gt;&lt;br/&gt;Depuis le siège conducteur, ouvrez le menu d&apos;action avec la molette, puis sélectionnez le menu de construction du camion.</French>
+        <German>Reparatur-Lkw können Bauwerke und stationäre Waffen errichten.&lt;br/&gt;&lt;br/&gt;Setz dich auf den Fahrersitz, öffne das Aktionsmenü mit dem Mausrad und wähle das Baumenü des Lkw.</German>
+        <Italian>I camion di riparazione possono costruire strutture e armi fisse.&lt;br/&gt;&lt;br/&gt;Siediti al posto di guida, apri il menu azioni con la rotellina e seleziona il menu costruzione del camion.</Italian>
+        <Russian>Ремонтные грузовики могут строить сооружения и стационарное оружие.&lt;br/&gt;&lt;br/&gt;Сядьте за руль, откройте меню действий колёсиком мыши и выберите меню строительства грузовика.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_SupplyTruckHelp">
+        <English>Supply trucks can be used to boost the supply income of your team. &lt;br/&gt; &lt;br/&gt;You can collect extra supply by driving to friendly town center (next to main depot of town), getting out of your supply truck, aiming at it and using action menu (mouse scroll) -&gt; LOAD SUPPLIES... Then just drive next to friendly Command Center (marked with C) on map. &lt;br/&gt; &lt;br/&gt; Note that you need to have selected Support slot/class in server lobby. &lt;br/&gt;&lt;br/&gt;Support class players can also construct FOBs with supply truck.</English>
+        <French>Les camions de ravitaillement augmentent les revenus de l&apos;équipe.&lt;br/&gt;&lt;br/&gt;Près du dépôt d&apos;une ville alliée, descendez, visez le camion et sélectionnez « Charger le ravitaillement ». Conduisez ensuite au centre de commandement (C). Choisissez la classe Soutien dans le lobby. Elle peut aussi construire des FOB avec le camion.</French>
+        <German>Nachschub-Lkw erhöhen die Einnahmen des Teams.&lt;br/&gt;&lt;br/&gt;Steige am Depot einer verbündeten Stadt aus, visiere den Lkw an und wähle „Nachschub laden“. Fahre danach zur Kommandozentrale (C). Wähle im Lobby die Unterstützungsklasse. Sie kann mit dem Lkw auch FOBs bauen.</German>
+        <Italian>I camion di rifornimento aumentano le risorse della squadra.&lt;br/&gt;&lt;br/&gt;Scendi vicino al deposito di una città alleata, mira al camion e seleziona «Carica rifornimenti». Poi dirigiti al centro di comando (C). Seleziona Supporto nella lobby. Il Supporto può anche costruire FOB con il camion.</Italian>
+        <Russian>Грузовики снабжения повышают доход команды.&lt;br/&gt;&lt;br/&gt;У склада дружественного города выйдите из кабины, наведитесь на грузовик и выберите «Загрузить припасы». Затем доставьте их к командному центру (C). В лобби выберите класс поддержки. Он также может строить передовые базы с помощью грузовика.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_ArtilleryHelp">
+        <English>Artillery units can be used by placing AI in artillery unit&apos;s gunner seat. &lt;br/&gt; &lt;br/&gt;For your convenience, there will be an AI in gunner seat in vehicles that you buy, unless you change the default selections. &lt;br/&gt; &lt;br/&gt;You can call an artillery strike via &gt;&gt; WF menu -&gt; Tactical Center. &lt;br/&gt; &lt;br/&gt;You need to select the correct artillery type, set target radius, set the arty strike center point (within allowed range) and finally, call the arty strike. &lt;br/&gt;&lt;br/&gt;Note that there are static arty units as well. You can build them with repair truck or as the commander of your side.</English>
+        <French>Placez un soldat IA au poste de tireur. Les véhicules achetés en ont un par défaut, sauf réglage contraire.&lt;br/&gt;&lt;br/&gt;Dans Menu WF → Centre tactique, choisissez le type d&apos;artillerie, le rayon et le centre de la cible à portée, puis demandez le tir. Les pièces statiques peuvent être construites avec un camion de réparation ou par le commandant.</French>
+        <German>Setze eine KI-Einheit auf den Richtschützensitz. Gekaufte Fahrzeuge haben standardmäßig einen KI-Richtschützen, sofern du die Auswahl nicht änderst.&lt;br/&gt;&lt;br/&gt;Wähle im WF-Menü → Taktikzentrale Artillerietyp, Zielradius und Zielpunkt innerhalb der Reichweite. Fordere dann den Beschuss an. Stationäre Geschütze können Reparatur-Lkw oder der Kommandant bauen.</German>
+        <Italian>Metti un soldato IA al posto del cannoniere. I veicoli acquistati ne hanno uno per impostazione predefinita.&lt;br/&gt;&lt;br/&gt;In Menu WF → Centro tattico, scegli tipo di artiglieria, raggio e centro del bersaglio entro portata, poi richiedi il tiro. I pezzi fissi si costruiscono con un camion di riparazione o come comandante.</Italian>
+        <Russian>Назначьте бойца ИИ на место наводчика. При покупке техники он назначается по умолчанию.&lt;br/&gt;&lt;br/&gt;В меню WF → Тактический центр выберите тип артиллерии, радиус и центр цели в пределах дальности, затем вызовите огонь. Стационарные орудия строит командир или ремонтный грузовик.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_TdCreateGroups">
+        <English>TD Test: create 50 %1 groups on HC</English>
+        <French>Test TD : créer 50 groupes %1 sur le client sans interface</French>
+        <German>TD-Test: 50 %1-Gruppen auf dem HC erstellen</German>
+        <Italian>Test TD: crea 50 gruppi %1 sul client senza interfaccia</Italian>
+        <Russian>Тест TD: создать 50 групп %1 на клиенте без интерфейса</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_TdDeleteGroups">
+        <English>TD Test: delete artificial %1 groups</English>
+        <French>Test TD : supprimer les groupes %1 artificiels</French>
+        <German>TD-Test: Künstliche %1-Gruppen löschen</German>
+        <Italian>Test TD: elimina i gruppi %1 artificiali</Italian>
+        <Russian>Тест TD: удалить искусственные группы %1</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_TdDeleteAll">
+        <English>TD Test: delete all artificial groups</English>
+        <French>Test TD : supprimer tous les groupes artificiels</French>
+        <German>TD-Test: Alle künstlichen Gruppen löschen</German>
+        <Italian>Test TD: elimina tutti i gruppi artificiali</Italian>
+        <Russian>Тест TD: удалить все искусственные группы</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_TdCount">
+        <English>TD Test: print HC group count</English>
+        <French>Test TD : afficher le nombre de groupes du client sans interface</French>
+        <German>TD-Test: Anzahl der HC-Gruppen anzeigen</German>
+        <Italian>Test TD: mostra il numero di gruppi sul client senza interfaccia</Italian>
+        <Russian>Тест TD: показать число групп на клиенте без интерфейса</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AvailableItems">
+        <English>Available Items :</English>
+        <French>Articles disponibles :</French>
+        <German>Verfügbare Gegenstände:</German>
+        <Italian>Articoli disponibili:</Italian>
+        <Russian>Доступные предметы:</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_FobGearBudget">
+        <English>FOB Budget</English>
+        <French>Budget de la FOB</French>
+        <German>FOB-Budget</German>
+        <Italian>Bilancio della FOB</Italian>
+        <Russian>Бюджет базы</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_MyFunds">
+        <English>My Funds</English>
+        <French>Mon argent</French>
+        <German>Mein Geld</German>
+        <Italian>I miei fondi</Italian>
+        <Russian>Мои деньги</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_GearCost">
+        <English>Gear Cost:</English>
+        <French>Coût de l&apos;équipement :</French>
+        <German>Ausrüstungskosten:</German>
+        <Italian>Costo dell&apos;equipaggiamento:</Italian>
+        <Russian>Стоимость снаряжения:</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_SpottedMarker">
+        <English>SPOTTED: %1</English>
+        <French>REPÉRÉ : %1</French>
+        <German>GESPOTTET: %1</German>
+        <Italian>AVVISTATO: %1</Italian>
+        <Russian>ОБНАРУЖЕН: %1</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AttackModeStarted">
+        <English>Commander has activated heavy attack mode! You get %1 %2 discount from all units for the next %3 minutes!</English>
+        <French>Le commandant a activé le mode d&apos;attaque lourde ! Toutes les unités coûtent %1 %2 de moins pendant %3 min.</French>
+        <German>Der Kommandant hat den schweren Angriffsmodus aktiviert! Du erhältst %3 Min. lang %1 %2 Rabatt auf alle Einheiten.</German>
+        <Italian>Il comandante ha attivato l&apos;attacco pesante! Tutte le unità costano il %1 %2 in meno per %3 min.</Italian>
+        <Russian>Командир активировал режим тяжёлой атаки! Все бойцы и техника дешевле на %1 %2 в течение %3 мин.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AttackModeActive">
+        <English>Your team is currently in heavy attack mode! Buy units with discount before the time runs out!</English>
+        <French>Votre équipe est en mode d&apos;attaque lourde ! Profitez de la remise sur les unités avant la fin du mode.</French>
+        <German>Dein Team ist im schweren Angriffsmodus! Kaufe Einheiten zum Rabattpreis, bevor die Zeit abläuft.</German>
+        <Italian>La tua squadra è in modalità attacco pesante! Acquista unità scontate prima che scada il tempo.</Italian>
+        <Russian>Ваша команда в режиме тяжёлой атаки! Покупайте бойцов и технику со скидкой, пока действует режим.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AttackModeEnded">
+        <English>Your team&apos;s attack mode has ended.</English>
+        <French>Le mode d&apos;attaque de votre équipe est terminé.</French>
+        <German>Der Angriffsmodus deines Teams ist beendet.</German>
+        <Italian>La modalità d&apos;attacco della tua squadra è terminata.</Italian>
+        <Russian>Режим атаки вашей команды завершён.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DisbandNoGroupAi">
+        <English>Disband: no AI in your group.</English>
+        <French>Dissolution : aucun soldat IA dans votre groupe.</French>
+        <German>Auflösen: Keine KI-Einheit in deiner Gruppe.</German>
+        <Italian>Congedo: nessuna unità IA nel tuo gruppo.</Italian>
+        <Russian>Роспуск: в вашей группе нет бойцов ИИ.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DisbandNoNearbyAi">
+        <English>Disband: no AI from your group near this map click.</English>
+        <French>Dissolution : aucune unité IA de votre groupe près de ce point.</French>
+        <German>Auflösen: Keine KI-Einheit deiner Gruppe nahe diesem Kartenpunkt.</German>
+        <Italian>Congedo: nessuna unità IA del tuo gruppo vicino al punto selezionato.</Italian>
+        <Russian>Роспуск: рядом с выбранной точкой нет бойцов ИИ вашей группы.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DisbandSelf">
+        <English>Disband: you cannot disband yourself.</English>
+        <French>Dissolution : vous ne pouvez pas vous renvoyer vous-même.</French>
+        <German>Auflösen: Du kannst dich nicht selbst entlassen.</German>
+        <Italian>Congedo: non puoi congedare te stesso.</Italian>
+        <Russian>Роспуск: нельзя распустить самого себя.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DisbandPlayer">
+        <English>Disband: player units are protected.</English>
+        <French>Dissolution : les unités des joueurs sont protégées.</French>
+        <German>Auflösen: Spielereinheiten sind geschützt.</German>
+        <Italian>Congedo: le unità dei giocatori sono protette.</Italian>
+        <Russian>Роспуск: бойцы игроков защищены.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DisbandPlayable">
+        <English>Disband: playable units are protected.</English>
+        <French>Dissolution : les unités jouables sont protégées.</French>
+        <German>Auflösen: Spielbare Einheiten sind geschützt.</German>
+        <Italian>Congedo: le unità giocabili sono protette.</Italian>
+        <Russian>Роспуск: игровые бойцы защищены.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DisbandOtherGroup">
+        <English>Disband: this unit is not in your group.</English>
+        <French>Dissolution : cette unité n&apos;est pas dans votre groupe.</French>
+        <German>Auflösen: Diese Einheit gehört nicht zu deiner Gruppe.</German>
+        <Italian>Congedo: questa unità non è nel tuo gruppo.</Italian>
+        <Russian>Роспуск: этот боец не входит в вашу группу.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_DisbandDead">
+        <English>Disband: this unit is already dead.</English>
+        <French>Dissolution : cette unité est déjà morte.</French>
+        <German>Auflösen: Diese Einheit ist bereits tot.</German>
+        <Italian>Congedo: questa unità è già morta.</Italian>
+        <Russian>Роспуск: этот боец уже погиб.</Russian>
+    </Key>
     </Container>
   </Package>
 </Project>

@@ -27,7 +27,7 @@ _fob setVariable ["wfbe_fob_cash", 0, true];
 
 ["INFORMATION", Format ["FOB_OnKilled.sqf: [%1] FOB near %2 was destroyed, $%3 budget lost.", str _side, _townName, _cash]] Call WFBE_CO_FNC_LogContent;
 
-[_side, "HandleSpecial", ["fob-message", Format ["Our FOB near %1 has been destroyed! Its $%2 budget is lost.", _townName, _cash]]] Call WFBE_CO_FNC_SendToClients;
+[_side, "HandleSpecial", ["fob-message", ["STR_WF_Loc_FobLostAnnounce", _townName, _cash]]] Call WFBE_CO_FNC_SendToClients;
 
 //--- Destroyed from a vehicle: credit a player of its crew, gunner first.
 if (!isNull _killer && !(_killer isKindOf "Man")) then {

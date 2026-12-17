@@ -109,13 +109,13 @@ _martyServiceStartBatch = {
 	_spType = _this select 4;
 	_label = _this select 5;
 
-	if ((count _batch) == 0) exitWith {hint Format ["No units eligible for %1 all.", _label]};
+	if ((count _batch) == 0) exitWith {hint Format [(localize "STR_WF_Loc_ServiceNoUnits"), _label]};
 
 	_funds = Call GetPlayerFunds;
-	if (_funds < _price) exitWith {hint Format ["Not enough funds for %1 all: $%2 needed.", _label, _price - _funds]};
+	if (_funds < _price) exitWith {hint Format [(localize "STR_WF_Loc_ServiceNoFunds"), _label, _price - _funds]};
 
 	-_price Call ChangePlayerFunds;
-	hint Format ["%1 all queued: %2 units for $%3.", _label, (count _batch), _price];
+	hint Format [(localize "STR_WF_Loc_ServiceQueued"), _label, (count _batch), _price];
 
 	[_batch,_action,_typeRepair,_spType] Spawn {
 		Private ["_action","_batch","_i","_item","_spType","_supports","_typeRepair","_veh"];

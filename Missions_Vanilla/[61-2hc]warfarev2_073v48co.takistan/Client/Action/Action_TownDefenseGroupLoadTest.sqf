@@ -13,4 +13,4 @@ _count = _args select 2;
 if !(WF_Debug) exitWith {};
 
 ["RequestSpecial", ["td-group-load-test", _mode, _sideName, _count, player]] Call WFBE_CO_FNC_SendToServer;
-systemChat Format ["TD Test requested: %1 %2 groups on HC", _mode, _sideName];
+systemChat Format [(localize "STR_WF_Loc_TdRequest"), _mode, _sideName];

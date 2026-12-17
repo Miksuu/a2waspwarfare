@@ -6,7 +6,7 @@ _vehicle = _this select 1;
 if (vehicle player == _vehicle) then {
 
 	while {!(isNull _projectile)} do {
-		["INCOMING MISSILE!"] call TitleTextMessage;
+		[(localize "STR_WF_Loc_IncomingMissile")] call TitleTextMessage;
 		sleep 0.4;
 	};
 	

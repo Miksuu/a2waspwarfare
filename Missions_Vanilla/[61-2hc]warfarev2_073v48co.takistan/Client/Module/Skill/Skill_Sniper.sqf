@@ -13,7 +13,7 @@ _screenPos = screenToWorld [0.5,0.5];
 _markerName = Format ["Spot%1",markerID];
 createMarkerLocal [_markerName,_screenPos];
 _markertime = [daytime] call bis_fnc_timetostring;
-_markerName setMarkerText Format ['SPOTTED: %1',_markertime];
+_markerName setMarkerText Format [localize "STR_WF_Loc_SpottedMarker",_markertime];
 _markerName setMarkerTypeLocal "mil_destroy";
 _markerName setMarkerColorLocal "ColorRed";
 _markerName setMarkerSizeLocal [0.5,0.5];

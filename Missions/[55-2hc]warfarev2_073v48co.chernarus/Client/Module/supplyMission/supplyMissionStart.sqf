@@ -4,7 +4,7 @@ _sourceTown = call GetClosestFriendlyLocation;
 if (isNull _sourceTown || {player distance _sourceTown >= 70}) exitWith {};
 _truck = call WFBE_CL_FNC_FindSupplyMissionTruck;
 if (isNull _truck) exitWith {
-	"Aim at the supply truck you want to load from within 50 meters." call GroupChatMessage;
+	(localize "STR_WF_Loc_SupplyAim") call GroupChatMessage;
 };
 
 WFBE_Client_PV_SupplyMissionStarted = [player, _truck, _sourceTown];

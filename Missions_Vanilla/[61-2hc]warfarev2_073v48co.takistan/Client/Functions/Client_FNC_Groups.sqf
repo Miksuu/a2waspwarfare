@@ -9,14 +9,14 @@ WFBE_CL_FNC_Groups_JoinAccepted = {
 	Private ["_group"];
 	_group = _this select 0;
 	WFBE_Client_PendingRequests = [];//--- Flush all existing requests.
-	hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>Your request to join the the group <t color='#BD63F5'>%1</t> has been <t color='#B6F563'>Accepted</t>.</t>", _group];
+	hint parseText Format[(localize "STR_WF_Loc_GroupAccepted"), _group];
 };
 
 //--- The client join request has been denied.
 WFBE_CL_FNC_Groups_JoinDenied = {
 	Private ["_group"];
 	_group = _this select 0;
-	hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>Your request to join the the group <t color='#BD63F5'>%1</t> has been <t color='#B6F563'>Denied</t>.</t>", _group];
+	hint parseText Format[(localize "STR_WF_Loc_GroupDenied"), _group];
 };
 
 //--- The client get kicked back to his original group.
@@ -26,7 +26,7 @@ WFBE_CL_FNC_Groups_KickedOff = {
 	
 	[player, WFBE_Client_Team, WFBE_Client_SideJoined] Call WFBE_CO_FNC_ChangeUnitGroup;
 	if (leader WFBE_Client_Team != player) then {WFBE_Client_Team selectLeader player};
-	hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>You were kicked from the group <t color='#BD63F5'>%1</t>, you have been transfered back to your <t color='#B6F563'>Original group</t>.</t>", _group];
+	hint parseText Format[(localize "STR_WF_Loc_GroupKicked"), _group];
 	["INFORMATION", Format ["WFBE_CL_FNC_Groups_KickedOff: I was kicked from the group [%1].", _group]] Call WFBE_CO_FNC_LogContent;
 };
 
@@ -72,7 +72,7 @@ WFBE_CL_FNC_Groups_ReceiveRequest = {
 				};
 			};
 			[WFBE_Client_PendingRequests, [_uid, _name]] Call WFBE_CO_FNC_ArrayPush;
-			hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>Player <t color='#BD63F5'>%1</t> has been requested to join your squad, you may accept or deny the request in the <t color='#B6F563'>Groups Menu</t>.</t>", _name];
+			hint parseText Format[(localize "STR_WF_Loc_GroupIncoming"), _name];
 		};
 	};
 };
@@ -115,7 +115,7 @@ WFBE_CL_FNC_UI_Groups_Join = {
 				if (_group == WFBE_Client_Team) then {
 					[player, _group, WFBE_Client_SideJoined] Call WFBE_CO_FNC_ChangeUnitGroup;
 					_group selectLeader _unit;
-					hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>You have joined back your original group (<t color='#BD63F5'>%1</t>) as a squad leader.</t>",_group];
+					hint parseText Format[(localize "STR_WF_Loc_GroupRestored"),_group];
 					_update_group = true;
 					_update_list = -1;
 				} else {
@@ -124,30 +124,30 @@ WFBE_CL_FNC_UI_Groups_Join = {
 						//--- The team might be controlled by a player, if so this is a request.
 						if (isPlayer leader _group) then {
 							["RequestSpecial", ["group-query", _group, player, WFBE_Client_SideJoined]] Call WFBE_CO_FNC_SendToServer;
-							hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>A <t color='#B6F563'>Group join Request</t> has been sent to the group <t color='#BD63F5'>%1</t> controlled by <t color='#BD63F5'>%2</t>.</t>", _group, name leader _group];
+							hint parseText Format[(localize "STR_WF_Loc_GroupRequestSent"), _group, name leader _group];
 						} else {
 							//--- AI Teams may only be joined if the AI TL parameter is enabled.
 							if ((missionNamespace getVariable "WFBE_C_AI_TEAMS_ENABLED") > 0) then {
 								["RequestSpecial", ["group-query", _group, player, WFBE_Client_SideJoined]] Call WFBE_CO_FNC_SendToServer;
 								_update_group = true;
 							} else {
-								hint parseText "<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Warning:</t><br /><br /><t><t color='#B6F563'>AI Teams</t> might not be joined if the AI Teams parameter is disabled.</t>";
+								hint parseText (localize "STR_WF_Loc_GroupAiDisabled");
 								WFBE_Client_LastGroupJoinRequest = -5000;
 							};
 						};
 					} else {
-						hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Warning:</t><br /><br /><t>The group you've attempted to join has no leader or the leader is dead (<t color='#BD63F5'>%1</t>).</t>", if (isNull _group) then {"Null"} else {_group}];
+						hint parseText Format[(localize "STR_WF_Loc_GroupLeaderUnavailable"), if (isNull _group) then {"Null"} else {_group}];
 						WFBE_Client_LastGroupJoinRequest = -5000;
 					};
 				};
 			} else {
-				hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Warning:</t><br /><br /><t>You cannot change groups that often, please wait <t color='#F56363'>%1</t> seconds.</t>", round(((missionNamespace getVariable "WFBE_C_PLAYERS_SQUADS_REQUEST_DELAY") + WFBE_Client_LastGroupJoinRequest) - time)];
+				hint parseText Format[(localize "STR_WF_Loc_GroupChangeCooldown"), round(((missionNamespace getVariable "WFBE_C_PLAYERS_SQUADS_REQUEST_DELAY") + WFBE_Client_LastGroupJoinRequest) - time)];
 			};
 		} else {
-			hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Warning:</t><br /><br /><t>The <t color='#B6F563'>player limit</t> on this group has been reached (<t color='#F56363'>%1</t>).</t>",missionNamespace getVariable "WFBE_C_PLAYERS_SQUADS_MAX_PLAYERS"];
+			hint parseText Format[(localize "STR_WF_Loc_GroupFull"),missionNamespace getVariable "WFBE_C_PLAYERS_SQUADS_MAX_PLAYERS"];
 		};
 	} else {
-		hint parseText "<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Information:</t><br /><br /><t>You are already in this squad.</t>";
+		hint parseText (localize "STR_WF_Loc_GroupAlreadyMember");
 	};
 };
 
@@ -207,7 +207,7 @@ WFBE_CL_FNC_UI_Groups_RequestAccept = {
 			};
 		};
 	} else {
-		hint parseText Format["<t color='#42b6ff' size='1.2' underline='1' shadow='1'>Warning:</t><br /><br /><t>The <t color='#B6F563'>player limit</t> on this group has been reached (<t color='#F56363'>%1</t>).</t>", missionNamespace getVariable "WFBE_C_PLAYERS_SQUADS_MAX_PLAYERS"];
+		hint parseText Format[(localize "STR_WF_Loc_GroupFull"), missionNamespace getVariable "WFBE_C_PLAYERS_SQUADS_MAX_PLAYERS"];
 	};
 };
 

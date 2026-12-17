@@ -210,12 +210,12 @@ BIS_CONTROL_CAM_Handler = {
 			_text = "";
 			if(_isAutoWallConstructingEnabled)then{
 				_isAutoWallConstructingEnabled = false;
-				_text = "disabled";
+				_text = (localize "STR_WF_Loc_AutoWallDisabled");
 			}else{
 				_isAutoWallConstructingEnabled = true;
-				_text = "enabled";
+				_text = (localize "STR_WF_Loc_AutoWallEnabled");
 			};
-			(format ["Auto Wall Construction is: %1", _text]) Call GroupChatMessage;
+			(format [(localize "STR_WF_Loc_AutoWall"), _text]) Call GroupChatMessage;
 			["RequestAutoWallConstructinChange", [_isAutoWallConstructingEnabled, player]] Call WFBE_CO_FNC_SendToServer;
 		};
 
@@ -261,7 +261,7 @@ BIS_CONTROL_CAM_Handler = {
 							if (!isNull _area && _get < missionNamespace getVariable "WFBE_C_BASE_AV_STRUCTURES") then {
 							_commanderTeam =(sideJoined) Call WFBE_CO_FNC_GetCommanderTeam;
 							_area setVariable [ "avail" ,_get +1];
-							hintSilent parseText format ["Available Items : " +"<t color='#00FF00'>"+" %1"+"</t>", _area getVariable 'avail'];
+							hintSilent parseText format [(localize "STR_WF_Loc_AvailableItems") +"<t color='#00FF00'>"+" %1"+"</t>", _area getVariable 'avail'];
 							[leader commanderTeam, "Available", _area getVariable 'avail'] Call WFBE_CO_FNC_SendToClient;};
 							deleteVehicle _closest;
 						};
@@ -728,7 +728,7 @@ while {!isNil "BIS_CONTROL_CAM"} do {
 							if (!isNull _area && _get > 0) then {
 							_commanderTeam =(sideJoined) Call WFBE_CO_FNC_GetCommanderTeam;
 							_area setVariable [ "avail" ,_get -1];
-							hintSilent parseText format ["Available Items : " +"<t color='#00FF00'>"+" %1"+"</t>", _area getVariable 'avail'];
+							hintSilent parseText format [(localize "STR_WF_Loc_AvailableItems") +"<t color='#00FF00'>"+" %1"+"</t>", _area getVariable 'avail'];
 							[leader _commanderTeam, "Available", _area getVariable 'avail'] Call WFBE_CO_FNC_SendToClient;};
 						};
 					};

@@ -3283,7 +3283,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Soldier (Double team size, Camps restore)";
+					description="@STR_WF_Loc_LobbySoldier";
 					synchronizations[]={255};
 				};
 			};
@@ -3305,7 +3305,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Soldier (Double team size, Camps restore)";
+					description="@STR_WF_Loc_LobbySoldier";
 					synchronizations[]={255};
 				};
 			};
@@ -3327,7 +3327,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Support (Supply run, Build FOB)";
+					description="@STR_WF_Loc_LobbySupport";
 					synchronizations[]={255};
 				};
 			};
@@ -3349,7 +3349,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Support (Supply run, Build FOB)";
+					description="@STR_WF_Loc_LobbySupport";
 					synchronizations[]={255};
 				};
 			};
@@ -3371,7 +3371,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Sniper (Spot marks on map, Lockpick, Camps restore)";
+					description="@STR_WF_Loc_LobbySniper";
 					synchronizations[]={255};
 				};
 			};
@@ -3393,7 +3393,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Sniper (Spot marks on map, Lockpick, Camps restore)";
+					description="@STR_WF_Loc_LobbySniper";
 					synchronizations[]={255};
 				};
 			};
@@ -3415,7 +3415,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={255};
 				};
 			};
@@ -3437,7 +3437,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={255};
 				};
 			};
@@ -3459,7 +3459,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={255};
 				};
 			};
@@ -3481,7 +3481,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Support (Supply run, Build FOB)";
+					description="@STR_WF_Loc_LobbySupport";
 					synchronizations[]={255};
 				};
 			};
@@ -3503,7 +3503,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={255};
 				};
 			};
@@ -3525,7 +3525,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this; this setVariable [""task"",""medic""];";
-					description="Medic (Fast heal, Camps restore)";
+					description="@STR_WF_Loc_LobbyMedic";
 					synchronizations[]={255};
 				};
 			};
@@ -3547,7 +3547,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this; this setVariable [""task"",""medic""];";
-					description="Medic (Fast heal, Camps restore)";
+					description="@STR_WF_Loc_LobbyMedic";
 					synchronizations[]={255};
 				};
 			};
@@ -3569,7 +3569,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this; this setVariable [""task"",""medic""];";
-					description="Medic (Fast heal, Camps restore)";
+					description="@STR_WF_Loc_LobbyMedic";
 					synchronizations[]={255};
 				};
 			};
@@ -3591,7 +3591,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this; this setVariable [""task"",""medic""];";
-					description="Medic (Fast heal, Camps restore)";
+					description="@STR_WF_Loc_LobbyMedic";
 					synchronizations[]={255};
 				};
 			};
@@ -3613,7 +3613,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Soldier (Double team size, Camps restore)";
+					description="@STR_WF_Loc_LobbySoldier";
 					synchronizations[]={256};
 				};
 			};
@@ -3635,7 +3635,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Soldier (Double team size, Camps restore)";
+					description="@STR_WF_Loc_LobbySoldier";
 					synchronizations[]={256};
 				};
 			};
@@ -3657,7 +3657,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Support (Supply run, Build FOB)";
+					description="@STR_WF_Loc_LobbySupport";
 					synchronizations[]={256};
 				};
 			};
@@ -3679,7 +3679,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Support (Supply run, Build FOB)";
+					description="@STR_WF_Loc_LobbySupport";
 					synchronizations[]={256};
 				};
 			};
@@ -3701,7 +3701,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Sniper (Spot marks on map, Lockpick, Camps restore)";
+					description="@STR_WF_Loc_LobbySniper";
 					synchronizations[]={256};
 				};
 			};
@@ -3723,7 +3723,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={256};
 				};
 			};
@@ -3745,7 +3745,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={256};
 				};
 			};
@@ -3767,7 +3767,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Support (Supply run, Build FOB)";
+					description="@STR_WF_Loc_LobbySupport";
 					synchronizations[]={256};
 				};
 			};
@@ -3789,7 +3789,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this; this setVariable [""task"",""medic""];";
-					description="Medic (Fast heal, Camps restore)";
+					description="@STR_WF_Loc_LobbyMedic";
 					synchronizations[]={256};
 				};
 			};
@@ -3811,7 +3811,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this; this setVariable [""task"",""medic""];";
-					description="Medic (Fast heal, Camps restore)";
+					description="@STR_WF_Loc_LobbyMedic";
 					synchronizations[]={256};
 				};
 			};
@@ -3833,7 +3833,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this; this setVariable [""task"",""medic""];";
-					description="Medic (Fast heal, Camps restore)";
+					description="@STR_WF_Loc_LobbyMedic";
 					synchronizations[]={256};
 				};
 			};
@@ -3893,7 +3893,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Support (Supply run, Build FOB)";
+					description="@STR_WF_Loc_LobbySupport";
 					synchronizations[]={255};
 				};
 			};
@@ -3915,7 +3915,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Sniper (Spot marks on map, Lockpick, Camps restore)";
+					description="@STR_WF_Loc_LobbySniper";
 					synchronizations[]={255};
 				};
 			};
@@ -3937,7 +3937,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Soldier (Double team size, Camps restore)";
+					description="@STR_WF_Loc_LobbySoldier";
 					synchronizations[]={255};
 				};
 			};
@@ -3959,7 +3959,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this; this setVariable [""task"",""medic""];";
-					description="Medic (Fast heal, Camps restore)";
+					description="@STR_WF_Loc_LobbyMedic";
 					synchronizations[]={255};
 				};
 			};
@@ -3981,7 +3981,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={255};
 				};
 			};
@@ -4003,7 +4003,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Soldier (Double team size, Camps restore)";
+					description="@STR_WF_Loc_LobbySoldier";
 					synchronizations[]={256};
 				};
 			};
@@ -4025,7 +4025,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Sniper (Spot marks on map, Lockpick, Camps restore)";
+					description="@STR_WF_Loc_LobbySniper";
 					synchronizations[]={256};
 				};
 			};
@@ -4047,7 +4047,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this; this setVariable [""task"",""medic""];";
-					description="Medic (Fast heal, Camps restore)";
+					description="@STR_WF_Loc_LobbyMedic";
 					synchronizations[]={256};
 				};
 			};
@@ -4069,7 +4069,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this; this setVariable [""task"",""medic""];";
-					description="Medic (Fast heal, Camps restore)";
+					description="@STR_WF_Loc_LobbyMedic";
 					synchronizations[]={256};
 				};
 			};
@@ -4091,7 +4091,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Sniper (Spot marks on map, Lockpick, Camps restore)";
+					description="@STR_WF_Loc_LobbySniper";
 					synchronizations[]={256};
 				};
 			};
@@ -4113,7 +4113,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={256};
 				};
 			};
@@ -4135,7 +4135,7 @@ class Mission
 					leader=1;
 					skill=0.60000002;
 					init="this allowdamage false;";
-					description="Headless Client";
+					description="@STR_WF_Loc_LobbyHeadless";
 				};
 			};
 		};
@@ -4156,7 +4156,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={256};
 				};
 			};
@@ -4178,7 +4178,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={255};
 				};
 			};
@@ -4200,7 +4200,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Support (Supply run, Build FOB)";
+					description="@STR_WF_Loc_LobbySupport";
 					synchronizations[]={256};
 				};
 			};
@@ -4222,7 +4222,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={256};
 				};
 			};
@@ -4244,7 +4244,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={255};
 				};
 			};
@@ -4266,7 +4266,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Support (Supply run, Build FOB)";
+					description="@STR_WF_Loc_LobbySupport";
 					synchronizations[]={255};
 				};
 			};
@@ -4288,7 +4288,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={256};
 				};
 			};
@@ -4310,7 +4310,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Engineer (Repair, Salvage, Camps restore)";
+					description="@STR_WF_Loc_LobbyEngineer";
 					synchronizations[]={256};
 				};
 			};
@@ -4332,7 +4332,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Support (Supply run, Build FOB)";
+					description="@STR_WF_Loc_LobbySupport";
 					synchronizations[]={256};
 				};
 			};
@@ -4444,7 +4444,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this; this setVariable [""task"",""medic""];";
-					description="Medic (Fast heal, Camps restore)";
+					description="@STR_WF_Loc_LobbyMedic";
 					synchronizations[]={255};
 				};
 			};
@@ -4466,7 +4466,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this; this setVariable [""task"",""medic""];";
-					description="Medic (Fast heal, Camps restore)";
+					description="@STR_WF_Loc_LobbyMedic";
 					synchronizations[]={256};
 				};
 			};
@@ -4488,7 +4488,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Sniper (Spot marks on map, Lockpick, Camps restore)";
+					description="@STR_WF_Loc_LobbySniper";
 					synchronizations[]={255};
 				};
 			};
@@ -4510,7 +4510,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Soldier (Double team size, Camps restore)";
+					description="@STR_WF_Loc_LobbySoldier";
 					synchronizations[]={255};
 				};
 			};
@@ -4532,7 +4532,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Soldier (Double team size, Camps restore)";
+					description="@STR_WF_Loc_LobbySoldier";
 					synchronizations[]={255};
 				};
 			};
@@ -4554,7 +4554,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Sniper (Spot marks on map, Lockpick, Camps restore)";
+					description="@STR_WF_Loc_LobbySniper";
 					synchronizations[]={256};
 				};
 			};
@@ -4576,7 +4576,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Soldier (Double team size, Camps restore)";
+					description="@STR_WF_Loc_LobbySoldier";
 					synchronizations[]={256};
 				};
 			};
@@ -4598,7 +4598,7 @@ class Mission
 					rank="LIEUTENANT";
 					skill=0.60000002;
 					init="removeAllWeapons this";
-					description="Soldier (Double team size, Camps restore)";
+					description="@STR_WF_Loc_LobbySoldier";
 					synchronizations[]={256};
 				};
 			};
@@ -4843,7 +4843,7 @@ class Mission
 		{
 			position[]={15440.639,280.58911,15237.345};
 			name="DEADSPAWNS";
-			text="DEADSPAWNS, DO NOT ENTER!!!";
+			text="@STR_WF_Loc_DeadSpawnWarning";
 			type="mil_dot";
 			colorName="ColorRed";
 			a=4;
@@ -4853,7 +4853,7 @@ class Mission
 		{
 			position[]={15439.297,280.64081,15237.346};
 			name="DEADSPAWNS_1";
-			text="DEADSPAWNS, DO NOT ENTER!!!";
+			text="@STR_WF_Loc_DeadSpawnWarning";
 			markerType="ELLIPSE";
 			type="mil_dot";
 			colorName="ColorRed";

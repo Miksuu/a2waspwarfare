@@ -52,6 +52,7 @@ BoundariesHandleOnMap = Compile preprocessFile "Client\Functions\Client_HandleOn
 BuildUnit = Compile preprocessFile "Client\Functions\Client_BuildUnit.sqf";
 ChangePlayerFunds = Compile preprocessFile "Client\Functions\Client_ChangePlayerFunds.sqf";
 CommandChatMessage = Compile preprocessFile "Client\Functions\Client_CommandChatMessage.sqf";
+WFBE_CL_FNC_LocalizePayload = Compile preprocessFileLineNumbers "Client\Functions\Client_LocalizePayload.sqf";
 FX = Compile preprocessFile "Client\Functions\Client_FX.sqf";
 GetIncome = Compile preprocessFile "Client\Functions\Client_GetIncome.sqf";
 GetPlayerFunds = Compile preprocessFile "Client\Functions\Client_GetPlayerFunds.sqf";
@@ -174,7 +175,7 @@ waitUntil {commonInitComplete};
 
 // Marty: Show the test build marker once in debug mode so testers can confirm the running PBO version.
 if (WF_Debug) then {
-	systemChat "TD Debug build: 2026-06-14 11:36";
+	systemChat (localize "STR_WF_Loc_TdDebugBuild");
 };
 
 // Marty: Client-local empty groups can only be deleted reliably by the owning client; report cleanup summaries to the server RPT.
@@ -718,7 +719,7 @@ switch (missionNamespace getVariable "WFBE_C_STRUCTURES_COLLIDING") do {
 
 			if (typeOf _preview == "Sign_Danger" && !isNull ([_preview,((sidejoined) Call WFBE_CO_FNC_GetSideLogic) getVariable "wfbe_basearea"] Call WFBE_CO_FNC_GetClosestEntity2)) then {
 				_color = _colorRed;
-				hintsilent "Minefields are not allowed at base!";
+				hintsilent (localize "STR_WF_Loc_MinesInBase");
 			};
             	if (_itemcategory != 0 && typeOf _preview isKindOf "Base_WarfareBVehicleServicePoint") then {
                 	_color = _colorGreen;
@@ -733,7 +734,7 @@ switch (missionNamespace getVariable "WFBE_C_STRUCTURES_COLLIDING") do {
 			    _eArea = [_preview,((_eside) Call WFBE_CO_FNC_GetSideLogic) getVariable "wfbe_basearea"] Call WFBE_CO_FNC_GetClosestEntity3;
 	            if ((_preview distance _town < 600 && _townside != sideJoined) || !isNull _eArea) then {
 					_color = _colorRed;
-					 hintSilent parseText "<t color='#fb0808'> You have entered a restricted area ! Impossible to build here! </t>";
+					 hintSilent parseText (localize "STR_WF_Loc_RestrictedBuild");
 				};
 	        };
 
@@ -751,7 +752,7 @@ switch (missionNamespace getVariable "WFBE_C_STRUCTURES_COLLIDING") do {
             		{
             			if(_itemcategory !=0 && side _x == _opposite_side)exitwith{
             				_color = _colorRed;
-            				hintSilent parseText "<t color='#fb0808'> Enemies are detected near your base! </t>";
+				hintSilent parseText (localize "STR_WF_Loc_EnemiesNearBase");
             			};
 
             		}foreach _detected;
@@ -985,7 +986,7 @@ if ((WFBE_Client_Logic getVariable "wfbe_votetime") > 0) then {createDialog "WFB
 
 clientInitComplete = true;
 
-hint parseText "v16052026 <br/><br/> <t color='#28ff14'>If you're a new player:</t> <br/><br/>Read the instructions on map (press 'M' key) on the 'Notes' tab. <br/><br/>Our Discord server: <br/><br/><t color='#28ff14'>discord.me/warfare</t>  <br/><br/>(Open the link with a web browser like Chrome) <br/><br/>Ask in chat or on our Discord server if you want to know how something works. <br/><br/>You and your units are marked with <t color='#FFAC1C'>orange</t> color on map. <br/><br/>Friendly towns are marked with <t color='#1ff026'>green</t> color. <t color='#000bde'>Blue</t> and <t color='#de0300'>red</t> towns are controlled by enemy. <br/><br/>Note that you see friendly players and vehicles on map. <br/><br/><t color='#42b6ff'>WF menu</t> is important. You can open it by using action menu (mouse scroll). <br/><br/>Welcome and good luck, soldier! :)";
+hint parseText (localize "STR_WF_Loc_Welcome");
 
 CLIENT_INIT_READY = player;
 
