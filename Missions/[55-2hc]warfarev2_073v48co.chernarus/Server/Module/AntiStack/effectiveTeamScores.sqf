@@ -8,6 +8,7 @@ _players = _westPlayers + _eastPlayers;
 _modifier = 0;
 if (_players < 12) then { _modifier = PLAYER_NUMBER_DIFFERENCE_MODIFIER; };
 if (_players < 8) then { _modifier = PLAYER_NUMBER_DIFFERENCE_MODIFIER * 2; };
+if (_players < 6) then {_modifier = PLAYER_NUMBER_DIFFERENCE_MODIFIER * 3; };
 
 _difference = _westPlayers - _eastPlayers;
 _westSkill = _westSkill * (1 + ((_difference max 0) * _modifier));
