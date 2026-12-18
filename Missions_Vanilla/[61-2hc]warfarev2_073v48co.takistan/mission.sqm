@@ -4113,7 +4113,7 @@ class Mission
 		{
 			position[]={12650.836,205.5256,12380.249};
 			name="DEADSPAWNS, DO NOT ENTER!";
-			text="DEADSPAWNS, DO NOT ENTER!";
+			text="@STR_WF_Loc_DeadSpawnWarning";
 			type="mil_dot";
 			colorName="ColorRed";
 			a=4;
@@ -4123,7 +4123,7 @@ class Mission
 		{
 			position[]={12650.836,205.5256,12380.249};
 			name="DEADSPAWNS, DO NOT ENTER!_1";
-			text="DEADSPAWNS, DO NOT ENTER!";
+			text="@STR_WF_Loc_DeadSpawnWarning";
 			markerType="ELLIPSE";
 			type="Empty";
 			colorName="ColorRed";

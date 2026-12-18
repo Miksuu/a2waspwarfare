@@ -9706,7 +9706,7 @@
         <English>Engineer (Repair, Salvage, Camps restore)</English>
         <French>Ingénieur (réparation, récupération, restauration des camps)</French>
         <German>Pionier (reparieren, bergen, Lager wiederherstellen)</German>
-        <Italian>Genio (riparazione, recupero, ripristino degli accampamenti)</Italian>
+        <Italian>Geniere (riparazione, recupero, ripristino degli accampamenti)</Italian>
         <Russian>Инженер (ремонт, утилизация, восстановление лагерей)</Russian>
     </Key>
     <Key ID="STR_WF_Loc_LobbyHeadless">
@@ -9725,27 +9725,27 @@
     </Key>
     <Key ID="STR_WF_Loc_LobbySniper">
         <English>Sniper (Spot marks on map, Lockpick, Camps restore)</English>
-        <French>Tireur d&apos;élite (signalement sur la carte, crochetage, restauration des camps)</French>
-        <German>Scharfschütze (Sichtungen auf der Karte markieren, Schlösser knacken, Lager wiederherstellen)</German>
-        <Italian>Cecchino (segnalazioni sulla mappa, scasso, ripristino degli accampamenti)</Italian>
-        <Russian>Снайпер (отметки на карте, взлом замков, восстановление лагерей)</Russian>
+        <French>Tireur d&apos;élite (marquage des cibles repérées sur la carte, crochetage, restauration des camps)</French>
+        <German>Scharfschütze (gesichtete Ziele auf der Karte markieren, Schlösser knacken, Lager wiederherstellen)</German>
+        <Italian>Cecchino (segnalazione dei bersagli avvistati sulla mappa, scasso, ripristino degli accampamenti)</Italian>
+        <Russian>Снайпер (отметки обнаруженных целей на карте, взлом замков, восстановление лагерей)</Russian>
     </Key>
     <Key ID="STR_WF_Loc_LobbySoldier">
         <English>Soldier (Double team size, Camps restore)</English>
-        <French>Soldat (effectif doublé, restauration des camps)</French>
+        <French>Soldat (taille du groupe doublée, restauration des camps)</French>
         <German>Soldat (doppelte Truppgröße, Lager wiederherstellen)</German>
-        <Italian>Soldato (squadra doppia, ripristino degli accampamenti)</Italian>
+        <Italian>Soldato (dimensione della squadra raddoppiata, ripristino degli accampamenti)</Italian>
         <Russian>Солдат (двойной размер отряда, восстановление лагерей)</Russian>
     </Key>
     <Key ID="STR_WF_Loc_LobbySupport">
         <English>Support (Supply run, Build FOB)</English>
-        <French>Soutien (ravitaillement, construction de FOB)</French>
-        <German>Unterstützung (Nachschubfahrten, FOB bauen)</German>
-        <Italian>Supporto (rifornimenti, costruzione di FOB)</Italian>
+        <French>Soutien (mission de ravitaillement, construction de FOB)</French>
+        <German>Unterstützung (Nachschubfahrt, FOB bauen)</German>
+        <Italian>Supporto (missione di rifornimento, costruzione di FOB)</Italian>
         <Russian>Поддержка (доставка припасов, строительство передовой базы)</Russian>
     </Key>
     <Key ID="STR_WF_Loc_DeadSpawnWarning">
-        <English>DEADSPAWNS, DO NOT ENTER!!!</English>
+        <English>DEADSPAWNS, DO NOT ENTER!</English>
         <French>ZONE MORTELLE, N&apos;ENTREZ PAS !</French>
         <German>TÖDLICHER BEREICH, NICHT BETRETEN!</German>
         <Italian>ZONA LETALE, NON ENTRARE!</Italian>
