@@ -121,6 +121,11 @@ if (WF_A2_Vanilla) then {
 ["INFORMATION", format ["AntiStack: Join request player=%1 uid=%2 requestedSide=%3 allowed=%4 path=%5 %6", _name, _uid, _side, _canJoin, _balancePath, _balanceDetails], 1] call WFBE_CO_FNC_LogContent;
 
 
+if (_isAntiStackPlayer && {!_canJoin}) then {
+	_joinKind = if (isNil "_teamJoinedConfirmed" && {isNil "_hasConnectedAtLaunchToSide"}) then {"denied"} else {"denied-locked"};
+	[_joinKind, _uid, _side, _name] call WFBE_SE_FNC_RecordAntiStackActivity;
+};
+
 if (_canJoin && _isAntiStackPlayer) then {
 
 	_recordJoin = !([_player] call WFBE_SE_FNC_IsAntiStackPlayer);
