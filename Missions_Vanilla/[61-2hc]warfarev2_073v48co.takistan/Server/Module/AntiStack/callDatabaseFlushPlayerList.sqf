@@ -27,7 +27,7 @@ _responseCode = _response select 0;
 
 if (typeName _responseCode == "SCALAR") then {
 	if (_responseCode == 1) then {
-		["INFORMATION", format ["CallDatabaseFlushPlayerList.sqf: Called database successfully with procedure: [%1].", _procedureName]] Call WFBE_CO_FNC_LogContent;
+		["INFORMATION", format ["CallDatabaseFlushPlayerList.sqf: Queued database procedure [%1].", _procedureName]] Call WFBE_CO_FNC_LogContent;
 	};
 };
 
