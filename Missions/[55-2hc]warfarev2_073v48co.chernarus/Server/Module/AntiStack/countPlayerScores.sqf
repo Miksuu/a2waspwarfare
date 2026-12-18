@@ -21,4 +21,4 @@ _sleep = 1;
 _flushSleep = 120;
 _initialSleep = 10;
 
-[_flushSleep, _initialSleep, _miniSleep] execVM "Server\Module\AntiStack\flushLoop.sqf";
+[_flushSleep, _initialSleep] execVM "Server\Module\AntiStack\flushLoop.sqf";
