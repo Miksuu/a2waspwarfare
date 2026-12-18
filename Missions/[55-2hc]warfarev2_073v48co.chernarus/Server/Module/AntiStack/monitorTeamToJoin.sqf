@@ -77,7 +77,8 @@ while {!WFBE_GameOver} do {
         _diagnosticsResponse = "A2WaspDatabase" callExtension (
             format ["1005,%1,%2,%3,%4,%5,%6", _requiredSide, _westPlayers, _eastPlayers, _westSkill, _eastSkill, _westScore]
             + format [",%1,%2,%3,%4,%5,%6", _eastScore, _skillMinuteGap, _adjustment, WFBE_C_ANTISTACK_SKILL_MINUTE_WEIGHT max 0, PLAYER_NUMBER_DIFFERENCE_MODIFIER, if (_response == "[1]") then {1} else {0}]
-            + "|" + _diagnosticsRoster + "|" + _ingameRoster
+            + format ["|supply=%1", missionNamespace getVariable ["WFBE_SE_ANTI_STACK_SUPPLY_COMPENSATION", 0]]
+            + _diagnosticsRoster + "|" + _ingameRoster
         );
         if (_now >= _nextLogAt) then {
             if (_diagnosticsResponse != "[1]") then {

@@ -5,6 +5,9 @@ if ((missionNamespace getVariable ["WFBE_C_ANTISTACK_ENABLED", 1]) == 0) exitWit
     ["INFORMATION", "SkillDiffCompensation.sqf: AntiStack is disabled; skill compensation loop was not started."] Call WFBE_CO_FNC_LogContent;
 };
 
+// The diagnostics snapshot uses positive percentages for BLUFOR and negative percentages for OPFOR.
+WFBE_SE_ANTI_STACK_SUPPLY_COMPENSATION = 0;
+
 while {!WFBE_GameOver} do {
 
     sleep 120;
@@ -70,6 +73,7 @@ while {!WFBE_GameOver} do {
                     [east, _supplyCompensationAmount, format ["Anti-stack skill difference compensation applied: Supply compensation percentage: %1/100. Extra S %2 for team [%3].", _supplyCompensationPercentage, _supplyCompensationAmount, str east], _includeStagnation] Call ChangeSideSupply;
                 };
 
+                WFBE_SE_ANTI_STACK_SUPPLY_COMPENSATION = if (_supplyCompensationAmount > 0) then {-_supplyCompensationPercentage} else {0};
                 SUPPLY_COMPENSATION_AMOUNT_EAST = _supplyCompensationAmount;
 
                 publicVariable "SUPPLY_COMPENSATION_AMOUNT_EAST";
@@ -77,6 +81,7 @@ while {!WFBE_GameOver} do {
                 sleep 60;
             };
 
+            WFBE_SE_ANTI_STACK_SUPPLY_COMPENSATION = 0;
             ["INFORMATION",Format ["SkillDiffCompensation.sqf : Ended skill diff compensation for team [%1].", str east]] Call WFBE_CO_FNC_LogContent;
 
             TEAM_SKILL_TICKS_WEST = 0;
@@ -128,6 +133,7 @@ while {!WFBE_GameOver} do {
                         [west, _supplyCompensationAmount, format ["Anti-stack skill difference compensation applied: Supply compensation percentage: %1/100. Extra S %2 for team [%3].", _supplyCompensationPercentage, _supplyCompensationAmount, str west], _includeStagnation] Call ChangeSideSupply;
                     };
 
+                    WFBE_SE_ANTI_STACK_SUPPLY_COMPENSATION = if (_supplyCompensationAmount > 0) then {_supplyCompensationPercentage} else {0};
                     SUPPLY_COMPENSATION_AMOUNT_WEST = _supplyCompensationAmount;
 
                     publicVariable "SUPPLY_COMPENSATION_AMOUNT_WEST";
@@ -135,6 +141,7 @@ while {!WFBE_GameOver} do {
                     sleep 60;
                 };
 
+                WFBE_SE_ANTI_STACK_SUPPLY_COMPENSATION = 0;
                 ["INFORMATION",Format ["SkillDiffCompensation.sqf : Ended skill diff compensation for team [%1].", str west]] Call WFBE_CO_FNC_LogContent;
 
                 TEAM_SKILL_TICKS_WEST = 0;
