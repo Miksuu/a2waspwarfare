@@ -1,4 +1,4 @@
-private ["_canJoin","_name","_player","_side","_uid","_skillBLUFOR","_skillOPFOR","_hasConnectedAtLaunchToSide","_teamJoinedConfirmed","_snapshot","_requiredSide","_reason","_balancePath","_balanceDetails","_isAntiStackPlayer","_recentJoinSide","_requiredSideChangedAt"];
+private ["_canJoin","_name","_player","_side","_uid","_skillBLUFOR","_skillOPFOR","_hasConnectedAtLaunchToSide","_teamJoinedConfirmed","_snapshot","_requiredSide","_reason","_balancePath","_balanceDetails","_isAntiStackPlayer","_recentJoinSide","_requiredSideChangedAt","_recordJoin","_joinKind"];
 
 _player = _this select 0;
 _side = _this select 1;
@@ -123,8 +123,14 @@ if (WF_A2_Vanilla) then {
 
 if (_canJoin && _isAntiStackPlayer) then {
 
+	_recordJoin = !([_player] call WFBE_SE_FNC_IsAntiStackPlayer);
+	_joinKind = if (isNil "_teamJoinedConfirmed" && {isNil "_hasConnectedAtLaunchToSide"}) then {"joined"} else {"rejoined"};
+
 	missionNamespace setVariable [Format["WFBE_JIP_USER%1_TEAM_JOINED", _uid], _side];
 	missionNamespace setVariable [format ["WFBE_ANTISTACK_HUMAN_OWNER_%1", _uid], owner _player];
+	if (_recordJoin) then {
+		[_joinKind, _uid, _side, _name] call WFBE_SE_FNC_RecordAntiStackActivity;
+	};
 	_result = ["STORE_SIDE", [_uid, _side]] call WFBE_SE_FNC_CallDatabaseStoreSide;
 
 };

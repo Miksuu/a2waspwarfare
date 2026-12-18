@@ -5,13 +5,22 @@
 		- User Name
 */
 
-Private ['_buildings','_commander','_funds','_get','_hq','_id','_name','_old_unit','_old_unit_group','_respawnLoc','_side','_team','_units','_uid','_playerScore','_oldScore','_playerScoreDiff','_result','_logik','_headlessGroup','_antiStackOwnerKey','_wasAntiStackHuman'];
+Private ['_buildings','_commander','_funds','_get','_hq','_id','_name','_old_unit','_old_unit_group','_respawnLoc','_side','_team','_units','_uid','_playerScore','_oldScore','_playerScoreDiff','_result','_logik','_headlessGroup','_antiStackOwnerKey','_wasAntiStackHuman','_lockedSide'];
 _uid = _this select 0;
 _name = _this select 1;
 _id = _this select 2;
 _antiStackOwnerKey = format ["WFBE_ANTISTACK_HUMAN_OWNER_%1", _uid];
 _wasAntiStackHuman = !(isNil {missionNamespace getVariable _antiStackOwnerKey});
 missionNamespace setVariable [_antiStackOwnerKey, nil];
+if (_wasAntiStackHuman) then {
+	_lockedSide = missionNamespace getVariable format ["WFBE_JIP_USER%1_TEAM_JOINED", _uid];
+	if (isNil "_lockedSide") then {
+		_lockedSide = missionNamespace getVariable format ["WFBE_PLAYER_%1_CONNECTED_AT_LAUNCH", _uid];
+	};
+	if !(isNil "_lockedSide") then {
+		["disconnected", _uid, _lockedSide, _name] call WFBE_SE_FNC_RecordAntiStackActivity;
+	};
+};
 
 sleep 0.5;
 
