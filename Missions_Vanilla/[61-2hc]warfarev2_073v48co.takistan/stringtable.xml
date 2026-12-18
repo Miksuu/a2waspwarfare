@@ -9745,11 +9745,11 @@
         <Russian>Поддержка (доставка припасов, строительство передовой базы)</Russian>
     </Key>
     <Key ID="STR_WF_Loc_DeadSpawnWarning">
-        <English>DEADSPAWNS, DO NOT ENTER!</English>
-        <French>ZONE MORTELLE, N&apos;ENTREZ PAS !</French>
-        <German>TÖDLICHER BEREICH, NICHT BETRETEN!</German>
-        <Italian>ZONA LETALE, NON ENTRARE!</Italian>
-        <Russian>ОПАСНАЯ ЗОНА, НЕ ВХОДИТЬ!</Russian>
+        <English>DEADSPAWNS, DO NOT ENTER!!!</English>
+        <French>ZONE MORTELLE, N&apos;ENTREZ PAS !!!</French>
+        <German>TÖDLICHER BEREICH, NICHT BETRETEN!!!</German>
+        <Italian>ZONA LETALE, NON ENTRARE!!!</Italian>
+        <Russian>ОПАСНАЯ ЗОНА, НЕ ВХОДИТЬ!!!</Russian>
     </Key>
     <Key ID="STR_WF_Loc_HqRepeatRepair">
         <English>HQ cannot be repaired using cash twice!</English>
@@ -10899,75 +10899,75 @@
         <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;La tua squadra ha conquistato un accampamento vicino a %1 e ha ricevuto $%2.&lt;/t&gt;</Italian>
         <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Ваш отряд захватил лагерь возле %1 и получил $%2.&lt;/t&gt;</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_Welcome">
-        <English>v16052026 &lt;br/&gt;&lt;br/&gt; &lt;t color=&apos;#28ff14&apos;&gt;If you&apos;re a new player:&lt;/t&gt; &lt;br/&gt;&lt;br/&gt;Read the instructions on map (press &apos;M&apos; key) on the &apos;Notes&apos; tab. &lt;br/&gt;&lt;br/&gt;Our Discord server: &lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;discord.me/warfare&lt;/t&gt;  &lt;br/&gt;&lt;br/&gt;(Open the link with a web browser like Chrome) &lt;br/&gt;&lt;br/&gt;Ask in chat or on our Discord server if you want to know how something works. &lt;br/&gt;&lt;br/&gt;You and your units are marked with &lt;t color=&apos;#FFAC1C&apos;&gt;orange&lt;/t&gt; color on map. &lt;br/&gt;&lt;br/&gt;Friendly towns are marked with &lt;t color=&apos;#1ff026&apos;&gt;green&lt;/t&gt; color. &lt;t color=&apos;#000bde&apos;&gt;Blue&lt;/t&gt; and &lt;t color=&apos;#de0300&apos;&gt;red&lt;/t&gt; towns are controlled by enemy. &lt;br/&gt;&lt;br/&gt;Note that you see friendly players and vehicles on map. &lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#42b6ff&apos;&gt;WF menu&lt;/t&gt; is important. You can open it by using action menu (mouse scroll). &lt;br/&gt;&lt;br/&gt;Welcome and good luck, soldier! :)</English>
-        <French>v16052026&lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;Nouveaux joueurs&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Ouvrez la carte (touche M) et lisez l&apos;onglet Notes.&lt;br/&gt;&lt;br/&gt;Notre Discord : discord.me/warfare. Ouvrez le lien dans un navigateur. Posez vos questions dans le jeu ou sur Discord.&lt;br/&gt;&lt;br/&gt;Vous et vos unités êtes en orange sur la carte. Les villes alliées sont vertes, et les villes ennemies bleues ou rouges. La carte montre aussi les joueurs et véhicules alliés.&lt;br/&gt;&lt;br/&gt;Ouvrez le menu WF avec la molette de la souris. Bienvenue et bonne chance !</French>
-        <German>v16052026&lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;Für neue Spieler&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Öffne mit M die Karte und lies den Reiter Notizen.&lt;br/&gt;&lt;br/&gt;Unser Discord: discord.me/warfare. Öffne den Link im Browser. Fragen kannst du im Chat oder auf Discord stellen.&lt;br/&gt;&lt;br/&gt;Du und deine Einheiten sind auf der Karte orange. Verbündete Städte sind grün, feindliche blau oder rot. Verbündete Spieler und Fahrzeuge siehst du ebenfalls auf der Karte.&lt;br/&gt;&lt;br/&gt;Das WF-Menü öffnest du mit dem Mausrad. Willkommen und viel Glück!</German>
-        <Italian>v16052026&lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;Per i nuovi giocatori&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Apri la mappa con M e leggi la scheda Note.&lt;br/&gt;&lt;br/&gt;Il nostro Discord: discord.me/warfare. Apri il link nel browser e fai domande in chat o su Discord.&lt;br/&gt;&lt;br/&gt;Tu e le tue unità siete in arancione. Le città alleate sono verdi, quelle nemiche blu o rosse. Sulla mappa vedi anche giocatori e veicoli alleati.&lt;br/&gt;&lt;br/&gt;Apri il menu WF con la rotellina. Benvenuto e buona fortuna!</Italian>
-        <Russian>v16052026&lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;Новым игрокам&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Откройте карту клавишей M и прочитайте вкладку «Заметки».&lt;br/&gt;&lt;br/&gt;Наш Discord: discord.me/warfare. Откройте ссылку в браузере. Вопросы можно задать в игровом чате или Discord.&lt;br/&gt;&lt;br/&gt;Вы и ваши бойцы отмечены оранжевым. Дружественные города зелёные, вражеские — синие или красные. На карте также видны дружественные игроки и техника.&lt;br/&gt;&lt;br/&gt;Меню WF открывается колёсиком мыши. Добро пожаловать и удачи!</Russian>
+    <Key ID="STR_WF_Loc_UpgradeStarted">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Upgrading &lt;t color=&apos;#B6F563&apos;&gt;%1&lt;/t&gt; to level &lt;t color=&apos;#F5D363&apos;&gt;%2&lt;/t&gt;&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Amélioration de %1 au niveau %2.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 wird auf Stufe %2 aufgerüstet.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Potenziamento di %1 al livello %2.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Улучшение %1 до уровня %2.&lt;/t&gt;</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_FobUnloadError">
-        <English>&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; unload supplies: %1</English>
-        <French>Impossible de décharger le ravitaillement : %1</French>
-        <German>Nachschub kann nicht entladen werden: %1</German>
-        <Italian>Impossibile scaricare i rifornimenti: %1</Italian>
-        <Russian>Не удалось разгрузить припасы: %1</Russian>
+    <Key ID="STR_WF_Loc_UpgradeDependency">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;One or more &lt;t color=&apos;#F56363&apos;&gt;dependencies&lt;/t&gt; are needed in order to process this upgrade.</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Un ou plusieurs prérequis manquent pour cette amélioration.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Für diese Aufrüstung fehlen Voraussetzungen.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Mancano uno o più prerequisiti per questo potenziamento.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Для этого улучшения не выполнены необходимые условия.&lt;/t&gt;</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_FobStatus">
-        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;FOB&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;Budget: &lt;t color=&apos;#76F563&apos;&gt;$%1&lt;/t&gt; / $%2&lt;br /&gt;Built by: %3&lt;br /&gt;&lt;br /&gt;Unload a loaded supply truck within %4m to add funds (S 1 = $%5). Units and gear bought here are paid from the budget.</English>
-        <French>FOB&lt;br /&gt;&lt;br /&gt;Budget : $%1 / $%2&lt;br /&gt;Construite par : %3&lt;br /&gt;&lt;br /&gt;Déchargez un camion à moins de %4 m pour ajouter des fonds (S 1 = $%5). Les unités et l&apos;équipement sont payés sur ce budget.</French>
-        <German>FOB&lt;br /&gt;&lt;br /&gt;Budget: $%1 / $%2&lt;br /&gt;Gebaut von: %3&lt;br /&gt;&lt;br /&gt;Entlade einen Nachschub-Lkw im Umkreis von %4 m (S 1 = $%5). Einheiten und Ausrüstung werden aus dem Budget bezahlt.</German>
-        <Italian>FOB&lt;br /&gt;&lt;br /&gt;Bilancio: $%1 / $%2&lt;br /&gt;Costruita da: %3&lt;br /&gt;&lt;br /&gt;Scarica un camion entro %4 m per aggiungere fondi (S 1 = $%5). Unità ed equipaggiamento sono pagati con il bilancio.</Italian>
-        <Russian>Передовая база&lt;br /&gt;&lt;br /&gt;Бюджет: $%1 / $%2&lt;br /&gt;Построил: %3&lt;br /&gt;&lt;br /&gt;Разгрузите грузовик в пределах %4 м, чтобы пополнить бюджет (S 1 = $%5). Бойцы и снаряжение оплачиваются из бюджета.</Russian>
+    <Key ID="STR_WF_Loc_UpgradeResources">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt; There is not enough resources to process this upgrade (&lt;t color=&apos;#F56363&apos;&gt;Funds&lt;/t&gt; or &lt;t color=&apos;#F56363&apos;&gt;Supply&lt;/t&gt;)&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Fonds ou ravitaillement insuffisants pour cette amélioration.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Zu wenig Geld oder Nachschub für diese Aufrüstung.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Fondi o rifornimenti insufficienti per questo potenziamento.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Не хватает денег или припасов для улучшения.&lt;/t&gt;</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_FobDismantleInterrupted">
-        <English>&lt;t color=&apos;#F56363&apos;&gt;FOB dismantling interrupted.&lt;/t&gt;</English>
-        <French>Démantèlement de la FOB interrompu.</French>
-        <German>Abbau der FOB unterbrochen.</German>
-        <Italian>Smantellamento della FOB interrotto.</Italian>
-        <Russian>Разборка передовой базы прервана.</Russian>
+    <Key ID="STR_WF_Loc_UpgradeMax">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The upgrade has reached it&apos;s &lt;t color=&apos;#76F563&apos;&gt;maximum level&lt;/t&gt;&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;L&apos;amélioration a atteint son niveau maximal.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Aufrüstung hat die Höchststufe erreicht.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Il potenziamento ha raggiunto il livello massimo.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Достигнут максимальный уровень улучшения.&lt;/t&gt;</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_FobDismantleError">
-        <English>&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; dismantle the FOB: %1</English>
-        <French>Impossible de démanteler la FOB : %1</French>
-        <German>Die FOB kann nicht abgebaut werden: %1</German>
-        <Italian>Impossibile smantellare la FOB: %1</Italian>
-        <Russian>Не удалось разобрать передовую базу: %1</Russian>
+    <Key ID="STR_WF_Loc_UpgradeRunning">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;&lt;t color=&apos;#B6F563&apos;&gt;%1&lt;/t&gt; is already running&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 est déjà en cours.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 läuft bereits.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 è già in corso.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 уже выполняется.&lt;/t&gt;</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_FobCost">
-        <English>&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; construct a FOB, it costs $%1 and you have $%2.</English>
-        <French>Impossible de construire une FOB : prix $%1, solde $%2.</French>
-        <German>FOB kann nicht gebaut werden: Kosten $%1, verfügbar $%2.</German>
-        <Italian>Impossibile costruire una FOB: costo $%1, disponibili $%2.</Italian>
-        <Russian>Не удалось построить базу: требуется $%1, доступно $%2.</Russian>
+    <Key ID="STR_WF_Loc_FobUnitFunds">
+        <English>The FOB budget is missing $%1 to buy %2.&lt;br /&gt;&lt;br /&gt;Support players can refill it by unloading supply trucks next to the FOB.</English>
+        <French>Il manque $%1 au budget de la FOB pour acheter %2.&lt;br /&gt;&lt;br /&gt;Les joueurs de soutien peuvent le renflouer en déchargeant des camions à côté de la FOB.</French>
+        <German>Im FOB-Budget fehlen $%1 für den Kauf von %2.&lt;br /&gt;&lt;br /&gt;Unterstützungsspieler können das Budget durch Entladen von Nachschub-Lkw an der FOB auffüllen.</German>
+        <Italian>Al bilancio della FOB mancano $%1 per acquistare %2.&lt;br /&gt;&lt;br /&gt;I giocatori di supporto possono rifornirlo scaricando camion vicino alla FOB.</Italian>
+        <Russian>В бюджете передовой базы не хватает $%1 на покупку %2.&lt;br /&gt;&lt;br /&gt;Поддержка может пополнить бюджет, разгрузив грузовик рядом с базой.</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_FobBuiltHelp">
-        <English>&lt;t color=&apos;#76F563&apos;&gt;FOB constructed&lt;/t&gt; for $%1.&lt;br /&gt;&lt;br /&gt;Unload supply trucks next to it to fill its budget (S 1 = $%2, max $%3). Units and gear bought at the FOB are paid from that budget.</English>
-        <French>FOB construite pour $%1.&lt;br /&gt;&lt;br /&gt;Déchargez les camions de ravitaillement à proximité pour alimenter son budget (S 1 = $%2, maximum $%3). Les unités et l&apos;équipement achetés ici sont payés sur ce budget.</French>
-        <German>FOB für $%1 gebaut.&lt;br /&gt;&lt;br /&gt;Entlade Nachschub-Lkw in der Nähe, um das Budget aufzufüllen (S 1 = $%2, maximal $%3). Einheiten und Ausrüstung werden aus diesem Budget bezahlt.</German>
-        <Italian>FOB costruita per $%1.&lt;br /&gt;&lt;br /&gt;Scarica i camion vicini per alimentare il bilancio (S 1 = $%2, massimo $%3). Le unità e l&apos;equipaggiamento acquistati qui vengono pagati con quel bilancio.</Italian>
-        <Russian>Передовая база построена за $%1.&lt;br /&gt;&lt;br /&gt;Разгружайте грузовики рядом с базой для пополнения бюджета (S 1 = $%2, максимум $%3). Бойцы и снаряжение оплачиваются из этого бюджета.</Russian>
+    <Key ID="STR_WF_Loc_GearPurchase">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Purchased Equipement to %1 for $&lt;t color=&apos;#F5D363&apos;&gt;%2&lt;/t&gt;%3.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Équipement acheté pour %1 : $%2%3.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Ausrüstung für %1 gekauft: $%2%3.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Equipaggiamento acquistato per %1: $%2%3.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Снаряжение для %1 куплено за $%2%3.&lt;/t&gt;</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_FobBuildError">
-        <English>&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; construct a FOB: %1</English>
-        <French>Impossible de construire une FOB : %1</French>
-        <German>FOB kann nicht gebaut werden: %1</German>
-        <Italian>Impossibile costruire una FOB: %1</Italian>
-        <Russian>Не удалось построить передовую базу: %1</Russian>
+    <Key ID="STR_WF_Loc_GearUnchanged">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The gear was not purchased since nothing has changed.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Aucun équipement acheté, car rien n&apos;a changé.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Es wurde keine Ausrüstung gekauft, da nichts geändert wurde.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Nessun equipaggiamento acquistato perché non è cambiato nulla.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Снаряжение не куплено, так как ничего не изменилось.&lt;/t&gt;</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_GearForeignTemplate">
-        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The template cannot be set due to some foreign equipment.&lt;/t&gt;</English>
-        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossible d&apos;enregistrer le modèle, car il contient de l&apos;équipement étranger.&lt;/t&gt;</French>
-        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Vorlage enthält fremde Ausrüstung und kann nicht gespeichert werden.&lt;/t&gt;</German>
-        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossibile salvare il modello perché contiene equipaggiamento straniero.&lt;/t&gt;</Italian>
-        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Нельзя сохранить шаблон с иностранным снаряжением.&lt;/t&gt;</Russian>
+    <Key ID="STR_WF_Loc_GearFailed">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; purchase equipment. %1&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossible d&apos;acheter l&apos;équipement. %1&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Ausrüstung kann nicht gekauft werden. %1&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossibile acquistare l&apos;equipaggiamento. %1&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Не удалось купить снаряжение. %1&lt;/t&gt;</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_GearTemplateLevel">
-        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The template upgrade level is above the current gear or barrack upgrade level.&lt;/t&gt;</English>
-        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Le modèle exige un niveau d&apos;amélioration supérieur à celui de l&apos;équipement ou de la caserne.&lt;/t&gt;</French>
-        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Vorlage erfordert eine höhere Ausrüstungs- oder Kasernenstufe.&lt;/t&gt;</German>
-        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Il modello richiede un livello di potenziamento superiore a quello dell&apos;equipaggiamento o della caserma.&lt;/t&gt;</Italian>
-        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Шаблон требует более высокого уровня улучшения снаряжения или казармы.&lt;/t&gt;</Russian>
+    <Key ID="STR_WF_Loc_GearMissingFunds">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; purchase equipment, missing $&lt;t color=&apos;#F5D363&apos;&gt;%1&lt;/t&gt;.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossible d&apos;acheter l&apos;équipement : il manque $%1.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Ausrüstung kann nicht gekauft werden. Es fehlen $%1.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossibile acquistare l&apos;equipaggiamento: mancano $%1.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Не удалось купить снаряжение: не хватает $%1.&lt;/t&gt;</Russian>
     </Key>
     <Key ID="STR_WF_Loc_GroupAccepted">
         <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Your request to join the the group &lt;t color=&apos;#BD63F5&apos;&gt;%1&lt;/t&gt; has been &lt;t color=&apos;#B6F563&apos;&gt;Accepted&lt;/t&gt;.&lt;/t&gt;</English>
@@ -11046,75 +11046,96 @@
         <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Fai già parte di questa squadra.&lt;/t&gt;</Italian>
         <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Вы уже состоите в этом отряде.&lt;/t&gt;</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_GearPurchase">
-        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Purchased Equipement to %1 for $&lt;t color=&apos;#F5D363&apos;&gt;%2&lt;/t&gt;%3.&lt;/t&gt;</English>
-        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Équipement acheté pour %1 : $%2%3.&lt;/t&gt;</French>
-        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Ausrüstung für %1 gekauft: $%2%3.&lt;/t&gt;</German>
-        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Equipaggiamento acquistato per %1: $%2%3.&lt;/t&gt;</Italian>
-        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Снаряжение для %1 куплено за $%2%3.&lt;/t&gt;</Russian>
+    <Key ID="STR_WF_Loc_GearForeignTemplate">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The template cannot be set due to some foreign equipment.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossible d&apos;enregistrer le modèle, car il contient de l&apos;équipement étranger.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Vorlage enthält fremde Ausrüstung und kann nicht gespeichert werden.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossibile salvare il modello perché contiene equipaggiamento straniero.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Нельзя сохранить шаблон с иностранным снаряжением.&lt;/t&gt;</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_GearUnchanged">
-        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The gear was not purchased since nothing has changed.&lt;/t&gt;</English>
-        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Aucun équipement acheté, car rien n&apos;a changé.&lt;/t&gt;</French>
-        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Es wurde keine Ausrüstung gekauft, da nichts geändert wurde.&lt;/t&gt;</German>
-        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Nessun equipaggiamento acquistato perché non è cambiato nulla.&lt;/t&gt;</Italian>
-        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Снаряжение не куплено, так как ничего не изменилось.&lt;/t&gt;</Russian>
+    <Key ID="STR_WF_Loc_GearTemplateLevel">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The template upgrade level is above the current gear or barrack upgrade level.&lt;/t&gt;</English>
+        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Le modèle exige un niveau d&apos;amélioration supérieur à celui de l&apos;équipement ou de la caserne.&lt;/t&gt;</French>
+        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Vorlage erfordert eine höhere Ausrüstungs- oder Kasernenstufe.&lt;/t&gt;</German>
+        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Il modello richiede un livello di potenziamento superiore a quello dell&apos;equipaggiamento o della caserma.&lt;/t&gt;</Italian>
+        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Шаблон требует более высокого уровня улучшения снаряжения или казармы.&lt;/t&gt;</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_GearFailed">
-        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; purchase equipment. %1&lt;/t&gt;</English>
-        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossible d&apos;acheter l&apos;équipement. %1&lt;/t&gt;</French>
-        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Ausrüstung kann nicht gekauft werden. %1&lt;/t&gt;</German>
-        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossibile acquistare l&apos;equipaggiamento. %1&lt;/t&gt;</Italian>
-        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Не удалось купить снаряжение. %1&lt;/t&gt;</Russian>
+    <Key ID="STR_WF_Loc_FobUnloadError">
+        <English>&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; unload supplies: %1</English>
+        <French>Impossible de décharger le ravitaillement : %1</French>
+        <German>Nachschub kann nicht entladen werden: %1</German>
+        <Italian>Impossibile scaricare i rifornimenti: %1</Italian>
+        <Russian>Не удалось разгрузить припасы: %1</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_GearMissingFunds">
-        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; purchase equipment, missing $&lt;t color=&apos;#F5D363&apos;&gt;%1&lt;/t&gt;.&lt;/t&gt;</English>
-        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossible d&apos;acheter l&apos;équipement : il manque $%1.&lt;/t&gt;</French>
-        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Ausrüstung kann nicht gekauft werden. Es fehlen $%1.&lt;/t&gt;</German>
-        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Impossibile acquistare l&apos;equipaggiamento: mancano $%1.&lt;/t&gt;</Italian>
-        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Не удалось купить снаряжение: не хватает $%1.&lt;/t&gt;</Russian>
+    <Key ID="STR_WF_Loc_FobStatus">
+        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;FOB&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;Budget: &lt;t color=&apos;#76F563&apos;&gt;$%1&lt;/t&gt; / $%2&lt;br /&gt;Built by: %3&lt;br /&gt;&lt;br /&gt;Unload a loaded supply truck within %4m to add funds (S 1 = $%5). Units and gear bought here are paid from the budget.</English>
+        <French>FOB&lt;br /&gt;&lt;br /&gt;Budget : $%1 / $%2&lt;br /&gt;Construite par : %3&lt;br /&gt;&lt;br /&gt;Déchargez un camion à moins de %4 m pour ajouter des fonds (S 1 = $%5). Les unités et l&apos;équipement sont payés sur ce budget.</French>
+        <German>FOB&lt;br /&gt;&lt;br /&gt;Budget: $%1 / $%2&lt;br /&gt;Gebaut von: %3&lt;br /&gt;&lt;br /&gt;Entlade einen Nachschub-Lkw im Umkreis von %4 m (S 1 = $%5). Einheiten und Ausrüstung werden aus dem Budget bezahlt.</German>
+        <Italian>FOB&lt;br /&gt;&lt;br /&gt;Bilancio: $%1 / $%2&lt;br /&gt;Costruita da: %3&lt;br /&gt;&lt;br /&gt;Scarica un camion entro %4 m per aggiungere fondi (S 1 = $%5). Unità ed equipaggiamento sono pagati con il bilancio.</Italian>
+        <Russian>Передовая база&lt;br /&gt;&lt;br /&gt;Бюджет: $%1 / $%2&lt;br /&gt;Построил: %3&lt;br /&gt;&lt;br /&gt;Разгрузите грузовик в пределах %4 м, чтобы пополнить бюджет (S 1 = $%5). Бойцы и снаряжение оплачиваются из бюджета.</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_FobUnitFunds">
-        <English>The FOB budget is missing $%1 to buy %2.&lt;br /&gt;&lt;br /&gt;Support players can refill it by unloading supply trucks next to the FOB.</English>
-        <French>Il manque $%1 au budget de la FOB pour acheter %2.&lt;br /&gt;&lt;br /&gt;Les joueurs de soutien peuvent le renflouer en déchargeant des camions à côté de la FOB.</French>
-        <German>Im FOB-Budget fehlen $%1 für den Kauf von %2.&lt;br /&gt;&lt;br /&gt;Unterstützungsspieler können das Budget durch Entladen von Nachschub-Lkw an der FOB auffüllen.</German>
-        <Italian>Al bilancio della FOB mancano $%1 per acquistare %2.&lt;br /&gt;&lt;br /&gt;I giocatori di supporto possono rifornirlo scaricando camion vicino alla FOB.</Italian>
-        <Russian>В бюджете передовой базы не хватает $%1 на покупку %2.&lt;br /&gt;&lt;br /&gt;Поддержка может пополнить бюджет, разгрузив грузовик рядом с базой.</Russian>
+    <Key ID="STR_WF_Loc_FobDismantleInterrupted">
+        <English>&lt;t color=&apos;#F56363&apos;&gt;FOB dismantling interrupted.&lt;/t&gt;</English>
+        <French>Démantèlement de la FOB interrompu.</French>
+        <German>Abbau der FOB unterbrochen.</German>
+        <Italian>Smantellamento della FOB interrotto.</Italian>
+        <Russian>Разборка передовой базы прервана.</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_UpgradeStarted">
-        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Upgrading &lt;t color=&apos;#B6F563&apos;&gt;%1&lt;/t&gt; to level &lt;t color=&apos;#F5D363&apos;&gt;%2&lt;/t&gt;&lt;/t&gt;</English>
-        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Amélioration de %1 au niveau %2.&lt;/t&gt;</French>
-        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 wird auf Stufe %2 aufgerüstet.&lt;/t&gt;</German>
-        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Potenziamento di %1 al livello %2.&lt;/t&gt;</Italian>
-        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Улучшение %1 до уровня %2.&lt;/t&gt;</Russian>
+    <Key ID="STR_WF_Loc_FobDismantleError">
+        <English>&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; dismantle the FOB: %1</English>
+        <French>Impossible de démanteler la FOB : %1</French>
+        <German>Die FOB kann nicht abgebaut werden: %1</German>
+        <Italian>Impossibile smantellare la FOB: %1</Italian>
+        <Russian>Не удалось разобрать передовую базу: %1</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_UpgradeDependency">
-        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;One or more &lt;t color=&apos;#F56363&apos;&gt;dependencies&lt;/t&gt; are needed in order to process this upgrade.</English>
-        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Un ou plusieurs prérequis manquent pour cette amélioration.&lt;/t&gt;</French>
-        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Für diese Aufrüstung fehlen Voraussetzungen.&lt;/t&gt;</German>
-        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Mancano uno o più prerequisiti per questo potenziamento.&lt;/t&gt;</Italian>
-        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Для этого улучшения не выполнены необходимые условия.&lt;/t&gt;</Russian>
+    <Key ID="STR_WF_Loc_FobCost">
+        <English>&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; construct a FOB, it costs $%1 and you have $%2.</English>
+        <French>Impossible de construire une FOB : prix $%1, solde $%2.</French>
+        <German>FOB kann nicht gebaut werden: Kosten $%1, verfügbar $%2.</German>
+        <Italian>Impossibile costruire una FOB: costo $%1, disponibili $%2.</Italian>
+        <Russian>Не удалось построить базу: требуется $%1, доступно $%2.</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_UpgradeResources">
-        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt; There is not enough resources to process this upgrade (&lt;t color=&apos;#F56363&apos;&gt;Funds&lt;/t&gt; or &lt;t color=&apos;#F56363&apos;&gt;Supply&lt;/t&gt;)&lt;/t&gt;</English>
-        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Fonds ou ravitaillement insuffisants pour cette amélioration.&lt;/t&gt;</French>
-        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Zu wenig Geld oder Nachschub für diese Aufrüstung.&lt;/t&gt;</German>
-        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Fondi o rifornimenti insufficienti per questo potenziamento.&lt;/t&gt;</Italian>
-        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Не хватает денег или припасов для улучшения.&lt;/t&gt;</Russian>
+    <Key ID="STR_WF_Loc_FobBuiltHelp">
+        <English>&lt;t color=&apos;#76F563&apos;&gt;FOB constructed&lt;/t&gt; for $%1.&lt;br /&gt;&lt;br /&gt;Unload supply trucks next to it to fill its budget (S 1 = $%2, max $%3). Units and gear bought at the FOB are paid from that budget.</English>
+        <French>FOB construite pour $%1.&lt;br /&gt;&lt;br /&gt;Déchargez les camions de ravitaillement à proximité pour alimenter son budget (S 1 = $%2, maximum $%3). Les unités et l&apos;équipement achetés ici sont payés sur ce budget.</French>
+        <German>FOB für $%1 gebaut.&lt;br /&gt;&lt;br /&gt;Entlade Nachschub-Lkw in der Nähe, um das Budget aufzufüllen (S 1 = $%2, maximal $%3). Einheiten und Ausrüstung werden aus diesem Budget bezahlt.</German>
+        <Italian>FOB costruita per $%1.&lt;br /&gt;&lt;br /&gt;Scarica i camion vicini per alimentare il bilancio (S 1 = $%2, massimo $%3). Le unità e l&apos;equipaggiamento acquistati qui vengono pagati con quel bilancio.</Italian>
+        <Russian>Передовая база построена за $%1.&lt;br /&gt;&lt;br /&gt;Разгружайте грузовики рядом с базой для пополнения бюджета (S 1 = $%2, максимум $%3). Бойцы и снаряжение оплачиваются из этого бюджета.</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_UpgradeMax">
-        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;The upgrade has reached it&apos;s &lt;t color=&apos;#76F563&apos;&gt;maximum level&lt;/t&gt;&lt;/t&gt;</English>
-        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;L&apos;amélioration a atteint son niveau maximal.&lt;/t&gt;</French>
-        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Die Aufrüstung hat die Höchststufe erreicht.&lt;/t&gt;</German>
-        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Il potenziamento ha raggiunto il livello massimo.&lt;/t&gt;</Italian>
-        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;Достигнут максимальный уровень улучшения.&lt;/t&gt;</Russian>
+    <Key ID="STR_WF_Loc_FobBuildError">
+        <English>&lt;t color=&apos;#F56363&apos;&gt;Cannot&lt;/t&gt; construct a FOB: %1</English>
+        <French>Impossible de construire une FOB : %1</French>
+        <German>FOB kann nicht gebaut werden: %1</German>
+        <Italian>Impossibile costruire una FOB: %1</Italian>
+        <Russian>Не удалось построить передовую базу: %1</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_UpgradeRunning">
-        <English>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;&lt;t color=&apos;#B6F563&apos;&gt;%1&lt;/t&gt; is already running&lt;/t&gt;</English>
-        <French>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information :&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 est déjà en cours.&lt;/t&gt;</French>
-        <German>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Information:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 läuft bereits.&lt;/t&gt;</German>
-        <Italian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Informazioni:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 è già in corso.&lt;/t&gt;</Italian>
-        <Russian>&lt;t color=&apos;#42b6ff&apos; size=&apos;1.2&apos; underline=&apos;1&apos; shadow=&apos;1&apos;&gt;Информация:&lt;/t&gt;&lt;br /&gt;&lt;br /&gt;&lt;t&gt;%1 уже выполняется.&lt;/t&gt;</Russian>
+    <Key ID="STR_WF_Loc_Welcome">
+        <English>v16052026 &lt;br/&gt;&lt;br/&gt; &lt;t color=&apos;#28ff14&apos;&gt;If you&apos;re a new player:&lt;/t&gt; &lt;br/&gt;&lt;br/&gt;Read the instructions on map (press &apos;M&apos; key) on the &apos;Notes&apos; tab. &lt;br/&gt;&lt;br/&gt;Our Discord server: &lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;discord.me/warfare&lt;/t&gt;  &lt;br/&gt;&lt;br/&gt;(Open the link with a web browser like Chrome) &lt;br/&gt;&lt;br/&gt;Ask in chat or on our Discord server if you want to know how something works. &lt;br/&gt;&lt;br/&gt;You and your units are marked with &lt;t color=&apos;#FFAC1C&apos;&gt;orange&lt;/t&gt; color on map. &lt;br/&gt;&lt;br/&gt;Friendly towns are marked with &lt;t color=&apos;#1ff026&apos;&gt;green&lt;/t&gt; color. &lt;t color=&apos;#000bde&apos;&gt;Blue&lt;/t&gt; and &lt;t color=&apos;#de0300&apos;&gt;red&lt;/t&gt; towns are controlled by enemy. &lt;br/&gt;&lt;br/&gt;Note that you see friendly players and vehicles on map. &lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#42b6ff&apos;&gt;WF menu&lt;/t&gt; is important. You can open it by using action menu (mouse scroll). &lt;br/&gt;&lt;br/&gt;Welcome and good luck, soldier! :)</English>
+        <French>v16052026&lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;Nouveaux joueurs&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Ouvrez la carte (touche M) et lisez l&apos;onglet Notes.&lt;br/&gt;&lt;br/&gt;Notre Discord : discord.me/warfare. Ouvrez le lien dans un navigateur. Posez vos questions dans le jeu ou sur Discord.&lt;br/&gt;&lt;br/&gt;Vous et vos unités êtes en orange sur la carte. Les villes alliées sont vertes, et les villes ennemies bleues ou rouges. La carte montre aussi les joueurs et véhicules alliés.&lt;br/&gt;&lt;br/&gt;Ouvrez le menu WF avec la molette de la souris. Bienvenue et bonne chance !</French>
+        <German>v16052026&lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;Für neue Spieler&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Öffne mit M die Karte und lies den Reiter Notizen.&lt;br/&gt;&lt;br/&gt;Unser Discord: discord.me/warfare. Öffne den Link im Browser. Fragen kannst du im Chat oder auf Discord stellen.&lt;br/&gt;&lt;br/&gt;Du und deine Einheiten sind auf der Karte orange. Verbündete Städte sind grün, feindliche blau oder rot. Verbündete Spieler und Fahrzeuge siehst du ebenfalls auf der Karte.&lt;br/&gt;&lt;br/&gt;Das WF-Menü öffnest du mit dem Mausrad. Willkommen und viel Glück!</German>
+        <Italian>v16052026&lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;Per i nuovi giocatori&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Apri la mappa con M e leggi la scheda Note.&lt;br/&gt;&lt;br/&gt;Il nostro Discord: discord.me/warfare. Apri il link nel browser e fai domande in chat o su Discord.&lt;br/&gt;&lt;br/&gt;Tu e le tue unità siete in arancione. Le città alleate sono verdi, quelle nemiche blu o rosse. Sulla mappa vedi anche giocatori e veicoli alleati.&lt;br/&gt;&lt;br/&gt;Apri il menu WF con la rotellina. Benvenuto e buona fortuna!</Italian>
+        <Russian>v16052026&lt;br/&gt;&lt;br/&gt;&lt;t color=&apos;#28ff14&apos;&gt;Новым игрокам&lt;/t&gt;&lt;br/&gt;&lt;br/&gt;Откройте карту клавишей M и прочитайте вкладку «Заметки».&lt;br/&gt;&lt;br/&gt;Наш Discord: discord.me/warfare. Откройте ссылку в браузере. Вопросы можно задать в игровом чате или Discord.&lt;br/&gt;&lt;br/&gt;Вы и ваши бойцы отмечены оранжевым. Дружественные города зелёные, вражеские — синие или красные. На карте также видны дружественные игроки и техника.&lt;br/&gt;&lt;br/&gt;Меню WF открывается колёсиком мыши. Добро пожаловать и удачи!</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_TdRequest">
+        <English>TD Test requested: %1 %2 groups on HC</English>
+        <French>Test TD demandé : %1, groupes %2 sur le client sans interface.</French>
+        <German>TD-Test angefordert: %1, Gruppen %2 auf dem Headless-Client.</German>
+        <Italian>Test TD richiesto: %1, gruppi %2 sul client senza interfaccia.</Italian>
+        <Russian>Запрошен тест TD: %1, группы %2 на клиенте без интерфейса.</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AutoWallDisabled">
+        <English>disabled</English>
+        <French>désactivée</French>
+        <German>deaktiviert</German>
+        <Italian>disattivata</Italian>
+        <Russian>выключено</Russian>
+    </Key>
+    <Key ID="STR_WF_Loc_AutoWallEnabled">
+        <English>enabled</English>
+        <French>activée</French>
+        <German>aktiviert</German>
+        <Italian>attivata</Italian>
+        <Russian>включено</Russian>
     </Key>
     <Key ID="STR_WF_Loc_TdDebugBuild">
         <English>TD Debug build: 2026-06-14 11:36</English>
@@ -11349,7 +11370,7 @@ Usefull Fast Commands From Construction Menu:&lt;br /&gt;
     </Key>
     <Key ID="STR_WF_Loc_HelpMissionBody">
         <English>&lt;br /&gt;
-&lt;t size=&apos;1.2&apos; color=&apos;#2394ef&apos; align=&apos;center&apos;&gt;Warfare WASP-AWESOME EDITION | v48 | - CO - Takistan&lt;/t&gt;&lt;br /&gt;
+&lt;t size=&apos;1.2&apos; color=&apos;#2394ef&apos; align=&apos;center&apos;&gt;Warfare WASP-AWESOME EDITION | v48 | - CO - Chernarus&lt;/t&gt;&lt;br /&gt;
 &lt;t align=&apos;center&apos;&gt;
 &lt;br /&gt;
 &lt;br /&gt;
@@ -11469,13 +11490,6 @@ The following penalty scale represents the maximum penalty admins may give for b
         <Italian>Metti un soldato IA al posto del cannoniere. I veicoli acquistati ne hanno uno per impostazione predefinita.&lt;br/&gt;&lt;br/&gt;In Menu WF → Centro tattico, scegli tipo di artiglieria, raggio e centro del bersaglio entro portata, poi richiedi il tiro. I pezzi fissi si costruiscono con un camion di riparazione o come comandante.</Italian>
         <Russian>Назначьте бойца ИИ на место наводчика. При покупке техники он назначается по умолчанию.&lt;br/&gt;&lt;br/&gt;В меню WF → Тактический центр выберите тип артиллерии, радиус и центр цели в пределах дальности, затем вызовите огонь. Стационарные орудия строит командир или ремонтный грузовик.</Russian>
     </Key>
-    <Key ID="STR_WF_Loc_TdRequest">
-        <English>TD Test requested: %1 %2 groups on HC</English>
-        <French>Test TD demandé : %1, groupes %2 sur le client sans interface.</French>
-        <German>TD-Test angefordert: %1, Gruppen %2 auf dem Headless-Client.</German>
-        <Italian>Test TD richiesto: %1, gruppi %2 sul client senza interfaccia.</Italian>
-        <Russian>Запрошен тест TD: %1, группы %2 на клиенте без интерфейса.</Russian>
-    </Key>
     <Key ID="STR_WF_Loc_TdCreateGroups">
         <English>TD Test: create 50 %1 groups on HC</English>
         <French>Test TD : créer 50 groupes %1 sur le client sans interface</French>
@@ -11503,20 +11517,6 @@ The following penalty scale represents the maximum penalty admins may give for b
         <German>TD-Test: Anzahl der HC-Gruppen anzeigen</German>
         <Italian>Test TD: mostra il numero di gruppi sul client senza interfaccia</Italian>
         <Russian>Тест TD: показать число групп на клиенте без интерфейса</Russian>
-    </Key>
-    <Key ID="STR_WF_Loc_AutoWallDisabled">
-        <English>disabled</English>
-        <French>désactivée</French>
-        <German>deaktiviert</German>
-        <Italian>disattivata</Italian>
-        <Russian>выключено</Russian>
-    </Key>
-    <Key ID="STR_WF_Loc_AutoWallEnabled">
-        <English>enabled</English>
-        <French>activée</French>
-        <German>aktiviert</German>
-        <Italian>attivata</Italian>
-        <Russian>включено</Russian>
     </Key>
     <Key ID="STR_WF_Loc_AvailableItems">
         <English>Available Items :</English>
