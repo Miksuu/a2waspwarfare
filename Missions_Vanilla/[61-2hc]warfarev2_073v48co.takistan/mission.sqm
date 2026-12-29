@@ -734,7 +734,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={4116.9834,559.3089,2841.6914};
+					position[]={8986.6973,416.61194,3300.1128};
 					id=32;
 					side="LOGIC";
 					vehicle="LocationLogicStart";
@@ -3735,7 +3735,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={9433.9131,496.04904,3331.2097};
+					position[]={4105.7769,560.00018,2832.5776};
 					id=232;
 					side="LOGIC";
 					vehicle="LocationLogicStart";
