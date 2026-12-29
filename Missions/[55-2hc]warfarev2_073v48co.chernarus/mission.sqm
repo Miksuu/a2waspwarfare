@@ -44,7 +44,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={10203.106,61.453606,4053.7334};
+					position[]={10675.565,132.94925,4607.457};
 					id=0;
 					side="LOGIC";
 					vehicle="LocationLogicStart";
@@ -243,7 +243,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={4467.7832,230.2225,4586.5024};
+					position[]={5098.9272,5.8000002,2124.228};
 					azimut=90;
 					id=10;
 					side="LOGIC";
@@ -278,7 +278,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={9198.749,111.29079,4995.9619};
+					position[]={8607.3184,266.87357,4254.6406};
 					id=12;
 					side="LOGIC";
 					vehicle="LocationLogicStart";
@@ -295,7 +295,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={8551.0811,337.33322,8099.0674};
+					position[]={9157.8457,297.3241,9629.5234};
 					azimut=270;
 					id=13;
 					side="LOGIC";
@@ -313,7 +313,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={2448.2297,367.7392,6811.9536};
+					position[]={3473.9434,246.25082,4939.3086};
 					azimut=180;
 					id=14;
 					side="LOGIC";
@@ -4363,7 +4363,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={4177.458,338.86441,10977.815};
+					position[]={4439.3804,339,10196.506};
 					azimut=90;
 					id=279;
 					side="LOGIC";
@@ -4381,7 +4381,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={10390.624,46.446251,3472.9731};
+					position[]={8636.8076,6.1368132,2568.0286};
 					azimut=90;
 					id=280;
 					side="LOGIC";
@@ -4399,7 +4399,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={12227.901,175.8947,7267.5225};
+					position[]={6353.021,351.34854,9128.1826};
 					azimut=90;
 					id=281;
 					side="LOGIC";
@@ -4417,7 +4417,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={10538.631,118.62068,7071.0952};
+					position[]={11570.335,211.28056,7512.6172};
 					azimut=90;
 					id=282;
 					side="LOGIC";
@@ -4700,7 +4700,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={1820.6282,304.22516,8878.418};
+					position[]={2412.5225,366.59946,6793.4053};
 					azimut=180;
 					id=297;
 					side="LOGIC";
@@ -4719,7 +4719,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={6313.9653,27.374338,3348.4028};
+					position[]={6417.6831,84.38768,3746.6758};
 					id=298;
 					side="LOGIC";
 					vehicle="LocationLogicStart";
@@ -4754,7 +4754,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={11474.113,317.28824,11329.947};
+					position[]={10886.039,232.56201,11606.871};
 					azimut=90;
 					id=300;
 					side="LOGIC";
@@ -4773,7 +4773,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={12423.729,30.554228,6215.061};
+					position[]={12285.289,118.22508,7752.3989};
 					id=301;
 					side="LOGIC";
 					vehicle="LocationLogicStart";
@@ -4790,7 +4790,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={5261.6489,178.97577,3635.3135};
+					position[]={4856.7969,224.55493,4123.2656};
 					id=302;
 					side="LOGIC";
 					vehicle="LocationLogicStart";
@@ -4807,7 +4807,7 @@ class Mission
 				items=1;
 				class Item0
 				{
-					position[]={10938.223,141.94392,9180.0889};
+					position[]={11013.06,127.46879,9291.585};
 					azimut=90;
 					id=303;
 					side="LOGIC";
